@@ -1,0 +1,292 @@
+已在 DimSing（https://dimsing.com/，点歌界面）逐位搜索以下 5 位歌手；每次均横向滚动标签行至末端，并将结果列表滚动至底部加载全部，再按页面显示顺序以「精确标题|歌手」提取。未登录、未播放、未加入队列。
+
+盧瀚霆：语言标签 全部18、粵語16、國語1、英語1；歌手标签 Anson Lo 盧瀚霆 23首、Anson Lo 盧瀚霆 & Edan呂爵安 1首。
+START
+Anson Lo 盧瀚霆《Megahit》Official Music Video|MIRROR
+Anson Lo 盧瀚霆 《Gimme Gimme》Official Music Video|MIRROR
+Anson Lo 盧瀚霆《永順街39號》Official Music Video|MIRROR
+最後一個降落傘|Anson Lo 盧瀚霆
+午夜告別練習|Anson Lo 盧瀚霆
+突如其來的心跳感覺|Anson Lo 盧瀚霆 & Edan呂爵安
+本命|Anson Lo 盧瀚霆
+goofy|Anson Lo 盧瀚霆
+浪漫殺死巨蟹座|Anson Lo 盧瀚霆
+Hey Hey OK!|Anson Lo 盧瀚霆
+深閨|Anson Lo 盧瀚霆
+你都有今日|Anson Lo 盧瀚霆
+Lemonade|Anson Lo 盧瀚霆
+EGO|Anson Lo 盧瀚霆
+角落生物|Anson Lo 盧瀚霆
+Helicopter|Anson Lo 卢瀚霆
+Mr. Stranger|Anson Lo 盧瀚霆
+MONEY|Anson Lo 盧瀚霆
+END
+
+Dear Jane：标签 全部85、粵語83、英語2。
+START
+浮床|Dear Jane
+不愛也無憾|Dear Jane
+為何嚴重到這樣|Dear Jane
+經過一些秋與冬|Dear Jane
+無可避免|Dear Jane
+無憾的生存|Dear Jane
+哪裏只得我共你|Dear Jane
+銀河修理員|Dear Jane
+聖馬力諾之心|Dear Jane
+人類不宜飛行|Dear Jane
+也許我不會活多一歲|Dear Jane
+地球空心論|Dear Jane
+2084|Dear Jane
+終點的擁抱|Dear Jane
+哀的美敦書|Dear Jane
+到底發生過什麼事|Dear Jane
+不許你注定一人|Dear Jane
+脫離同溫層|Dear Jane
+心之科學|Dear Jane
+永遠飛行模式|melodicmemory
+遠征|Dear Jane
+哀的美敦書 (Live)|Dear Jane
+因愛而來|Dear Jane
+無可避免 (Live)|Dear Jane
+多謝你自己|Dear Jane
+男兒打倒了|Dear Jane
+最後一間唱片鋪|Dear Jane
+懷舊金曲之夜|Dear Jane
+多謝你自己 (Live)|Dear Jane
+寧願當初不相見|Dear Jane
+懷舊金曲之夜 (Live)|Dear Jane
+不許你注定一人 (Cover) @大台主【Dear Jane X 許廷鏗】|RU Cover Channel
+草戒指|Dear Jane
+妖治時代|Dear Jane
+無憾的生存 (Live)|Dear Jane
+Dear Jane - 無可避免|Dear Jane
+2084 (Cover by Jessie Wong 雀屎)|Jessie Wong 雀屎🐦💩
+多謝你自己 (Demo)|Dear Jane
+Yellow Fever|Dear Jane
+Dear Jane - 人類不宜飛行 (Demo) Official Lyric Video|Dear Jane
+身體語言|Dear Jane
+一人之境|Dear Jane
+Dear Jane - 寧願當初不相見|Dear Jane
+Dear Jane - 懷舊金曲之夜|Dear Jane
+Dear Jane - 草戒指|Dear Jane
+Dear Jane - 男兒打倒了|Dear Jane
+Dear Jane - 懷舊金曲之夜 (Live)|Dear Jane
+Dear Jane - 浮床|Dear Jane
+Dear Jane - 心之科學|Dear Jane
+Dear Jane - 無可避免 (Live)|Dear Jane
+Dear Jane - 妖治時代|Dear Jane
+Dear Jane - 哀的美敦書|Dear Jane
+Dear Jane - 最後一間唱片鋪|Dear Jane
+Dear Jane - 身體語言|Dear Jane
+Dear Jane - 一人之境|Dear Jane
+到底發生過什麼事 (Live)|Dear Jane
+不許你注定一人 (Live)|Dear Jane
+Dear Jane - 地球空心論|Dear Jane
+Dear Jane - 因愛而來|Dear Jane
+Dear Jane - 終點的擁抱|Dear Jane
+Dear Jane - 不愛也無憾|Dear Jane
+Dear Jane - 為何嚴重到這樣|Dear Jane
+Dear Jane - 經過一些秋與冬|Dear Jane
+Dear Jane - 無憾的生存|Dear Jane
+Dear Jane - 遠征|Dear Jane
+Dear Jane - 脫離同溫層|Dear Jane
+Dear Jane - 黃金法則|Dear Jane
+黃金法則|Dear Jane
+JFF歌謠祭【 Dear Jane - 脫離同溫層 】 Derek LoMo Cover|Derek LoMo
+NHỮNG NGƯỜI ĐÃ ĐI QUA LỠ BƯỚC MỘT ĐỜI - DEAR JANE|Vũ Official
+帶你去旅行【Dear Jane X JFFT】|ViuTV
+Dear Jane - 不許你注定一人|Dear Jane
+容祖兒 x Dear Jane《心之科學》|Jys
+Dear Jane - 銀河修理員 (Demo)|Dear Jane
+Dear Jane - 2084|Dear Jane
+Dear Jane - 也許我不會活多一歲|Dear Jane
+Dear Jane - 聖馬力諾之心|Dear Jane
+Dear Jane - 哪裏只得我共你|Dear Jane
+Dear Jane - 多謝你自己|Dear Jane
+Dear Jane - 多謝你自己 (Live)|Dear Jane
+Dear Jane - 無憾的生存 (Live)|Dear Jane
+CHILL CLUB Dear Jane x 李幸倪《浮床》|ViuTV
+Dear Jane - 浮床 (Live)|Dear Jane
+浮床 (Live)|Dear Jane
+Dear Jane - 2084 (Live)|Dear Jane
+2084 (Live)|Dear Jane
+多謝你自己 - VŨ. x DEAR JANE|Vũ.、Dear Jane
+END
+
+RubberBand：标签 全部54、粵語50、英語2、國語2。
+START
+未來見|RubberBand
+陪著你走|RubberBand
+好好地過|RubberBand
+你呢|RubberBand
+晚了|RubberBand
+那天我們一起走過|RubberBand
+Ciao|RubberBand
+想寫好的功課|RubberBand
+逆流之歌|RubberBand
+阿波羅|RubberBand
+終於好天氣|方皓玟, 和 , RubberBand
+每道微小|RubberBand
+你會有一天學會面對|RubberBand
+海地|RubberBand
+小涼伴|RubberBand
+山河故人|RubberBand
+終於好天氣 ft. RubberBand|方皓玟, RubberBand
+漫長|RubberBand
+發現號|RubberBand
+夏令時間|Somethingsmissing
+誠實地愛你|許志安、RubberBand
+發現號-Discovery|Rubberband
+健兒|林海峰
+逆流之歌|RubberBand、鄭伊健
+一個你一個我|林海峰
+Easy|RubberBand、方大同
+孤島人|RubberBand、李駿傑
+飛天|RubberBand、曹格
+只能共患難|RubberBand、吳嘉禧
+愛後餘生|RubberBand、胡渭康
+未來見 (Live)|RubberBand
+陪著你走 (Live)|RubberBand
+Ciao (Live)|RubberBand
+那天我們一起走過 (Live)|RubberBand
+逆流之歌 (Live)|RubberBand
+你會有一天學會面對 (Live)|RubberBand
+每道微小 (Live)|RubberBand
+小涼伴 (Live)|RubberBand
+漫長 (Live)|RubberBand
+阿波羅 (Live)|RubberBand
+發現號 (Live)|RubberBand
+健兒 (Live)|RubberBand
+山河故人 (Live)|RubberBand
+想寫好的功課 (Live)|RubberBand
+晚了 (Live)|RubberBand
+海地 (Live)|RubberBand
+你呢 (Live)|RubberBand
+好好地過 (Live)|RubberBand
+未來見 (Demo)|RubberBand
+陪著你走 (Demo)|RubberBand
+Ciao (Demo)|RubberBand
+那天我們一起走過 (Demo)|RubberBand
+逆流之歌 (Demo)|RubberBand
+Let Us Go Then You And I|RubberBand
+END
+
+Supper Moment：标签 全部36、粵語34、英語2。
+START
+神戲|Supper Moment
+無盡|Supper Moment
+沙燕之歌|Supper Moment
+P.S. I love you~ Supper Moment|AnsonHin
+飛|Supper Moment ft. 艾粒
+橙海|Supper Moment、Gordon Flanders
+最後晚餐|Supper Moment
+小伙子|Supper Moment
+風箏|Supper Moment
+大丈夫|Supper Moment
+幸福之歌|Supper Moment
+說再見了吧|Supper Moment
+同一|Supper Moment
+點滴|Supper Moment
+世界變了樣|Supper Moment
+浪人|Supper Moment
+靈光|Supper Moment
+有你有我|Supper Moment
+Yes I Do|Supper Moment
+P.S. I Love You|Supper Moment
+尋回一碗湯|Supper Moment
+一樣的天空|Supper Moment
+小伙子 (Live)|Supper Moment
+無盡 (Live)|Supper Moment
+神戲 (Live)|Supper Moment
+風箏 (Live)|Supper Moment
+大丈夫 (Live)|Supper Moment
+沙燕之歌 (Live)|Supper Moment
+最後晚餐 (Live)|Supper Moment
+幸福之歌 (Live)|Supper Moment
+說再見了吧 (Live)|Supper Moment
+同一 (Live)|Supper Moment
+點滴 (Live)|Supper Moment
+世界變了樣 (Live)|Supper Moment
+浪人 (Live)|Supper Moment
+To Whom|Supper Moment
+END
+
+周國賢：标签 全部76、粵語75、國語1。
+START
+地下街|周國賢
+甕中之鱉|周國賢、GE
+目黑 (合唱版)|周國賢、薛凱琪
+目黑|周國賢
+Children Song|周國賢
+赤城千葉|周國賢
+離魂記|周國賢
+周國賢Endy Chow -《密封罩》Official MV|Timeless Music Hong Kong天碟
+時空|周國賢
+有時|周國賢
+不敵|周國賢
+漢城沉沒了|周國賢
+周國賢 Endy Chow -《14天》Official Lyrics Video|Timeless Music Hong Kong天碟
+黃金入球|周國賢
+時間的初衷|周國賢、ToNick
+周國賢 Endy Chow - Children Song (Lyric Video)|endy jaugwokyin
+鬼怒川|周國賢
+離魂記 · 助聽器 (Live)|周國賢
+半醉人間|周國賢
+周國賢 Endy Chow - 14天 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+雷克雅未克|麥浚龍、周國賢
+極樂|周國賢
+再見有時 (Live)|周國賢
+雙兒|周國賢
+時空 (Live)|周國賢
+最終幕|周國賢
+周國賢 Endy Chow - 地下街 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+我們都不是無辜的|周國賢
+離魂記 (Live)|周國賢
+靈魂奇異點|周國賢
+黑眼圈|周國賢
+再見有時 (重逢版)|sica、周國賢
+十四天 (Live)|周國賢
+14天|周國賢
+密封罩|周國賢
+不敵 (Live)|周國賢
+周國賢Endy Chow - DreamCatcher|tomgtomg11
+永遠太遠|周國賢
+我是個地球人|周國賢
+重逢|周國賢
+星塵|周國賢
+地下街 (Live)|周國賢
+創傷論|周國賢
+受難曲|周國賢
+大個要做個好人|周國賢
+告一段落|周國賢
+理智與感情|周國賢
+Fall|周國賢
+物極必反|周國賢
+周國賢|雪國 (自制廣東歌歌詞MV)|Jordan ROLL佐敦渡
+十四天 · 塞車 (Live)|周國賢
+周國賢 Endy Chow - 不敵 KTV (4K修復)|香港人唱廣東歌
+守口如瓶|周國賢
+連根拔起|周國賢
+愛比死更冷|周國賢
+食懵你|周國賢
+大不了|周國賢
+太平道|周國賢
+七味粉|周國賢
+浪漫石 Gravity Duet|周國賢、張惠雅
+光|周國賢
+七姊妹星團 (SUPERNOVA Ver.)|周國賢、Lolly Talk
+“FALL” - 周國賢 endy chow jaugwokyin OFFICIAL MUSIC VIDEO (24oct2023)|endy jaugwokyin
+【推銷員之死】 (Death Of a SalesMan) JULY 2016 - 周國賢 endy chow jaugwokyin|endy jaugwokyin
+【塵世美】 - 周國賢 Endy Chow jaugwokyin (5sept2021)|endy jaugwokyin
+英皇娛樂 Endy Chow 周國賢《未完 待續》(Stars Still to Dance) [Official MV]|endy jaugwokyin
+今生不回家 - 周國賢 (Official MV) 21July2016|endy jaugwokyin
+【天國與地獄】 (張子豐 cover - 14Jan2021) | 周國賢 endy chow jaugwokyin|endy jaugwokyin
+【身後身】- 周國賢 Official Music Video (11Jan2022)|endy jaugwokyin
+終於再見🙌🏻《CHILL CLUB》Endy 周國賢 x sica《再見有時》|ViuTV
+【風箏】(SupperMoment Cover - 3 August 2019) - 周國賢 endy chow jaugwokyin|endy jaugwokyin
+萬花紅 - 高潮樂隊 featuring 周國賢, 欣@大頭佛|ahyauyau
+雞翼&周國賢《Fall》 雞翼focus - 20260711 JFFT歌謠祭2026|TeaTeapot
+【突然蒸發】(原曲："密封罩"）| 周國賢 endy chow jaugwokyin|endy jaugwokyin
+【橡筋】Lyrics Video 文字版 - 周國賢 (8may2018)|endy jaugwokyin
+《俏郎君》 (張敬軒 Hins Cheung COVER - 9June2022) 周國賢 endy chow jaugwokyin|endy jaugwokyin
+END

@@ -1,0 +1,267 @@
+已在 DimSing 点歌界面逐位搜索、查看歌手/语言标签（chips）、滚动至结果底部（页脚出现）提取；未登录、未播放、未点歌/排队。格式为 exact title|singer（singer 为条目第二行歌手/频道名）。SHE 原样搜索为全部191且无 S.H.E 歌手标签，故改搜 S.H.E 并点国语标签（53首）提取；蔡依林/孙燕姿/梁静茹另有歌手标签，标签结果除蔡依林2首外均为原始搜索子集，已注明。
+
+START 蔡依林（原始搜索30首；歌手标签：JOLIN 蔡依林·8首）
+蔡依林 Jolin Tsai - 日不落 Sun Will Never Set (華納official 官方完整版MV)|JOLIN 蔡依林
+蔡依林 Jolin Tsai《第三人稱 We're All Different, Yet The Same》Official Music Video|JOLIN 蔡依林
+蔡依林 Jolin Tsai - 大藝術家 The Great Artist (華納official 高畫質HD官方完整版MV)|JOLIN 蔡依林
+蔡依林 Jolin Tsai - 愛的羅曼死 (華納official 官方完整版MV)|JOLIN 蔡依林
+妥協|kiki lyrics
+Untitled|THE FIRST TAKE
+說愛你|蔡依林
+倒帶|蔡依林
+我知道你很難過|蔡依林
+假裝|蔡依林
+美人計|蔡依林
+野蠻遊戲|蔡依林
+Love Love Love|蔡依林
+檸檬草的味道|蔡依林
+許願池的希臘少女|蔡依林
+看我72變|蔡依林
+招牌動作|蔡依林
+馬德里不思議|蔡依林
+離人節|蔡依林
+你快樂嗎|蔡依林
+怕什麼|蔡依林
+最終話|蔡依林
+酸甜|蔡依林
+桃花源|蔡依林
+天空|蔡依林
+我|蔡依林
+布拉格廣場|蔡依林
+戀我癖|蔡依林
+我要的選擇|蔡依林
+愛情三十六計|蔡依林
+[歌手标签额外2首]
+王俊凱、蔡依林《心引力》演場會(2020)|Karry Wang's YouTube Channel
+心引力|王俊凱 & JOLIN蔡依林
+END 蔡依林
+
+START 孫燕姿（原始搜索41首；歌手标签：孫燕姿 Sun Yanzi·2首，标签点击结果9首均为下表子集）
+孫燕姿 Sun Yanzi - 我懷念的 What I Miss 4K MV (Official 4K UltraHD Video|Timeless Music
+孫燕姿 Sun Yanzi - 遇見 Encounter 4K MV (Official 4K UltraHD Video)|Timeless Music
+孫燕姿 Sun Yanzi - 逆光 Back Lighting 4K MV (Official 4K UltraHD Video)|Timeless Music
+孫燕姿 Sun Yanzi - 天黑黑 Cloudy Day 4K MV (Official 4K UltraHD Video)|Timeless Music
+孫燕姿 Sun Yanzi - 雨天 Rainy Day 4K MV (Official 4K UltraHD Video)|Timeless Music
+孫燕姿 Sun Yanzi - 隱形人 Invisible 4K MV (Official 4K UltraHD Video)|Timeless Music
+孫燕姿 Sun Yanzi - 永遠 Forever 4K MV (Official 4K UltraHD Video)|Timeless Music
+Back Lighting|孫燕姿 Sun Yanzi
+Encounter|孫燕姿 Sun Yanzi
+我懷念的|孫燕姿
+遇見|孫燕姿
+逆光|孫燕姿
+天黑黑|孫燕姿
+雨天|孫燕姿
+隱形人|孫燕姿
+永遠|孫燕姿
+綠光|孫燕姿
+開始懂了|孫燕姿
+我的愛|孫燕姿
+克卜勒|孫燕姿
+我不難過|孫燕姿
+神奇|孫燕姿
+愛情證書|孫燕姿
+風箏|孫燕姿
+尚好的青春|孫燕姿
+同類|孫燕姿
+我不愛|孫燕姿
+逃亡|孫燕姿
+相信|孫燕姿
+我也很想他|孫燕姿
+任性|孫燕姿
+漩渦|孫燕姿
+天越亮夜越黑|孫燕姿
+當冬夜漸暖|孫燕姿
+半句再見|孫燕姿
+第一天|孫燕姿
+和平|孫燕姿
+直來直往|孫燕姿
+明天的記憶|孫燕姿
+夢不落|孫燕姿
+我只在乎你|孫燕姿
+真的|孫燕姿
+END 孫燕姿
+
+START 梁靜茹（原始搜索全部40首，国语39/英语1；歌手标签：梁靜茹+盧廣仲·2首、梁靜茹 Fish Leong·1首、Leong Fish (梁靜茹)·1首，主标签点击结果7首均为下表子集）
+情歌|梁靜茹
+梁靜茹-會呼吸的痛|梁靜茹
+梁靜茹 Fish Leong【勇氣 Courage】台視「俠女闖天關」主題曲 Official Music Video|滾石唱片 ROCK RECORDS
+可惜不是你|梁靜茹
+慢冷|梁靜茹
+分手快樂|梁靜茹
+梁靜茹-暖暖 MV(480P)|柏呈昇
+勇氣|梁靜茹
+會呼吸的痛|梁靜茹
+小手拉大手|梁靜茹
+親親|梁靜茹
+暖暖|梁靜茹
+崇拜|梁靜茹
+寧夏|梁靜茹
+梁靜茹 Fish Leong〈慢冷 Slow-To-Cool-Down〉Official Music Video|梁靜茹 Fish Leong
+無條件為你|梁靜茹
+夢醒時分 (Live)|梁靜茹
+我好嗎|梁靜茹
+梁靜茹 Fish Leong – 愛久見人心 (Official Music Video)|UNIVERSAL MUSIC TAIWAN 環球音樂
+失憶|梁靜茹
+梁靜茹 Fish Leong【接受 Acceptance】Official Music Video|滾石唱片 ROCK RECORDS
+給未來的自己|梁靜茹
+梁靜茹-沒有如果 (鯊魚的角 remix)|鯊魚的角
+三吋日光|梁靜茹
+如果有一天|梁靜茹
+梁靜茹 Fish Leong【昨天 Yesterday】Official Music Video|滾石唱片 ROCK RECORDS
+屬於|梁靜茹
+預感|梁靜茹
+愛情之所以為愛情|梁靜茹
+梁靜茹+盧廣仲 - 不是我不明白 （動態歌詞）|G Music Channel
+愛你不是兩三天|梁靜茹
+聽不到|梁靜茹
+勇氣 (原唱-梁靜茹)|容祖兒
+en - 情歌『你寫給我 我的第一首歌，你和我 十指緊扣 默寫前奏。』【高音質|動態歌詞Lyrics】♫ · 翻唱歌曲 (原唱:梁靜茹)|4K Music
+勇氣 - 梁靜茹 KTV伴奏版(Karaoke Version)|旋律星球 - Melody Planet
+en - 慢冷(深情版)『怎麼先熾熱的卻先變冷了，慢熱的卻停不了還在沸騰著。』【高音質|動態歌詞Lyrics】♫ · 翻唱歌曲 (原唱:梁靜茹)|en
+Karaoke梦醒时分 梁静茹|Karaoke Hát
+不是我不明白|梁靜茹+盧廣仲
+孤單北半球|Leong Fish (梁靜茹)
+夜夜夜夜 (Live)|Fish Leong 梁靜茹
+END 梁靜茹
+
+START 蕭亞軒（原始搜索8首，无歌手标签）
+蕭亞軒 Elva Hsiao - 愛的主打歌 Cappuccino|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 最熟悉的陌生人 The Most Familiar Stranger|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 錯的人 Wrong Man|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 浪漫來襲 Romantic Attack|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 類似愛情 Similar To Love|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 表白 Confession|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 沒有人 Missing You|華納音樂 Warner Music Taiwan
+蕭亞軒 Elva Hsiao - 你看不見的地方 Where You Can't See|華納音樂 Warner Music Taiwan
+END 蕭亞軒
+
+START 王心凌（原始搜索8首，无歌手标签）
+愛你|王心凌
+王心凌 Cyndi Wang【大眠】Official MV|UNIVERSAL MUSIC TAIWAN 環球音樂
+第一次愛的人|王心凌
+大眠|王心凌
+有點兒意思|王心凌、鍾欣潼、蔡卓妍、吳謹言、唐詩逸、張天愛
+匿名的安慰|王心凌
+You Are The Only One|王心凌
+當你|愛貝克思 avex taiwan
+END 王心凌
+
+START 張韶涵（原始搜索23首，无歌手标签）
+張韶涵 Angela Zhang - 隱形的翅膀 Invisible Wings (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 歐若拉 Aurora (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 親愛的，那不是愛情 Dear, That's Not Love (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 遺失的美好 Lost Beauty (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 淋雨一直走 Walking In The Rain (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 夢裡花 Flowers In The Dream (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 不想懂得 Don't Want To Understand (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 浮雲 Floating Clouds (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 潘朵拉 Pandora (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 真的真的很愛你 Really Really Love You (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 手心的太陽 Sun In My Palm (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 寓言 Fable (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 頭號甜心 Number One Sweetheart (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 口袋的天空 Pocket Sky (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 香水百合 Lily (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 娃娃 Doll (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 白白的 White (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 顏色 Color (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 保護色 Protective Color (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 不痛 Not Hurt (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 幸運之吻 Lucky Kiss (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 喜歡你沒道理 Liking You For No Reason (Official Music Video)|福茂唱片 Linfair Records
+張韶涵 Angela Zhang - 找自己 Finding Myself (Official Music Video)|福茂唱片 Linfair Records
+END 張韶涵
+
+START 楊丞琳（原始搜索33首，无歌手标签）
+楊丞琳 Rainie Yang【曖昧 Ambiguous Love】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【理想情人 Ideal Lover】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【雨愛 Rainie Love】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【帶我走 Take Me Away】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【年輪說 Ring】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【一千零一個願望 1001 Wishes】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【任意門 Any Door】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【左邊 Left】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【仰望 Looking Up】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【冷戰 Cold War】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【我們都傻了 We Are All Silly】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【曬焦的一雙耳朵 Sunburnt Ears】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【想幸福的人 Wanting Happiness】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【缺氧 Oxygen】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【匿名的好友 Anonymous Friend】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【小茉莉 Little Jasmine】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【為愛啟程 Journey For Love】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【在你懷裡的微笑 Smile In Your Arms】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【青春鬥 Youth Fight】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【半熟宣言 Half-Ripe Declaration】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【像是一顆星星 Like A Star】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【漂流浴 Drift Bath】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【只想愛你 Only Want To Love You】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【愛，啟程 Love, Journey】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【重新認識我 Re-know Me】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【結痂 Scab】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【點水 Dragonfly】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【一小節休息 A Short Rest】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【喜劇收場 Comedy Ending】Official Music Video|EMI 環球音樂
+楊丞琳 Rainie Yang【Bad Lady】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【與我無關 Nothing To Do With Me】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【被自己綁架 Kidnapped By Myself】Official Music Video|Sony Music Taiwan
+楊丞琳 Rainie Yang【天使之翼 Angel Wings】Official Music Video|Sony Music Taiwan
+END 楊丞琳
+
+START SHE（搜 S.H.E，全部191，国语标签53首，无 S.H.E 歌手标签）
+S.H.E【戀人未滿】Official Music Video|華研國際 HIM International Music
+S.H.E【Super Star】Official Music Video|華研國際 HIM International Music
+S.H.E【波斯貓】Official Music Video|華研國際 HIM International Music
+S.H.E【不想長大】Official Music Video|華研國際 HIM International Music
+S.H.E【他還是不懂】Official Music Video|華研國際 HIM International Music
+S.H.E【中國話】Official Music Video|華研國際 HIM International Music
+S.H.E【天灰】Official Music Video|華研國際 HIM International Music
+S.H.E【五月天】Official Music Video|華研國際 HIM International Music
+S.H.E【星光】Official Music Video|華研國際 HIM International Music
+S.H.E【月桂女神】Official Music Video|華研國際 HIM International Music
+S.H.E【花都開好了】Official Music Video|華研國際 HIM International Music
+S.H.E【沿海公路的出口】Official Music Video|華研國際 HIM International Music
+S.H.E【心還是熱的】Official Music Video|華研國際 HIM International Music
+S.H.E【安靜了】Official Music Video|華研國際 HIM International Music
+S.H.E【最近還好嗎】Official Music Video|華研國際 HIM International Music
+S.H.E【女孩當自強】Official Music Video|華研國際 HIM International Music
+S.H.E【怎麼辦】Official Music Video|華研國際 HIM International Music
+S.H.E【我愛你】Official Music Video|華研國際 HIM International Music
+S.H.E【候鳥】Official Music Video|華研國際 HIM International Music
+S.H.E【半糖主義】Official Music Video|華研國際 HIM International Music
+S.H.E【愛呢】Official Music Video|華研國際 HIM International Music
+S.H.E【白色戀歌】Official Music Video|華研國際 HIM International Music
+S.H.E【美麗新世界】Official Music Video|華研國際 HIM International Music
+S.H.E【熱帶雨林】Official Music Video|華研國際 HIM International Music
+S.H.E【愛情的海洋】Official Music Video|華研國際 HIM International Music
+S.H.E【遠方】Official Music Video|華研國際 HIM International Music
+S.H.E【Remember】Official Music Video|華研國際 HIM International Music
+S.H.E【給我多一點】Official Music Video|華研國際 HIM International Music
+S.H.E【I.O.I.O】Official Music Video|華研國際 HIM International Music
+S.H.E【藉口】Official Music Video|華研國際 HIM International Music
+S.H.E【倫敦大橋垮下來】Official Music Video|華研國際 HIM International Music
+S.H.E【Watch Me Shine】Official Music Video|華研國際 HIM International Music
+S.H.E【Only Lonely】Official Music Video|華研國際 HIM International Music
+S.H.E【Yes I Love You】Official Music Video|華研國際 HIM International Music
+S.H.E【無可取代】Official Music Video|華研國際 HIM International Music
+S.H.E【愛上你】Official Music Video|華研國際 HIM International Music
+S.H.E【魔力】Official Music Video|華研國際 HIM International Music
+S.H.E【Always On My Mind】Official Music Video|華研國際 HIM International Music
+S.H.E【天亮了】Official Music Video|華研國際 HIM International Music
+S.H.E【別說對不起】Official Music Video|華研國際 HIM International Music
+S.H.E【H.B.O】Official Music Video|華研國際 HIM International Music
+S.H.E【愛情大魔咒】Official Music Video|華研國際 HIM International Music
+S.H.E【他是我男朋友】Official Music Video|華研國際 HIM International Music
+S.H.E【愛情密碼】Official Music Video|華研國際 HIM International Music
+S.H.E【痛快】Official Music Video|華研國際 HIM International Music
+S.H.E【愛情的海洋 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【Super Star (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【戀人未滿 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【不想長大 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【中國話 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【波斯貓 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【他還是不懂 (Live)】Official Music Video|華研國際 HIM International Music
+S.H.E【五月天 (Live)】Official Music Video|華研國際 HIM International Music
+END SHE
+
+来源页面：https://dimsing.com/ 进入房间点歌界面搜索（房间链接为临时链接）。注：张韶涵/杨丞琳/S.H.E 等长列表标题按页面条目转录；如需逐字核对，建议以页面为准。

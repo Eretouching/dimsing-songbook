@@ -1,0 +1,46 @@
+START 劉歡 count=3
+彎彎的月亮|劉歡
+菊花台 (Live)|李克勤、陳奕迅、劉歡
+情怨|劉歡
+END 劉歡 count=3
+START 毛阿敏 count=2
+渴望|毛阿敏
+相思|毛阿敏
+END 毛阿敏 count=2
+START 韓紅 count=4
+天路|韓紅
+美麗的神話|孫楠、韓紅
+青藏高原|韓紅
+【純享】#孫楠 #韓紅 再現《#美麗的神話》蒙毅將軍玉漱公主宿命般的《神話》愛情浮現眼前｜聲生不息·家年華 Circle Of Sound EP02｜MangoTV|【音樂純享🎶】《聲生不息·家年華》以歌聲串聯中華音樂，邀您共赴這場聽覺盛宴！｜Circle Of Sound｜MangoTV
+END 韓紅 count=4
+START 孫楠 count=3
+美麗的神話|孫楠、韓紅
+只要有你|那英、孫楠
+【純享】#孫楠 #韓紅 再現《#美麗的神話》蒙毅將軍玉漱公主宿命般的《神話》愛情浮現眼前｜聲生不息·家年華 Circle Of Sound EP02｜MangoTV|【音樂純享🎶】《聲生不息·家年華》以歌聲串聯中華音樂，邀您共赴這場聽覺盛宴！｜Circle Of Sound｜MangoTV
+END 孫楠 count=3
+START 那英 count=16 chips 全部16 國語15 粵語1
+夢一場|那英
+回聲|那英
+愛與痛的邊緣|那英
+那英 Na Ying - 夢一場 Just Like A Dream 4K MV (Official 4K UltraHD Video)|Timeless Music
+愛上你等於愛上寂寞|那英
+白天不懂夜的黑|那英
+只要有你|那英、孫楠
+懸崖 (Live)|張信哲、那英
+夢醒了 (2026我來，因為你在巡回演唱會南京站)|那英、宋佳
+出賣|那英
+相約一九九八|那英、王菲
+不管有多苦|那英
+偏心|那英
+征服|那英
+默 - 那英 - 『超高無損音質』【動態歌詞Lyrics】|POP MusicChannel
+兩大歌后王菲 那英合唱《歲月》[影視金曲] | 中國音樂電視 Music TV|中國音樂電視 Music TV
+END 那英 count=16
+START 崔健 count=0
+END 崔健 count=0
+START 竇唯 count=0
+END 竇唯 count=0
+START 黑豹樂隊 count=2
+無地自容|黑豹樂隊
+Don't Break My Heart|黑豹樂隊
+END 黑豹樂隊 count=2

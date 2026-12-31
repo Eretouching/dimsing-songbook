@@ -1,0 +1,327 @@
+已在 DimSing（https://dimsing.com/ 房间遥控页）逐位搜索 8 位歌手，点击搜索时出现的歌手标签（chips），每个标签结果均滚动到底，未登录、未播放、未排队。标签会轮换出现变体，以下为实际出现并提取的标签；格式为 exact title|singer，重复条目按页面原样保留，相同列表注明。
+
+START 陳慧嫻
+[标签 陳慧嫺 歌手·85首，全部55]
+夜機|陳慧嫺
+千千闋歌|陳慧嫺
+飄雪|陳慧嫺
+人生何處不相逢|陳慧嫺
+歸來吧|陳慧嫺官方頻道 Priscilla Chan Official Channel
+玻璃窗的愛|陳慧嫺
+逝去的諾言|陳慧嫺
+傻女|陳慧嫺
+跳舞街|陳慧嫺
+你身邊永是我|陳慧嫺
+幾時再見?!|陳慧嫺
+夜機|Priscilla Chan 陳慧嫻
+與淚抱擁|陳慧嫺
+紅茶館|陳慧嫺
+戀戀風塵|陳慧嫺
+黑夜的豹|陳慧嫺
+忘記悲傷|陳慧嫺
+地球大追踪|陳慧嫺
+凌晨舊戲|陳慧嫺
+秋色|陳慧嫺
+明天仍要繼續|陳慧嫺
+花店|陳慧嫺
+去吧|陳慧嫺
+胡思亂想|陳慧嫺
+夢|陳慧嫺
+變變變|陳慧嫺
+逝去的諾言|Kate James
+Love Me Once Again|陳慧嫺
+夜半歌聲|陳慧嫺
+今天的愛人是誰|陳慧嫺
+秋色|Ting Ting Chan
+陳慧嫺-飄雪|陳慧嫺
+傻女|Ting Ting Chan
+夜機|陳慧嫺
+痴情意外|陳慧嫺
+夜機|陳慧嫺
+千千闋歌|陳慧嫺
+夜機|陳慧嫺
+傻女|陳慧嫺
+千千闋歌|陳慧嫺
+傻女|陳慧嫺
+夜機|陳慧嫺
+夜機|陳慧嫺
+千千闋歌|陳慧嫺
+千千闋歌|陳慧嫺
+夜機|陳慧嫺
+千千闋歌|陳慧嫺
+傻女|陳慧嫺
+千千闋歌|陳慧嫺
+夜機|陳慧嫺
+千千闋歌|陳慧嫺
+傻女|陳慧嫺
+飄雪|陳慧嫺
+夜機|陳慧嫺
+夜機|Priscilla Chan 陳慧嫻
+[标签 Priscilla Chan 陳慧嫻 歌手·2首，全部6]
+陳慧嫻Priscilla Chan - 歸來吧 (1992)｜陳慧嫻Priscilla Chan [繁星演唱會2025主題曲]｜官方 MV Official Music Video|沿途有你2
+夜機|Priscilla Chan 陳慧嫻
+歸來吧|陳慧嫺官方頻道 Priscilla Chan Official Channel
+歸來吧|陳慧嫺官方頻道 Priscilla Chan Official Channel
+歸來吧|陳慧嫺官方頻道 Priscilla Chan Official Channel
+夜機|Priscilla Chan 陳慧嫻
+END 陳慧嫻
+
+START 陳慧琳
+[标签 陳慧琳 & KellyJackie 歌手·1首]
+他約我去迪士尼|陳慧琳 & KellyJackie
+[标签 Kelly Chen 陳慧琳 歌手·3首，全部12]
+(陳慧琳) 花花宇宙|陳慧琳
+陳慧琳|Kelly Chen 陳慧琳
+北極雪|陳慧琳, 馮德倫
+陳慧琳 Kelly Chen - 花花宇宙|陳慧琳 Kelly Chen
+風花雪|Kelly Chen 陳慧琳
+花花宇宙|陳慧琳
+風花雪|Kelly Chen 陳慧琳
+大日子|Kelly Chen 陳慧琳
+誰願放手|Kelly Chen 陳慧琳
+風花雪|Kelly Chen 陳慧琳
+大日子|Kelly Chen 陳慧琳
+風花雪|Kelly Chen 陳慧琳
+[标签 陳慧琳; 李克勤 歌手·1首]
+愛一個人|陳慧琳; 李克勤
+END 陳慧琳
+
+START 鄭秀文
+[标签 鄭秀文 - Sammi Cheng 歌手·3首，全部26]
+鄭秀文 Sammi Cheng - 萬物有時 A Time for Everything (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng ft. LMF -《愛是》Official MV|Timeless Music Hong Kong天碟
+鄭秀文Sammi Cheng -《愛的輓歌》Official MV (刑事偵緝檔案2片尾曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《為何又是這樣錯》Official MV (電影《行運一條龍》插曲)|Timeless Music Hong Kong天碟
+鄭秀文Sammi Cheng -《玻璃鞋》Official MV (電影"嫁個有錢人"主題曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《理想對象》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《問我》Official MV (電影《百份百感覺》插曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《親密關係》Official MV（電影《行運一條龍》主題曲）|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 上帝早已預備 (Touch Mi Live Version) [Official] [官方]|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng ft. 方大同 Khalil Fong -《多得他》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng (feat. 好青年荼毒室) - 愛是… 2.0 Love is… 2.0 (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+Sammi 鄭秀文 - 我們都是這樣長大的|寰亞音樂 Media Asia Music Official Channel
+Sammi 鄭秀文 - 一夜成名 Official MV|寰亞音樂 Media Asia Music Official Channel
+Sammi Cheng 鄭秀文-《如何掉眼淚》|華納音樂 Warner Music Hong Kong
+Sammi Cheng 鄭秀文 - 《不要驚動愛情》|華納音樂 Warner Music Hong Kong
+Sammi Cheng 鄭秀文 - 《獨家試唱》Official MV|華納音樂 Warner Music Hong Kong
+Sammi 鄭秀文 - 好好說 (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng - 千年如一日 (華星40經典金曲演唱會)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 痴痴為你等|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 愛的挽歌|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 為何又是這樣錯|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《談情說愛》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《娃娃看天下》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《苦戀》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 愛的輓歌|Timeless Music Hong Kong天碟
+Sammi Cheng’s 鄭秀文終身美麗卡拉OK版|鄭秀文 - Sammi Cheng
+[标签 Sammi Cheng 鄭秀文 歌手·1首，全部26]
+Sammi Cheng 鄭秀文-《如何掉眼淚》|華納音樂 Warner Music Hong Kong
+Sammi Cheng 鄭秀文 - 《不要驚動愛情》|華納音樂 Warner Music Hong Kong
+Sammi Cheng 鄭秀文 - 《獨家試唱》Official MV|華納音樂 Warner Music Hong Kong
+鄭秀文 Sammi Cheng - 萬物有時 A Time for Everything (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng ft. LMF -《愛是》Official MV|Timeless Music Hong Kong天碟
+鄭秀文Sammi Cheng -《愛的輓歌》Official MV (刑事偵緝檔案2片尾曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《為何又是這樣錯》Official MV (電影《行運一條龍》插曲)|Timeless Music Hong Kong天碟
+鄭秀文Sammi Cheng -《玻璃鞋》Official MV (電影"嫁個有錢人"主題曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《理想對象》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《問我》Official MV (電影《百份百感覺》插曲)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《親密關係》Official MV（電影《行運一條龍》主題曲）|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 上帝早已預備 (Touch Mi Live Version) [Official] [官方]|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng ft. 方大同 Khalil Fong -《多得他》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng (feat. 好青年荼毒室) - 愛是… 2.0 Love is… 2.0 (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+Sammi 鄭秀文 - 我們都是這樣長大的|寰亞音樂 Media Asia Music Official Channel
+Sammi 鄭秀文 - 一夜成名 Official MV|寰亞音樂 Media Asia Music Official Channel
+Sammi 鄭秀文 - 好好說 (Official Music Video)|寰亞音樂 Media Asia Music Official Channel
+鄭秀文 Sammi Cheng - 千年如一日 (華星40經典金曲演唱會)|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 痴痴為你等|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 愛的挽歌|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 為何又是這樣錯|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《談情說愛》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《娃娃看天下》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng -《苦戀》Official MV|Timeless Music Hong Kong天碟
+鄭秀文 Sammi Cheng - 愛的輓歌|Timeless Music Hong Kong天碟
+Sammi Cheng’s 鄭秀文終身美麗卡拉OK版|鄭秀文 - Sammi Cheng
+[另见标签 鄭秀文/許志安 歌手·1首]
+世紀末煙花 (feat. 許志安)(Live)|鄭秀文、許志安
+END 鄭秀文
+
+START 楊千嬅
+[标签 Miriam Yeung 楊千嬅 : MY LIVE TV 歌手·5首，全部5]
+Miriam Yeung - 楊千嬅 -《野孩子》MV|Miriam Yeung 楊千嬅 : MY LIVE TV
+Miriam Yeung - 楊千嬅 -《Miriam Yeung》MV|Miriam Yeung 楊千嬅 : MY LIVE TV
+楊千嬅 MY TREE OF LIVE 世界巡迴演唱會 • 第52場廣州站 • 偷生|Miriam Yeung 楊千嬅 : MY LIVE TV
+You Fa Sheng Guo|Miriam Yeung 楊千嬅 : MY LIVE TV
+Kissing Everywhere|Miriam Yeung 楊千嬅 : MY LIVE TV
+END 楊千嬅
+
+START 容祖兒
+[标签 容祖兒 Joey Yung 歌手·3首，全部50]
+容祖兒 Joey Yung《陽光普照》(Bright Nights) [Official MV]|容祖兒 Joey Yung
+容祖兒 Joey Yung《煙霞》[Official MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《習慣失戀》[Official MV]|英皇娛樂 eeg music
+Joey Yung 容祖兒 - 心淡【字幕歌詞】Cantonese Jyutping Lyrics I 2003年《我的驕傲》專輯。|NKstudio73
+容祖兒 Joey Yung - 記憶棉 cover 張天賦 (音你而來3)[純享 Lyrics MV]|JY backup (祖有預謀)
+容祖兒 Joey Yung《女皇》[電視劇《武則天》主題曲] [Lyrics MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《想得太遠》[Official MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《東京人壽》[Pretty Crazy 巡演特別版]|容祖兒 Joey Yung
+容祖兒 JOEY YUNG《出賣》[Official MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《黃色大門》[MV]|C 23
+Joey Yung 容祖兒 - 心淡 (KTV)|qxbabybabe
+容祖兒 Joey Yung《天之驕女》Official 官方完整版 [首播] [MV]|英皇娛樂 eeg music
+Joey Yung 容祖兒 - 我的驕傲【字幕歌詞】Cantonese Jyutping Lyrics I 2003年《我的驕傲》專輯。|NKstudio73
+容祖兒Joey Yung《我也不想這樣》OFFICIAL官方完整版[LYRICS][HD][歌詞版][MV]|英皇娛樂 eeg music
+容祖兒Joey Yung《借過》OFFICIAL官方完整版[LYRICS][HD][歌詞版][MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung - Medley2: 貪慕虛榮/損友/密友/分身術/為你萬歲/早有預謀 (Another Side Joey My Secret Live 2023 bluray)|JY2 backup
+容祖兒 Joey Yung《但你要甜》(But you are sweet) [Official MV]|容祖兒 Joey Yung
+容祖兒 JOEY YUNG《空港》[MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《心花怒放》[MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《還未》[MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《螢》[Lyric MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《不配》(After All These) [Official MV]|容祖兒 Joey Yung
+容祖兒Joey Yung 黃耀明 - 漩渦(原唱:彭羚/黃耀明) @祖戀明歌音樂會DVD|Ken Siu
+容祖兒 Joey Yung Number 6 Concert 空港 DVD版本|siuma819
+容祖兒 Joey Yung - 密友 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+容祖兒 Joey Yung《Mad About You》[MV]|英皇娛樂 eeg music
+容祖兒 - 告解 (JOEY YUNG Concert Number6 DVD)|SHUNG YAT FONG
+容祖兒 JOEY YUNG《何苦》[Official MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《澎湃 (百老滙廣告歌)》[Official MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《美麗在望》OFFICIAL 官方完整版 [MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung - 逃避你 | 伴奏 | Karaoke | 純音樂|CantoKaraoke 廣東K
+容祖兒 - 想得太遠 (JOEY YUNG Concert Number6 DVD)|SHUNG YAT FONG
+容祖兒 Joey Yung《夢路》Official 官方完整版 [首播] [MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《Goodbye》[Official MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung - 爭氣 + 怯（w/ 炎明熹 Gigi Yim）｜K歌之王 陳輝陽作品演唱會 第三場｜2026.07.26|crazyyy.
+容祖兒 JOEY YUNG《你說得對》[MV]|英皇娛樂 eeg music
+容祖兒 JOEY YUNG《上次坐飛機》OFFICIAL官方完整版[LYRICS][HD][歌詞版][MV]|英皇娛樂 eeg music
+容祖兒 Joey Yung《出色》[Official MV]|英皇娛樂 eeg music
+【容祖兒Joey yung 】Pretty Crazy演唱會 2019- Dear Jane 「不許你注定一人」|Jys
+陳奕迅 [痛愛] Live (Full Length Enhanced Audio 拉闊音樂會 Joey Yung x Eason Chan 容祖兒 X 陳奕迅) CC字幕 Stabilization|story1234
+一些刻在DNA裏的粵語歌！容祖兒Joey Yung《心淡》是多少人分手以後都會聽的歌【歡迎訂閲咪咕MiGu官方頻道】|咪咕官方頻道 MiGu Official Channel
+痛愛 - 容祖兒 Joey Yung （歌詞版）|Music AM Lyrics
+［25+ 英皇羣星演唱會2026 ] 《怯》《痛愛》 《逃避你》 #容祖兒 #joeyyung|CKS v Channel
+續集 (劇集 "On Call 36小時 II" 主題曲)|Joey Yung 容祖兒
+我的驕傲|Joey Yung (容祖兒)
+陪我長大|Joey Yung 容祖兒
+候鳥樹|容祖兒 Joey Yung
+最後一課|Joey Yung (容祖兒)
+零時零分|Joey Yung 容祖兒
+心病|容祖兒 Joey Yung
+[标签 容祖兒 李克勤 歌手·1首，全部12]
+刻不容緩|李克勤、容祖兒
+刻不容緩 (Live)|李克勤、容祖兒
+刻不容緩|李克勤、容祖兒
+相愛很難|容祖兒、李克勤
+相愛很難|容祖兒、李克勤
+容祖兒 李克勤 - 刻不容緩 | 伴奏 | Karaoke | 純音樂|CantoKaraoke 廣東K
+紙牌屋 (Live)|容祖兒、李克勤
+偷偷摸摸|容祖兒、李克勤
+愛不釋手 (Live)|容祖兒、李克勤
+緣份|容祖兒_李克勤
+心淡|容祖兒_李克勤
+刻不容緩|容祖兒_李克勤
+[标签 Joey Yung 容祖兒 歌手·1首，全部50]
+与标签「容祖兒 Joey Yung」50条完全相同、顺序相同。
+[标签 容祖兒,李克勤 歌手·1首，全部8]
+緣份|容祖兒_李克勤
+心淡|容祖兒_李克勤
+容祖兒 李克勤 - 刻不容緩 | 伴奏 | Karaoke | 純音樂|CantoKaraoke 廣東K
+相愛很難|容祖兒_李克勤
+一拍兩散/罪人|容祖兒, 李克勤
+紙牌屋 (Live)|容祖兒、李克勤
+偷偷摸摸|容祖兒、李克勤
+愛不釋手 (Live)|容祖兒、李克勤
+END 容祖兒
+
+START 梁詠琪
+[标签 Gigi Leung 梁詠琪官方專屬頻道 歌手·5首，全部3]
+散心|Gigi Leung 梁詠琪官方專屬頻道
+得不到的愛|Gigi Leung 梁詠琪官方專屬頻道
+煙火|Gigi Leung 梁詠琪官方專屬頻道
+[标签 Gigi Leung 梁詠琪 歌手·1首，全部14]
+梁詠琪 Gigi Leung - 灰姑娘 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+梁詠琪 Gigi Leung《灰姑娘》Music Video [2000]|Y2K Music
+梁詠琪 Gigi Leung - 煙霧瀰漫 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+Gigi Leung 梁詠琪 - 灰姑娘【字幕歌詞】Cantonese Jyutping Lyrics I 2000年《花火》專輯|NKstudio73
+梁詠琪 Gigi Leung - 嫌棄 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+梁詠琪 Gigi Leung - 限期 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+梁詠琪 Gigi Leung - 迫不得已 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+梁詠琪 Gigi Leung - 他喜歡的是你 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+Leo Ku 古巨基 / Gigi Leung 梁詠琪 - 許願【字幕歌詞】Chinese Pinyin Lyrics I 1999年古巨基《Leo Ku》，梁詠琪《新鮮》專輯。|NKstudio73
+灰姑娘|Gigi Leung (梁詠琪)
+散心|Gigi Leung 梁詠琪官方專屬頻道
+得不到的愛|Gigi Leung 梁詠琪官方專屬頻道
+I'll Be Loving You|Gigi Leung (梁詠琪)
+煙火|Gigi Leung 梁詠琪官方專屬頻道
+END 梁詠琪
+
+START 古巨基
+[标签 古巨基 Leo Ku 歌手·13首，全部25]
+Leo Ku 古巨基 / Gigi Leung 梁詠琪 - 許願【字幕歌詞】Chinese Pinyin Lyrics I 1999年古巨基《Leo Ku》，梁詠琪《新鮮》專輯。|NKstudio73
+古巨基 Leo Ku - 愛神 (Official Music Video)|Timeless Music Hong Kong天碟
+古巨基 Leo Ku -《天才與白痴》Official MV|Timeless Music Hong Kong天碟
+古巨基 Leo Ku 《初心》[Official MV]|古巨基 Leo Ku
+古巨基 Leo Ku -《愛回家》Official MV|Timeless Music Hong Kong天碟
+古巨基 Leo Ku/ 周慧敏 Vivian Chow -《愛得太遲》(合唱版) Official MV|Timeless Music Hong Kong天碟
+古巨基Leo Ku《Shirley》[Lyrics MV]|英皇娛樂 eeg music
+古巨基 Leo Ku - 飄流教室 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+古巨基 Leo Ku -《Monica》Official MV|Timeless Music Hong Kong天碟
+古巨基 Leo Ku - 苦浪漫 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+古巨基 Leo Ku - 殉情記 [歌詞同步/粵拼字幕][Jyutping Lyrics]|C90s 港仔音樂
+古巨基 Leo Ku & 應智越 MrLittleCat《心跳回憶》 (Heartbeat Memory) [Official MV]|古巨基 Leo Ku
+古巨基Leo Ku《明天》[Lyrics MV]|英皇娛樂 eeg music
+古巨基 MC 張天賦《自我安慰》(Self-comfort) [Official MV]|古巨基 Leo Ku
+古巨基 Kuson Lorraine《You are my sunshine》 [Official MV]|古巨基 Leo Ku
+古巨基 Tyson Yoshi《2nd Favourite 第二最愛》 [Official MV]|古巨基 Leo Ku
+歡樂今宵|Ku Leo (古巨基)
+錢錢錢錢|Ku Leo (古巨基)
+飄流教室|古巨基 Leo Ku
+Ni Sheng|古巨基 Leo Ku
+地球很危險|古巨基 Leo Ku
+Money Money & Money|古巨基 Leo Ku
+Injury|古巨基 Leo Ku
+Floating Classroom|古巨基 Leo Ku
+Cupid|古巨基 Leo Ku
+[标签 Ku Leo (古巨基) 歌手·4首，全部25]
+与标签「古巨基 Leo Ku」25条完全相同、顺序相同。
+END 古巨基
+
+START 許志安
+[标签 Andy Hui 許志安 歌手·14首，全部24]
+許志安 Andy Hui - 會過去的｜K歌之王 陳輝陽作品演唱會 第二場｜2026.07.25|香港人唱廣東歌
+半天假|Andy Hui 許志安
+天下之大|Andy Hui 許志安
+心靈相通|Andy Hui 許志安
+大愛|Andy Hui 許志安
+美中不足|Andy Hui 許志安
+一步一生|Andy Hui 許志安
+豬先生|Andy Hui 許志安
+一千次日落|Andy Hui 許志安
+如初|Andy Hui 許志安
+每個人的戰爭|Andy Hui 許志安
+心血|Andy Hui 許志安
+半天假 卡啦OK版|Andy Hui 許志安
+ONGOING|Andy Hui 許志安
+世紀末煙花|Andy Hui 許志安
+教我如何不愛他|Andy Hui 許志安
+心靈相通|Hui Andy (許志安)
+灰飛煙滅|Andy Hui 許志安
+我還能愛誰|Andy Hui 許志安
+未簽收|Andy Hui 許志安
+Yi Jia Di|Andy Hui 許志安
+Xin Xie|Andy Hui 許志安
+Ban Tian Jia|Andy Hui 許志安
+Yu Hou|Andy Hui 許志安
+[标签 Hui Andy (許志安) 歌手·2首，全部24]
+与标签「Andy Hui 許志安」24条完全相同、顺序相同。
+[标签 許志安/葉德嫻 歌手·1首]
+（无结果）
+[标签 許志安 & 葉德嫻 歌手·3首，全部2]
+流金歲月|葉德嫻 & 許志安
+許志安 葉德嫻 - 美中不足 KTV|Maggie C
+[标签 許志安 feat 車婉婉 歌手·1首，全部1]
+會過去的|許志安 feat. 車婉婉
+[标签 許志安 & 車婉婉 歌手·1首，全部1]
+《Concert YY 黃偉文作品展演唱會》許志安&車婉婉 - 會過去的 LIVE HD 1080P|Randy M.
+[另见标签 鄭秀文/許志安 歌手·1首]
+世紀末煙花 (feat. 許志安)(Live)|鄭秀文、許志安
+END 許志安

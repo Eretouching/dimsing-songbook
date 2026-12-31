@@ -1,0 +1,1348 @@
+DimSing singer补抓 merge report
+apply=True date=2026-12-30
+Before: {'cantonese': 7116, 'mandarin': 4107, 'unknown-lang': 368} total=11591
+Removed within-file duplicate titles: 15
+  dup-removed ('cantonese', '越吻越傷心 / 原來你什麼都不要', '張學友', 'dup of 越吻越傷心 + 原來你什麼都不要|張學友')
+  dup-removed ('mandarin', '明天我要嫁給你', '周華健', 'dup of 明天我要嫁給你|王菲')
+  dup-removed ('mandarin', '至少還有你', '周華健', 'dup of 至少還有你|張國榮')
+  dup-removed ('mandarin', '凡人歌', '李宗盛', 'dup of 凡人歌|李宗盛')
+  dup-removed ('mandarin', '我是真的愛你', '李宗盛', 'dup of 我是真的愛你|李宗盛')
+  dup-removed ('mandarin', '領悟', '李宗盛', 'dup of 領悟|林憶蓮')
+  dup-removed ('mandarin', '寂寞難耐', '李宗盛', 'dup of 寂寞難耐|李宗盛')
+  dup-removed ('mandarin', '山丘', '李宗盛', 'dup of 山丘|李宗盛')
+  dup-removed ('mandarin', '鬼迷心竅', '李宗盛', 'dup of 鬼迷心竅|李宗盛')
+  dup-removed ('mandarin', '當愛已成往事', '李宗盛、林憶蓮', 'dup of 當愛已成往事|張國榮')
+  dup-removed ('mandarin', '陰天', '李宗盛', 'dup of 陰天|李宗盛')
+  dup-removed ('mandarin', '因為單身的緣故', '李宗盛', 'dup of 因為單身的緣故|李宗盛')
+  dup-removed ('mandarin', '我曾用心愛著你', '李宗盛', 'dup of 我曾用心愛著你|潘美辰')
+  dup-removed ('mandarin', '同一道菜', '於文文', 'dup of 同一道菜|於文文')
+  dup-removed ('mandarin', '約定', '周蕙、於文文', 'dup of 約定|周蕙')
+Removed mandarin both-lang copies (same title+same singer in cantonese): 184
+伍佰 attribution fixes: [('mandarin', '最初的地方', 'CJF168'), ('mandarin', '一個人', 'WCY Music Studio')]
+Added new: cantonese=586 mandarin=387 unknown=0 total=973
+After: cantonese=7701, mandarin=4296, unknown-lang=368 total rows=12365
+Verify: cantonese: 7701 rows, duplicate normalised titles: 0 [] | mandarin: 4296 rows, duplicate normalised titles: 0 [] | unknown-lang: 368 rows, duplicate normalised titles: 0 []
+
+Per-singer (before = clean entries with singer in singer-field 粵/國/未知 at first section; added = new unique titles):
+A-Lin: raw=73 before 粵6/國23/未知0 added=35 dup=16 junk=22 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 以前，以後|A-Lin [mandarin]; 大大的擁抱|A-Lin [mandarin]; 幸福了 然後呢|A-Lin [mandarin]; 我們會更好的|A-Lin [mandarin]; 現在我很幸福|A-Lin [mandarin]; 我能體諒|A-Lin [mandarin]; 分手需要練習的|A-Lin [mandarin]; 荒唐|A-Lin [mandarin]; 聊聊天|A-Lin [mandarin]; 未單身|A-Lin [mandarin]; 我心已打烊|A-Lin [mandarin]; 我笑到哭了|A-Lin [mandarin]; 我值得|A-Lin [mandarin]; 難過還是要在一起|A-Lin [mandarin]; 不是不滿足|A-Lin [mandarin]; 圍城|A-Lin [mandarin]; 愛的蹦蹦|A-Lin [mandarin]; 我還是會|A-Lin [mandarin]; 我明白|A-Lin [mandarin]; 不是每段愛情都有美好回憶|A-Lin [mandarin]; 好，誰都別說|A-Lin [mandarin]; 不是所有人都是你的真愛|A-Lin [mandarin]; 不要不要的|A-Lin [mandarin]; 離開的時候|A-Lin [mandarin]; 不要浪費|A-Lin [mandarin]; 忘不了你|A-Lin [mandarin]; 最後的晚餐|A-Lin [mandarin]; 不要裝熟|A-Lin [mandarin]; 逃避沒有不好|A-Lin [mandarin]; 愛的歌|A-Lin [mandarin]; 你點的歌救了我|A-Lin [mandarin]; 我不想念|A-Lin [mandarin]; 藍色天空|A-Lin [mandarin]; 我會啦|A-Lin [mandarin]; 難得孤寂|A-Lin [mandarin]
+王菲: raw=113 before 粵49/國34/未知3 added=32 dup=73 junk=8 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 相約1998|王菲、那英 [cantonese]; 清風徐來|王菲 [cantonese]; 悶|王菲 [cantonese]; 彼岸花|王菲 [cantonese]; 浮躁|王菲 [cantonese]; 掙脫|王菲 [cantonese]; 再見螢火蟲|王菲 [cantonese]; 你快樂(所以我快樂) You’re Happy (So I’m Happy)|王菲 [cantonese]; 影子|王菲 [cantonese]; 臉|王菲 [cantonese]; 半途而廢|王菲 [cantonese]; 守望麥田|王菲 [cantonese]; 童|王菲 [cantonese]; 掃興|王菲 [cantonese]; 當時的月亮|王菲 [cantonese]; 只願為你守著約|王菲 [cantonese]; 新房客|王菲 [cantonese]; 阿修羅|王菲 [cantonese]; 寒武紀|王菲 [cantonese]; 流浪的紅舞鞋|王菲 [cantonese]; 白癡|王菲 [cantonese]; 小聰明|王菲 [cantonese]; 懷念|王菲 [cantonese]; 如果你是假的|王菲 [cantonese]; 陽寶|王菲 [cantonese]; 夜會|王菲 [cantonese]; 推翻|王菲 [cantonese]; 美錯|王菲 [cantonese]; 你也不用送花|王菲 [cantonese]; 光之翼|王菲 [cantonese]; 夜妝|王菲 [cantonese]; 過眼雲煙|王菲 [cantonese]
+馮允謙: raw=72 before 粵37/國0/未知0 added=30 dup=38 junk=4 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 遠在眼前|馮允謙 [cantonese]; 地球來的人|馮允謙 [cantonese]; 思念即地獄|馮允謙 [cantonese]; 蘇富比|馮允謙 [cantonese]; JAY FUNG儀態訓練學院|馮允謙 [cantonese]; 吉卜力|馮允謙 [cantonese]; 然之後|馮允謙 [cantonese]; 山旮旯|馮允謙 [cantonese]; 尋找白金漢之You're My Buckingham|馮允謙 [cantonese]; 後知後覺|馮允謙 [cantonese]; Break Your Heart|馮允謙 [cantonese]; 愛斯基摩人之吻|馮允謙 [cantonese]; Me and the Moon (Live) | Album Launch Party|馮允謙 [cantonese]; Turn Out the Light|馮允謙 [cantonese]; 膽量鍛鍊之旅|馮允謙 [cantonese]; 收到收到|馮允謙 [cantonese]; Easy as 1, 2, 3|馮允謙 [cantonese]; Full Moon Party|馮允謙 [cantonese]; Close to the Edge|馮允謙 [cantonese]; See Through Ya|馮允謙 [cantonese]; Can’t Stop Myself Tonight|馮允謙 [cantonese]; 想想想|馮允謙 [cantonese]; I'll Make It Home Before Christmas Day|馮允謙 [cantonese]; Days, They've Gone Too Soon|馮允謙 [cantonese]; 年月匆匆|馮允謙 [cantonese]; All That I Want|馮允謙、Marf 邱彥筒 [cantonese]; How Many Times|馮允謙 [cantonese]; Up and Down|馮允謙 [cantonese]; Not Too Far Away|馮允謙 [cantonese]; Ghibli|馮允謙 [cantonese]
+鄭中基: raw=46 before 粵50/國6/未知0 added=22 dup=24 junk=0 unrelated=0 src=batch-suyongkang.txt
+  NEW: 宿醉|鄭中基 [cantonese]; 八百里長途|鄭中基 [cantonese]; 情深|鄭中基 [cantonese]; 玩咗先至瞓|鄭中基 [cantonese]; 相對論|鄭中基 [cantonese]; 給朋友|鄭中基 [cantonese]; 半個我|鄭中基 [cantonese]; 情愛兩難|鄭中基 [cantonese]; 真朋友|鄭中基 [cantonese]; 只要你愛我|鄭中基 [cantonese]; 愛不怕|鄭中基 [cantonese]; 看穿|鄭中基 [cantonese]; 看穿我的心|鄭中基 [cantonese]; 時間人物地點|鄭中基 [cantonese]; 離別的意義|鄭中基 [cantonese]; 我真的可以|鄭中基 [cantonese]; 一千種不放心|鄭中基 [cantonese]; 如果沒有你在身邊的時候|鄭中基 [cantonese]; 別愛我|鄭中基 [cantonese]; 別哭|鄭中基 [cantonese]; 想念你的愛|鄭中基 [cantonese]; 我真的願意|鄭中基 [cantonese]
+譚詠麟: raw=148 before 粵84/國0/未知0 added=22 dup=102 junk=24 unrelated=0 src=batch-zhangguorong.txt
+  NEW: 無言感激|譚詠麟 [cantonese]; 也曾相識|譚詠麟 [cantonese]; 相識非偶然|譚詠麟 [cantonese]; 世界停頓|譚詠麟 [cantonese]; 變奏|譚詠麟 [cantonese]; 飛馬|譚詠麟 [cantonese]; 卡拉永遠OK (Future Underworld Mix)|譚詠麟 [cantonese]; 傲骨|譚詠麟 [cantonese]; 朋友 (朋友)|譚詠麟 [cantonese]; 小生怕怕|譚詠麟 [cantonese]; 小珊瑚|譚詠麟 [cantonese]; 仍在夢裏|譚詠麟 [cantonese]; 計時炸彈|譚詠麟 [cantonese]; 半夢半醒之間|譚詠麟 [cantonese]; 黑色快車|譚詠麟 [cantonese]; 怎可忘記|譚詠麟 [cantonese]; 在乎|譚詠麟 [cantonese]; 曾經|譚詠麟 [cantonese]; 友誼永在|譚詠麟 [cantonese]; 暴風女神|譚詠麟 [cantonese]; 你個野壞左呀|譚詠麟 [cantonese]; 魔鬼之女|譚詠麟(深度音像店) [cantonese]
+洪嘉豪: raw=49 before 粵28/國1/未知0 added=20 dup=24 junk=5 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 黑玻璃|洪嘉豪 [cantonese]; 及時行樂|洪嘉豪 [cantonese]; 戒糖失敗|洪嘉豪 [cantonese]; 逆時車站|洪嘉豪 [cantonese]; 主角光環|洪嘉豪 [cantonese]; 窮小子|洪嘉豪 [cantonese]; 污糟兒|洪嘉豪 [cantonese]; 拜託|洪嘉豪 [cantonese]; 下世愛你|洪嘉豪 [cantonese]; 自問自答|洪嘉豪 [cantonese]; 一筆滿意|洪嘉豪 [cantonese]; 十號儲物櫃|洪嘉豪 [cantonese]; 洗面|洪嘉豪 [cantonese]; 救|洪嘉豪 [cantonese]; 別放手|洪嘉豪 [cantonese]; 衰仔樂園|洪嘉豪 [cantonese]; 閃光|洪嘉豪 [cantonese]; 防火門|洪嘉豪 [cantonese]; 二損一|洪嘉豪 [cantonese]; Time Travel x The Last Mad Surge of Youth|洪嘉豪 [cantonese]
+方大同: raw=43 before 粵1/國19/未知0 added=19 dup=19 junk=5 unrelated=0 src=batch-gebilaofan.txt
+  NEW: Rosy|方大同 [mandarin]; 黑洞裏|方大同 [mandarin]; Wonderful Tonight|方大同 [mandarin]; 小小蟲|方大同 [mandarin]; Singalongsong|方大同 [mandarin]; Sorry|方大同 [mandarin]; Nothing's Gonna Change My Love For You|方大同 [mandarin]; BB88|方大同 [mandarin]; 黑白|方大同 [mandarin]; 狂潮|方大同 [mandarin]; 回留|方大同 [mandarin]; 因為你|方大同 [mandarin]; 偷笑|方大同 [mandarin]; Gotta Make A Change|方大同 [mandarin]; Billie jean|方大同 [mandarin]; Definition of Love (關於愛的定義)|方大同 [mandarin]; Close To You (千紙鶴)|方大同 [mandarin]; Unforgivable (放不過自己)|方大同 [mandarin]; Orange Moon|方大同 [mandarin]
+汪蘇瀧: raw=31 before 粵1/國26/未知2 added=19 dup=12 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 銀河|汪蘇瀧 [mandarin]; 苦笑|汪蘇瀧 [mandarin]; 不服|汪蘇瀧 [mandarin]; 全城熱戀|汪蘇瀧 [mandarin]; 地動山搖|汪蘇瀧 [mandarin]; 眼淚落下之前|汪蘇瀧 [mandarin]; 霧都孤兒|汪蘇瀧 [mandarin]; 千古|汪蘇瀧 [mandarin]; 專屬味道|汪蘇瀧 [mandarin]; 隨便|汪蘇瀧 [mandarin]; 他的愛|汪蘇瀧 [mandarin]; 巴赫舊約|汪蘇瀧 [mandarin]; 晴|汪蘇瀧 [mandarin]; 三國殺|汪蘇瀧 [mandarin]; 放不下|汪蘇瀧 [mandarin]; 吵架歌|汪蘇瀧 [mandarin]; 唯你懂我心|汪蘇瀧 [mandarin]; 埋葬冬天|汪蘇瀧 [mandarin]; 愛讓我勇敢|汪蘇瀧 [mandarin]
+謝霆鋒: raw=55 before 粵37/國4/未知0 added=19 dup=36 junk=0 unrelated=0 src=batch-suyongkang.txt
+  NEW: 曝光|謝霆鋒 [cantonese]; 苦海孤雛|謝霆鋒 [cantonese]; 今生共相伴|謝霆鋒 [cantonese]; 你不會了解|謝霆鋒 [cantonese]; 勇者之歌|謝霆鋒 [cantonese]; 我沒有|謝霆鋒 [cantonese]; 不枉|謝霆鋒 [cantonese]; 無形傷痕|謝霆鋒 [cantonese]; 讓我們走下去|謝霆鋒 [cantonese]; 塑造|謝霆鋒 [cantonese]; 如果沒有妳|謝霆鋒 [cantonese]; 我就是我|謝霆鋒 [cantonese]; 愛你的宿命|謝霆鋒 [cantonese]; 不做他|謝霆鋒 [cantonese]; 我們這裡還有魚|謝霆鋒 [cantonese]; 只要你幸福|謝霆鋒 [cantonese]; 不留痕跡|謝霆鋒 [cantonese]; 你微笑時好美|謝霆鋒 [cantonese]; 這是我的路|謝霆鋒 [cantonese]
+楊丞琳: raw=33 before 粵0/國30/未知0 added=18 dup=15 junk=0 unrelated=0 src=batch-caiyilin.txt
+  NEW: 一千零一個願望 1001 Wishes|楊丞琳 [mandarin]; 任意門|楊丞琳 [mandarin]; 我們都傻了|楊丞琳 [mandarin]; 曬焦的一雙耳朵|楊丞琳 [mandarin]; 缺氧|楊丞琳 [mandarin]; 小茉莉|楊丞琳 [mandarin]; 為愛啟程|楊丞琳 [mandarin]; 在你懷裡的微笑|楊丞琳 [mandarin]; 青春鬥|楊丞琳 [mandarin]; 半熟宣言 Half-Ripe Declaration|楊丞琳 [mandarin]; 像是一顆星星|楊丞琳 [mandarin]; 漂流浴|楊丞琳 [mandarin]; 愛，啟程|楊丞琳 [mandarin]; 重新認識我 Re-know Me|楊丞琳 [mandarin]; 結痂|楊丞琳 [mandarin]; 一小節休息|楊丞琳 [mandarin]; Bad Lady|楊丞琳 [mandarin]; 天使之翼|楊丞琳 [mandarin]
+側田: raw=73 before 粵22/國1/未知0 added=18 dup=37 junk=18 unrelated=0 src=batch-daming.txt
+  NEW: Kong|側田 [cantonese]; 運|側田 [cantonese]; 頭條新聞|側田 [cantonese]; 走音|側田 [cantonese]; 咖啡因萬歲|側田 [cantonese]; 很想很想説再見|側田 [cantonese]; 信口開河|側田 [cantonese]; 半杯入魂|側田 [cantonese]; 無言無語|側田 [cantonese]; Volar|側田 [cantonese]; 山歌|側田 [cantonese]; 雲|側田 [cantonese]; 您好|側田 [cantonese]; 無限大|側田 [cantonese]; UPSIDEDOWN|側田 [cantonese]; 門徒|側田 [cantonese]; 命書|側田 [cantonese]; Thirty Days|側田 [cantonese]
+薛凱琪: raw=54 before 粵22/國8/未知0 added=18 dup=36 junk=0 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 我不是丘比特|周國賢、薛凱琪 [cantonese]; Qian Cai|薛凱琪 [cantonese]; Yi Ge Ren Yi Zhi Deng|薛凱琪 [cantonese]; Wo Xiang Liu Di|薛凱琪 [cantonese]; 不要怕|薛凱琪 [cantonese]; 小黑與我|薛凱琪 [cantonese]; 一人晚餐 二人世界|薛凱琪 [cantonese]; 小峽谷之1234|薛凱琪 [cantonese]; 慕容雪|薛凱琪 [cantonese]; 小童軍|薛凱琪 [cantonese]; 迷路的詩|薛凱琪 [cantonese]; 我不需要Tiffany|薛凱琪 [cantonese]; 愛過|薛凱琪 [cantonese]; 886|薛凱琪 [cantonese]; 冷笑話|薛凱琪 [cantonese]; 黑咖啡|薛凱琪 [cantonese]; 我總是這樣長大|薛凱琪 [cantonese]; 一二三四|薛凱琪 [cantonese]
+蘇永康: raw=42 before 粵19/國5/未知0 added=17 dup=23 junk=2 unrelated=0 src=batch-suyongkang.txt
+  NEW: 我傷心|蘇永康 [cantonese]; 有過你|蘇永康 [cantonese]; 誰明白我|蘇永康 [cantonese]; 我愛你太深|蘇永康 [cantonese]; 我最愛的歌|蘇永康 [cantonese]; 不一樣的夏|蘇永康 [cantonese]; 愛似狂潮|蘇永康 [cantonese]; 不要離開我|蘇永康 [cantonese]; 不想你認錯|蘇永康 [cantonese]; 她愛了我好久|蘇永康 [cantonese]; 下一個永遠|蘇永康 [cantonese]; 戀愛後的人|蘇永康 [cantonese]; 只想聽你的聲音|蘇永康 [cantonese]; 其實我很擔心|蘇永康 [cantonese]; 悲傷止步|蘇永康 [cantonese]; 我為我生存|蘇永康 [cantonese]; 親愛的您|蘇永康 [cantonese]
+周深: raw=31 before 粵0/國34/未知1 added=16 dup=15 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 浮光|周深 [mandarin]; 等著我|周深 [mandarin]; 不群|周深 [mandarin]; 來啊|周深 [mandarin]; 深深的|周深 [mandarin]; 浮游|周深 [mandarin]; 借夢|周深 [mandarin]; 聽我說|周深 [mandarin]; 我以渺小愛你|周深 [mandarin]; 雲端|周深 [mandarin]; Rubia|周深 [mandarin]; 親愛的旅人啊|周深 [mandarin]; 請我不改|周深 [mandarin]; 願得一心人|周深 [mandarin]; 反深代詞|周深 [mandarin]; 一縷執念|周深 [mandarin]
+蔡依林: raw=32 before 粵0/國20/未知0 added=15 dup=12 junk=3 unrelated=2 src=batch-caiyilin.txt
+  NEW: 野蠻遊戲|蔡依林 [mandarin]; 許願池的希臘少女|蔡依林 [mandarin]; 看我72變|蔡依林 [mandarin]; 招牌動作|蔡依林 [mandarin]; 馬德里不思議|蔡依林 [mandarin]; 離人節|蔡依林 [mandarin]; 怕什麼|蔡依林 [mandarin]; 最終話|蔡依林 [mandarin]; 酸甜|蔡依林 [mandarin]; 桃花源|蔡依林 [mandarin]; 天空|蔡依林 [mandarin]; 布拉格廣場|蔡依林 [mandarin]; 戀我癖|蔡依林 [mandarin]; 我要的選擇|蔡依林 [mandarin]; 愛情三十六計|蔡依林 [mandarin]
+孫燕姿: raw=42 before 粵0/國26/未知24 added=15 dup=27 junk=0 unrelated=0 src=batch-caiyilin.txt
+  NEW: 逆光|孫燕姿 [mandarin]; Back Lighting|孫燕姿 Sun Yanzi [mandarin]; 克卜勒|孫燕姿 [mandarin]; 神奇|孫燕姿 [mandarin]; 愛情證書|孫燕姿 [mandarin]; 同類|孫燕姿 [mandarin]; 我不愛|孫燕姿 [mandarin]; 逃亡|孫燕姿 [mandarin]; 天越亮夜越黑|孫燕姿 [mandarin]; 當冬夜漸暖|孫燕姿 [mandarin]; 半句再見|孫燕姿 [mandarin]; 和平|孫燕姿 [mandarin]; 直來直往|孫燕姿 [mandarin]; 明天的記憶|孫燕姿 [mandarin]; 夢不落|孫燕姿 [mandarin]
+Beyond: raw=41 before 粵24/國0/未知0 added=15 dup=26 junk=0 unrelated=0 src=batch-denglijun.txt
+  NEW: 未曾後悔|Beyond [cantonese]; 遙望|Beyond [cantonese]; 霧|Beyond [cantonese]; 嘆息|Beyond [cantonese]; 農民|Beyond [cantonese]; 活著便精彩|Beyond [cantonese]; 再見理想|Beyond [cantonese]; 抗戰二十年|Beyond [cantonese]; 歲月無聲|Beyond [cantonese]; 罪|Beyond [cantonese]; 昔日舞曲|Beyond [cantonese]; 俾面派對|Beyond [cantonese]; 時日無多|Beyond [cantonese]; 文武英傑宣言|Beyond [cantonese]; 金屬狂人|Beyond [cantonese]
+陳綺貞: raw=25 before 粵0/國20/未知0 added=15 dup=10 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 吉他手|陳綺貞 [mandarin]; 我喜歡上你時的內心活動|陳綺貞 [mandarin]; 雨水一盒|陳綺貞 [mandarin]; 送你|陳綺貞 [mandarin]; 夏天蒙太奇|陳綺貞 [mandarin]; 跳舞的星星|陳綺貞 [mandarin]; 沙發海|陳綺貞 [mandarin]; 微涼的你|陳綺貞 [mandarin]; 小塵埃|陳綺貞 [mandarin]; 和平之月|陳綺貞 [mandarin]; 時間的歌|陳綺貞 [mandarin]; 失敗者的飛翔|陳綺貞 [mandarin]; 殘缺的彩虹|陳綺貞 [mandarin]; 流浪者之歌|陳綺貞 [mandarin]; Self|陳綺貞 [mandarin]
+陳小春: raw=47 before 粵22/國3/未知0 added=15 dup=31 junk=1 unrelated=0 src=batch-suyongkang.txt
+  NEW: 大件事|陳小春 [cantonese]; 一定要幸福|陳小春 [cantonese]; 她在睡前哭泣|陳小春 [cantonese]; 無所謂|陳小春 [cantonese]; 小春的故事|陳小春 [cantonese]; 情瘤感菌|陳小春 [cantonese]; 我不是一個好人|陳小春 [cantonese]; 我夠了|陳小春 [cantonese]; 離不開你|陳小春 [cantonese]; 下半生|陳小春 [cantonese]; 沒人愛我|陳小春 [cantonese]; 我不是我自己|陳小春 [cantonese]; 多謝老天爺|陳小春 [cantonese]; 小春|陳小春 [cantonese]; 愛我的人|陳小春 [cantonese]
+麥浚龍: raw=71 before 粵29/國0/未知0 added=15 dup=55 junk=1 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 瑕疵|麥浚龍 [cantonese]; 金剛圈|麥浚龍 [cantonese]; 雌雄同體|麥浚龍 [cantonese]; 困獸 28|麥浚龍 [cantonese]; 劊子手最後一夜|麥浚龍 [cantonese]; 初開|麥浚龍 [cantonese]; 寂寞就如|麥浚龍 [cantonese]; 成魔之路|麥浚龍 [cantonese]; 你前來 我過去|麥浚龍 [cantonese]; 無窮|麥浚龍 [cantonese]; 我們的電車上|麥浚龍 [cantonese]; 暴烈·34|麥浚龍 [cantonese]; 結|麥浚龍 [cantonese]; 暴烈．34|Juno 麥浚龍 [cantonese]; 困獸．28|Juno 麥浚龍 [cantonese]
+MIRROR: raw=102 before 粵71/國1/未知0 added=15 dup=87 junk=0 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: DNA Is U|MIRROR [cantonese]; 手印|MIRROR [cantonese]; WARRIOR|MIRROR [cantonese]; RUMOURS|MIRROR [cantonese]; Hunt You Down|MIRROR [cantonese]; ON|MIRROR [cantonese]; BOSS|MIRROR [cantonese]; ASAP|MIRROR [cantonese]; Reflection|MIRROR [cantonese]; 破鏡|MIRROR [cantonese]; All In One|MIRROR [cantonese]; Day 0|MIRROR [cantonese]; Back in the Game|MIRROR [cantonese]; Fever|MIRROR [cantonese]; Stellar Moments of Humankind|MIRROR [cantonese]
+連詩雅: raw=24 before 粵19/國0/未知0 added=14 dup=10 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 你要幸福的|連詩雅 [cantonese]; 幸福太短|連詩雅 [cantonese]; 那些我愛過的人|連詩雅 [cantonese]; 爭分奪秒|連詩雅 [cantonese]; 因為是她|連詩雅 [cantonese]; 你睡醒了嗎|連詩雅 [cantonese]; 讓我分一分鐘愛你|連詩雅 [cantonese]; 不散|連詩雅 [cantonese]; 愛太遠|連詩雅 [cantonese]; 仍能情深嗎|連詩雅 [cantonese]; 誰想跟你做朋友|連詩雅 [cantonese]; 飛魚|連詩雅 [cantonese]; 小紅帽|連詩雅 [cantonese]; 浪漫世紀|連詩雅 [cantonese]
+王菀之: raw=30 before 粵28/國0/未知0 added=14 dup=16 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 雷電|王菀之 [cantonese]; 小團圓|王菀之 [cantonese]; 詩情|王菀之 [cantonese]; 天堂有路|王菀之 [cantonese]; 安妮·法蘭克|王菀之 [cantonese]; 碧玉|王菀之 [cantonese]; 把戲|王菀之 [cantonese]; 如一|王菀之 [cantonese]; 忘記有時|王菀之 [cantonese]; 我無畏|王菀之 [cantonese]; 離遊記|王菀之 [cantonese]; 波點女皇|王菀之 [cantonese]; 小俠|王菀之 [cantonese]; 小日子|王菀之 [cantonese]
+Supper Moment: raw=36 before 粵14/國3/未知0 added=14 dup=21 junk=1 unrelated=0 src=batch-luhanting.txt
+  NEW: 神戲|Supper Moment [cantonese]; 沙燕之歌|Supper Moment [cantonese]; 橙海|Supper Moment、Gordon Flanders [cantonese]; 小伙子|Supper Moment [cantonese]; 大丈夫|Supper Moment [cantonese]; 說再見了吧|Supper Moment [cantonese]; 點滴|Supper Moment [cantonese]; 世界變了樣|Supper Moment [cantonese]; 浪人|Supper Moment [cantonese]; 靈光|Supper Moment [cantonese]; Yes I Do|Supper Moment [cantonese]; 尋回一碗湯|Supper Moment [cantonese]; 一樣的天空|Supper Moment [cantonese]; To Whom|Supper Moment [cantonese]
+蘇打綠: raw=36 before 粵0/國16/未知7 added=14 dup=21 junk=1 unrelated=0 src=batch-mayday.txt
+  NEW: 無眠|蘇打綠 [mandarin]; 拾穗|蘇打綠 [mandarin]; 這天|蘇打綠 [mandarin]; 小宇宙|蘇打綠 [mandarin]; 交響夢|蘇打綠 [mandarin]; 早點回家|蘇打綠 [mandarin]; 説了再見以後|蘇打綠 [mandarin]; 黎明前最暗時候|蘇打綠 [mandarin]; 他舉起右手點名|蘇打綠 sodagreen [mandarin]; 近未來|蘇打綠 [mandarin]; Frequency|蘇打綠 - Sodagreen [mandarin]; The Only Thing I Care About Is You|蘇打綠 - Sodagreen [mandarin]; Chase, Chase, Chase|蘇打綠 - Sodagreen [mandarin]; Childhood|蘇打綠 - Sodagreen [mandarin]
+張碧晨: raw=21 before 粵0/國12/未知0 added=14 dup=7 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 只要平凡|張杰、張碧晨 [mandarin]; 光的方向|張碧晨 [mandarin]; 夢幻誅仙|張碧晨 [mandarin]; 浮圖|張碧晨 [mandarin]; 曾經守候|張碧晨 [mandarin]; 迷途|張碧晨 [mandarin]; 浮生|張碧晨 [mandarin]; 偏偏|張碧晨 [mandarin]; 一吻之間|張碧晨 [mandarin]; 開往早晨的午夜|張碧晨 [mandarin]; 隱隱作秀|張碧晨 [mandarin]; 胡桃夾子|張碧晨 [mandarin]; 望|張碧晨 [mandarin]; 無所求必滿載而歸|張碧晨 [mandarin]
+Dear Jane: raw=87 before 粵58/國0/未知0 added=13 dup=69 junk=4 unrelated=1 src=batch-luhanting.txt
+  NEW: 浮床|Dear Jane [cantonese]; 不愛也無憾|Dear Jane [cantonese]; 聖馬力諾之心|Dear Jane [cantonese]; 地球空心論|Dear Jane [cantonese]; 脫離同溫層|Dear Jane [cantonese]; 遠征|Dear Jane [cantonese]; 男兒打倒了|Dear Jane [cantonese]; 最後一間唱片鋪|Dear Jane [cantonese]; 懷舊金曲之夜|Dear Jane [cantonese]; 身體語言|Dear Jane [cantonese]; NHỮNG NGƯỜI ĐÃ ĐI QUA LỠ BƯỚC MỘT ĐỜI - DEAR JANE|Dear Jane [cantonese]; 帶你去旅行|Dear Jane [cantonese]; 多謝你自己 - VŨ. x DEAR JANE|Vũ.、Dear Jane [cantonese]
+何韻詩: raw=61 before 粵36/國4/未知0 added=13 dup=48 junk=0 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 神的禮物|何韻詩 [cantonese]; 勁愛你|何韻詩 [cantonese]; 青山黛瑪|何韻詩 [cantonese]; 幽默感|何韻詩 [cantonese]; 無家|何韻詩 [cantonese]; 沙|何韻詩 [cantonese]; 滿地可|何韻詩 [cantonese]; 愛情花園|何韻詩 [cantonese]; 艷光四射|何韻詩 [cantonese]; 愛麗絲夢遊仙境|何韻詩 [cantonese]; 無期|何韻詩 [cantonese]; 我可以被這個世界淘汰，但不可以被世界擊敗|何韻詩 [cantonese]; 至關重要事情|何韻詩 [cantonese]
+泳兒: raw=23 before 粵13/國1/未知0 added=12 dup=11 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 葉落冰川|泳兒 [cantonese]; 我好得閒|泳兒 [cantonese]; 荊棘海|泳兒 [cantonese]; 溝渠暢泳|泳兒 [cantonese]; 感應|泳兒 [cantonese]; 黛玉笑了|泳兒 [cantonese]; 花小姐|泳兒 [cantonese]; 破毒強人|泳兒 [cantonese]; 重新感應|泳兒 [cantonese]; 原來他不夠愛我|泳兒 [cantonese]; 心中有數|泳兒 [cantonese]; 我我我|泳兒 [cantonese]
+RubberBand: raw=54 before 粵28/國1/未知0 added=12 dup=37 junk=2 unrelated=3 src=batch-luhanting.txt
+  NEW: 你呢|RubberBand [cantonese]; 晚了|RubberBand [cantonese]; 那天我們一起走過|RubberBand [cantonese]; 逆流之歌|RubberBand [cantonese]; 每道微小|RubberBand [cantonese]; 你會有一天學會面對|RubberBand [cantonese]; 海地|RubberBand [cantonese]; 漫長|RubberBand [cantonese]; 誠實地愛你|許志安、RubberBand [cantonese]; 飛天|RubberBand、曹格 [cantonese]; 只能共患難|RubberBand、吳嘉禧 [cantonese]; 健兒|RubberBand [cantonese]
+陳慧嫻: raw=61 before 粵28/國0/未知0 added=11 dup=46 junk=1 unrelated=3 src=batch-chenhuixian.txt
+  NEW: 你身邊永是我|陳慧嫻 [cantonese]; 幾時再見?!|陳慧嫻 [cantonese]; 黑夜的豹|陳慧嫻 [cantonese]; 忘記悲傷|陳慧嫻 [cantonese]; 地球大追踪|陳慧嫻 [cantonese]; 凌晨舊戲|陳慧嫻 [cantonese]; 花店|陳慧嫻 [cantonese]; 去吧|陳慧嫻 [cantonese]; 胡思亂想|陳慧嫻 [cantonese]; 夢|陳慧嫻 [cantonese]; 變變變|陳慧嫻 [cantonese]
+五月天: raw=90 before 粵4/國47/未知1 added=11 dup=59 junk=20 unrelated=0 src=batch-mayday.txt
+  NEW: 戀愛ING Love-ing|五月天 [mandarin]; 溫柔|五月天 [mandarin]; 志明與春嬌 Peter&Mary|五月天 [mandarin]; OK啦|五月天 [mandarin]; 純真|五月天 [mandarin]; 當每顆星星 Every Star|五月天 [mandarin]; 頑固Tough|五月天 [mandarin]; S.H.E|五月天 [mandarin]; 純真 INNOCENCE #MaydayBlue20th|五月天 [mandarin]; 像晴天像雨天任性 Like Sunday, Like Rain / Willful|五月天 [mandarin]; 知足 - 諾亞方舟 10週年進化|五月天 (Mayday) [mandarin]
+洪卓立: raw=16 before 粵6/國0/未知0 added=10 dup=6 junk=0 unrelated=0 src=batch-lvjuean.txt
+  NEW: 彌敦道|洪卓立 [cantonese]; 獻醜|洪卓立 [cantonese]; 獨活|洪卓立 [cantonese]; 一次友情的意外|洪卓立 [cantonese]; 憑甚麼|洪卓立 [cantonese]; 少年遊記|洪卓立 [cantonese]; 對焦|洪卓立 [cantonese]; 帶著骨灰去旅行|洪卓立 [cantonese]; 難以取替|洪卓立 [cantonese]; 勿忘草|洪卓立 [cantonese]
+Twins: raw=109 before 粵50/國3/未知0 added=10 dup=99 junk=0 unrelated=0 src=batch-suyongkang.txt
+  NEW: 眼紅紅|Twins [cantonese]; 星星月亮太陽|Twins [cantonese]; 瓶中沙|Twins [cantonese]; 幼稚園|Twins [cantonese]; 莫斯科沒有眼淚|Twins [cantonese]; 夢想黃金屋|Twins [cantonese]; 熱浪假期|Twins [cantonese]; 士多啤梨蘋果橙|Twins [cantonese]; 朋友仔|Twins [cantonese]; Lies|Twins [cantonese]
+姜濤: raw=35 before 粵11/國1/未知0 added=10 dup=25 junk=0 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: LAVA|姜濤 [cantonese]; 寂寞圓舞|姜濤 [cantonese]; 白果|姜濤 [cantonese]; On A SunnyDay|姜濤 [cantonese]; 好得太過份|姜濤 [cantonese]; 黑月|姜濤 [cantonese]; 岩巉|姜濤 [cantonese]; 鏡中鏡|姜濤 [cantonese]; 愛情簽證申請|姜濤 [cantonese]; 亞特蘭提斯|姜濤 [cantonese]
+林宥嘉: raw=50 before 粵2/國32/未知6 added=9 dup=41 junk=0 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 全世界誰傾聽你|林宥嘉 [mandarin]; 伯樂|林宥嘉 [mandarin]; 如同悲傷被下載了兩次|林宥嘉 [mandarin]; 感同身受|林宥嘉 [mandarin]; 飛|林宥嘉 [mandarin]; 勿忘你|林宥嘉 [mandarin]; 再別康橋|林宥嘉 [mandarin]; 看見什麼吃什麼|林宥嘉 [mandarin]; 脆弱一分鐘|林宥嘉 [mandarin]
+鄧紫棋: raw=64 before 粵14/國62/未知7 added=9 dup=55 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 煙燻妝|鄧紫棋 [mandarin]; 回憶的沙漏|鄧紫棋 [mandarin]; 平行世界|鄧紫棋 [mandarin]; 平凡天使|鄧紫棋 [mandarin]; 岩石裡的花|鄧紫棋 [mandarin]; All About U|鄧紫棋 [mandarin]; 孤獨|鄧紫棋 [mandarin]; 18|鄧紫棋 [mandarin]; Someday I'll Fly|鄧紫棋 [mandarin]
+張靚穎: raw=20 before 粵0/國17/未知0 added=9 dup=11 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 明知故問|薛之謙、張靚穎、周深、單依純 [mandarin]; 無言花|張靚穎、徐子未 [mandarin]; 不怕不怕|張靚穎 [mandarin]; 大膽|張靚穎 [mandarin]; 想你，零點零一分|張靚穎 [mandarin]; 我用所有報答愛|張靚穎 [mandarin]; 我的夢|張靚穎 [mandarin]; 燕歸巢|許嵩、張靚穎 [mandarin]; 想你的365天|張靚穎 [mandarin]
+衛蘭: raw=27 before 粵51/國1/未知0 added=9 dup=18 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 呼吸之間|衛蘭 [cantonese]; 穿花蝴蝶|衛蘭 [cantonese]; 就算世界無童話|衛蘭 [cantonese]; 風靡|衛蘭 [cantonese]; 如水|衛蘭 [cantonese]; 寒命|衛蘭 [cantonese]; 殘酷遊戲|衛蘭 [cantonese]; 低科技之吻|衛蘭 [cantonese]; 男人是甘蔗|衛蘭 [cantonese]
+鍾嘉欣: raw=25 before 粵11/國0/未知0 added=9 dup=16 junk=0 unrelated=0 src=batch-lvjuean.txt
+  NEW: 明日恩典|鍾嘉欣 [cantonese]; 我不快樂|鍾嘉欣 [cantonese]; 傷城記|鍾嘉欣 [cantonese]; 鋼琴哭|鍾嘉欣 [cantonese]; 火柴|鍾嘉欣 [cantonese]; 發誓|鍾嘉欣 [cantonese]; 其實我不快樂|鍾嘉欣 [cantonese]; 別怪她|鍾嘉欣 [cantonese]; 小故事|鍾嘉欣 [cantonese]
+梁漢文: raw=28 before 粵22/國0/未知0 added=9 dup=17 junk=2 unrelated=0 src=batch-suyongkang.txt
+  NEW: 中華英雄|古天樂、鄭伊健、謝霆鋒、梁漢文 [cantonese]; 還我一吻|梁漢文 [cantonese]; 斷了|梁漢文 [cantonese]; 找我|梁漢文 [cantonese]; 滾|梁漢文 [cantonese]; 半邊生命|梁漢文 [cantonese]; 想著你等著你|梁漢文 [cantonese]; 太太太太太太太太太太太想你|梁漢文 [cantonese]; 大男人情歌|梁漢文 [cantonese]
+單依純: raw=20 before 粵0/國9/未知3 added=9 dup=11 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 舞娘|單依純 [mandarin]; 雨季中|單依純 [mandarin]; 尋一個你|單依純 [mandarin]; 星落凝成糖|單依純 [mandarin]; 像你那樣愛我|單依純 [mandarin]; 愛在|單依純 [mandarin]; 永遠的快樂|單依純 [mandarin]; 愛在你身邊|單依純 [mandarin]; 愛在路上|單依純 [mandarin]
+張韶涵: raw=23 before 粵0/國19/未知5 added=8 dup=14 junk=1 unrelated=0 src=batch-caiyilin.txt
+  NEW: 浮雲|張韶涵 [mandarin]; 真的真的很愛你|張韶涵 [mandarin]; 頭號甜心|張韶涵 [mandarin]; 娃娃|張韶涵 [mandarin]; 白白的|張韶涵 [mandarin]; 保護色|張韶涵 [mandarin]; 幸運之吻|張韶涵 [mandarin]; 喜歡你沒道理|張韶涵 [mandarin]
+菊梓喬: raw=16 before 粵7/國0/未知0 added=8 dup=8 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 飛蛾撲火|菊梓喬 [cantonese]; 回到以前|菊梓喬 [cantonese]; 別再怕|菊梓喬 [cantonese]; 手中沙|菊梓喬 [cantonese]; 秘密花園|菊梓喬 [cantonese]; 鋼鐵有淚|菊梓喬 [cantonese]; 逆光飛翔|菊梓喬 [cantonese]; 説過放下|菊梓喬 [cantonese]
+盧瀚霆: raw=18 before 粵10/國0/未知0 added=8 dup=9 junk=0 unrelated=1 src=batch-luhanting.txt
+  NEW: 午夜告別練習|盧瀚霆 [cantonese]; 本命|盧瀚霆 [cantonese]; goofy|盧瀚霆 [cantonese]; 浪漫殺死巨蟹座|盧瀚霆 [cantonese]; 深閨|盧瀚霆 [cantonese]; 角落生物|盧瀚霆 [cantonese]; Mr. Stranger|盧瀚霆 [cantonese]; MONEY|盧瀚霆 [cantonese]
+MC張天賦: raw=124 before 粵80/國7/未知0 added=8 dup=93 junk=23 unrelated=0 src=batch-lvjuean.txt
+  NEW: 最幸運的人|MC張天賦 [cantonese]; 目擊者|MC張天賦 [cantonese]; 我不好說|MC張天賦 [cantonese]; 年輕有為|MC張天賦 [cantonese]; 女孩子不該讓男孩子流淚|MC張天賦 [cantonese]; This is MC|MC張天賦 [cantonese]; 只想你記得|MC張天賦 [cantonese]; 報復式浪漫|MC張天賦 [cantonese]
+胡鴻鈞: raw=16 before 粵7/國0/未知0 added=8 dup=8 junk=0 unrelated=0 src=batch-lvjuean.txt
+  NEW: 十字路口|胡鴻鈞 [cantonese]; 太想討好|胡鴻鈞 [cantonese]; 感謝你的應援|胡鴻鈞 [cantonese]; 心跳移植|胡鴻鈞 [cantonese]; 愛是帶種缺陷的美|胡鴻鈞 [cantonese]; 我不想別離|胡鴻鈞 [cantonese]; 雙飛|胡鴻鈞 [cantonese]; 情人自擾|胡鴻鈞 [cantonese]
+鬱可唯: raw=12 before 粵1/國4/未知2 added=8 dup=4 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 指望|鬱可唯 [mandarin]; 暖心|鬱可唯 [mandarin]; 聽你說|鬱可唯 [mandarin]; 好朋友只是朋友|鬱可唯 [mandarin]; 失戀事小|鬱可唯 [mandarin]; 傷不起|鬱可唯 [mandarin]; 微加幸福|鬱可唯 [mandarin]; Dear Life|鬱可唯 [mandarin]
+許志安: raw=29 before 粵87/國3/未知0 added=7 dup=19 junk=3 unrelated=0 src=batch-chenhuixian.txt
+  NEW: 每個人的戰爭|Andy Hui 許志安 [cantonese]; 半天假 卡啦OK版|Andy Hui 許志安 [cantonese]; ONGOING|Andy Hui 許志安 [cantonese]; Yi Jia Di|Andy Hui 許志安 [cantonese]; Xin Xie|Andy Hui 許志安 [cantonese]; Ban Tian Jia|Andy Hui 許志安 [cantonese]; Yu Hou|Andy Hui 許志安 [cantonese]
+鄧麗君: raw=24 before 粵2/國11/未知7 added=7 dup=17 junk=0 unrelated=0 src=batch-denglijun.txt
+  NEW: 再見我的愛人|鄧麗君 [mandarin]; 別離的預感|鄧麗君 [mandarin]; 情人的關懷|鄧麗君 [mandarin]; 海韻|鄧麗君 [mandarin]; 星|鄧麗君 [mandarin]; 愛的使者|鄧麗君 [mandarin]; 島國之情歌第一集|鄧麗君 [mandarin]
+周興哲: raw=40 before 粵0/國26/未知8 added=7 dup=31 junk=2 unrelated=0 src=batch-gebilaofan.txt
+  NEW: 愛過你有多久就有多痛|周興哲 [mandarin]; I See You Everywhere|周興哲 [mandarin]; 終於了解自由|周興哲 [mandarin]; 愛我的時候|周興哲 [mandarin]; 幾乎是愛情|周興哲 [mandarin]; 最後一堂課|周興哲 [mandarin]; 我們沒開始|周興哲 [mandarin]
+鄭伊健: raw=46 before 粵36/國0/未知0 added=7 dup=39 junk=0 unrelated=0 src=batch-suyongkang.txt
+  NEW: 長髮|鄭伊健 [cantonese]; 打開你未來|鄭伊健 [cantonese]; 強人|鄭伊健 [cantonese]; 從來我最愛|鄭伊健 [cantonese]; 全城效應|鄭伊健 [cantonese]; 一對對|鄭伊健 [cantonese]; 情與義|鄭伊健 [cantonese]
+梁靜茹: raw=40 before 粵0/國14/未知26 added=6 dup=28 junk=6 unrelated=0 src=batch-caiyilin.txt
+  NEW: 暖暖 MV(480P)|梁靜茹 [mandarin]; To-Cool-Down|梁靜茹 Fish Leong [mandarin]; 接受|梁靜茹 [mandarin]; 三吋日光|梁靜茹 [mandarin]; 屬於|梁靜茹 [mandarin]; 預感|梁靜茹 [mandarin]
+周杰倫: raw=169 before 粵1/國123/未知5 added=6 dup=132 junk=31 unrelated=0 src=batch-daming.txt
+  NEW: 不能說的祕密|周杰倫 [mandarin]; 霍元甲|周杰倫 [mandarin]; 四面楚歌|周杰倫 [mandarin]; Mojito|周杰倫 [mandarin]; 不愛我就拉倒|周杰倫 [mandarin]; Aurora in July 七月的極光|周杰倫 [mandarin]
+林俊傑: raw=95 before 粵2/國71/未知31 added=6 dup=68 junk=21 unrelated=0 src=batch-daming.txt
+  NEW: 學不會 Never Learn (官方完整|林俊傑 [mandarin]; 交換餘生|林俊傑 [mandarin]; 孤獨娛樂|林俊傑 [mandarin]; 無拘|林俊傑 [mandarin]; 彈唱 A Song for You Till the End of Time (360|林俊傑 [mandarin]; Rise Without A Sound|林俊傑 [mandarin]
+田馥甄: raw=36 before 粵1/國13/未知7 added=6 dup=30 junk=0 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 先知|田馥甄 [mandarin]; 一一|田馥甄 [mandarin]; 靈魂伴侶|田馥甄 [mandarin]; 愛了很久的朋友|田馥甄 [mandarin]; 日常|田馥甄 [mandarin]; 獨善其身|田馥甄 [mandarin]
+陳健安: raw=67 before 粵58/國0/未知0 added=6 dup=50 junk=11 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 悲傷的後勁|陳健安 [cantonese]; 沒有時間|陳健安 [cantonese]; 惡夢經|陳健安 [cantonese]; 伊甸有歌|陳健安 [cantonese]; In the Wake of Sorrow|陳健安 [cantonese]; Forehead Inscription|陳健安 [cantonese]
+張杰: raw=9 before 粵1/國7/未知0 added=6 dup=3 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 這，就是愛|張杰 [mandarin]; 最美的太陽|張杰 [mandarin]; 逆戰|張杰 [mandarin]; 勿忘心安|張杰 [mandarin]; 看月亮爬上來|張杰 [mandarin]; 何必在一起|張杰 [mandarin]
+關智斌: raw=12 before 粵6/國0/未知0 added=6 dup=6 junk=0 unrelated=0 src=batch-lvjuean.txt
+  NEW: 情歌的情歌|關智斌 [cantonese]; 大喊包|關智斌 [cantonese]; 乾爹|關智斌 [cantonese]; 暫定|關智斌 [cantonese]; 我全死守|關智斌 [cantonese]; 想喊不要喊|關智斌 [cantonese]
+飛輪海: raw=14 before 粵0/國4/未知1 added=6 dup=7 junk=1 unrelated=0 src=batch-mayday.txt
+  NEW: 寂寞暴走|飛輪海 [mandarin]; 誤會|飛輪海 [mandarin]; 動脈|飛輪海 [mandarin]; 超喜歡你|飛輪海 [mandarin]; 守護星|飛輪海 [mandarin]; 謝謝你的溫柔|飛輪海 [mandarin]
+光良: raw=22 before 粵0/國5/未知0 added=6 dup=12 junk=4 unrelated=0 src=batch-mayday.txt
+  NEW: 童話|光良 [mandarin]; 童夢|光良、衛蘭 [mandarin]; 天堂|光良 [mandarin]; 少年|光良 [mandarin]; Fairy Tale 童話|光良 [mandarin]; Tung Mung - Tong Meng 童夢|光良 [mandarin]
+柳應廷: raw=41 before 粵9/國0/未知0 added=6 dup=32 junk=3 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 神奇之路|柳應廷 [cantonese]; 水刑物語|柳應廷 [cantonese]; 魔笛|柳應廷 [cantonese]; 迴光物語|柳應廷 [cantonese]; JM單身9|柳應廷 [cantonese]; 風靈物語|柳應廷 [cantonese]
+古巨基: raw=25 before 粵61/國6/未知0 added=5 dup=17 junk=3 unrelated=0 src=batch-chenhuixian.txt
+  NEW: 錢錢錢錢|Ku Leo (古巨基) [cantonese]; Money Money & Money|古巨基 [cantonese]; Injury|古巨基 [cantonese]; Floating Classroom|古巨基 [cantonese]; Cupid|古巨基 [cantonese]
+周筆暢: raw=8 before 粵0/國3/未知0 added=5 dup=3 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 孤獨的鯨|袁婭維、周筆暢 [mandarin]; 誰動了我的琴弦|周筆暢 [mandarin]; 去流浪|周筆暢 [mandarin]; 愚公移山|周筆暢 [mandarin]; 用盡我的一切奔向你|周筆暢 [mandarin]
+許嵩: raw=10 before 粵0/國10/未知0 added=5 dup=5 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 多餘的解釋|許嵩 [mandarin]; 廬州月|許嵩 [mandarin]; 如果當時|許嵩 [mandarin]; 半城煙沙|許嵩 [mandarin]; 斷橋殘雪|許嵩 [mandarin]
+林憶蓮: raw=80 before 粵60/國7/未知0 added=5 dup=63 junk=11 unrelated=1 src=batch-linyilian.txt
+  NEW: Music Video|林憶蓮 [cantonese]; 海闊天空 with Subtitle|林憶蓮 [cantonese]; Seasons of love|林憶蓮 [cantonese]; 灰色 1987|林憶蓮 [cantonese]; There Are Still Some Left|林憶蓮 [cantonese]
+郭富城: raw=44 before 粵33/國6/未知0 added=5 dup=34 junk=5 unrelated=0 src=batch-linyilian.txt
+  NEW: 歌詞MV|郭富城 [cantonese]; 同賀130週年|郭富城 [cantonese]; 掌紋|郭富城 [cantonese]; 火熱動感|許志安, 梁漢文, 鄭秀文, 郭富城 [cantonese]; 狂野督蕃茄|郭富城 [cantonese]
+草蜢: raw=34 before 粵30/國0/未知0 added=5 dup=29 junk=0 unrelated=0 src=batch-suyongkang.txt
+  NEW: 寶貝對不起|草蜢 [cantonese]; ABC|草蜢 [cantonese]; 永遠愛著你|草蜢 [cantonese]; 好戲在後頭|草蜢 [cantonese]; 三分鐘放縱|草蜢 [cantonese]
+呂方: raw=13 before 粵7/國1/未知0 added=5 dup=8 junk=0 unrelated=0 src=batch-wangmingquan.txt
+  NEW: 朋友別哭|呂方 [cantonese]; 流浪花|呂方 [cantonese]; 每段路|呂方 [cantonese]; 皇帝女唔憂嫁|呂方 [cantonese]; 甜蜜十六歲|呂方 [cantonese]
+林家謙: raw=111 before 粵55/國5/未知0 added=5 dup=106 junk=0 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 迴光|林家謙 [cantonese]; 白雲|林家謙 [cantonese]; 親愛的演奏家|林家謙 [cantonese]; 自由飛翔|林家謙 [cantonese]; 春之祭|林家謙 [cantonese]
+鄭秀文: raw=53 before 粵126/國6/未知0 added=4 dup=45 junk=4 unrelated=0 src=batch-chenhuixian.txt
+  NEW: Official|鄭秀文 [cantonese]; 愛是… 2.0 Love is… 2.0|鄭秀文 [cantonese]; 好好說|鄭秀文 [cantonese]; 痴痴為你等|鄭秀文 [cantonese]
+謝安琪: raw=64 before 粵50/國0/未知0 added=4 dup=52 junk=7 unrelated=1 src=batch-gebilaofan.txt
+  NEW: 50/50|謝安琪 謝安琪 [cantonese]; 講不出的原因|謝安琪 謝安琪 [cantonese]; 離不開|謝安琪 謝安琪 [cantonese]; 成婚破浪|謝安琪 謝安琪 [cantonese]
+譚嘉儀: raw=11 before 粵5/國0/未知0 added=4 dup=7 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: Can You Hear|譚嘉儀 [cantonese]; 扯線木偶|譚嘉儀 [cantonese]; 印記|譚嘉儀 [cantonese]; 雪山飛狐|呂方、譚嘉儀 [cantonese]
+關淑怡: raw=36 before 粵21/國0/未知0 added=4 dup=27 junk=5 unrelated=0 src=batch-linyilian.txt
+  NEW: 實屬巧合|關淑怡 [cantonese]; 夢劇場|關淑怡 [cantonese]; 當世界無玫瑰|關淑怡 [cantonese]; 拒絕再玩|關淑怡 [cantonese]
+劉德華: raw=92 before 粵90/國3/未知0 added=4 dup=78 junk=10 unrelated=0 src=batch-linyilian.txt
+  NEW: 暗裏着迷 粵語|劉德華 [cantonese]; 歌詞板/Lyric|劉德華 [cantonese]; 袁鳳瑛_A Moment of Romance_ 追夢人|劉德華 [cantonese]; 永遠寂寞|劉德華 [cantonese]
+呂爵安: raw=37 before 粵17/國3/未知0 added=4 dup=32 junk=1 unrelated=0 src=batch-lvjuean.txt
+  NEW: 半糖去冰|呂爵安 [cantonese]; 萬幸|呂爵安 [cantonese]; I SWIM|呂爵安 [cantonese]; 八秒定律|呂爵安 [cantonese]
+鳳凰傳奇: raw=4 before 粵0/國1/未知0 added=4 dup=0 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 月亮之上|鳳凰傳奇 [mandarin]; 最炫民族風|鳳凰傳奇 [mandarin]; 荷塘月色|鳳凰傳奇 [mandarin]; 奢香夫人|鳳凰傳奇 [mandarin]
+蕭亞軒: raw=8 before 粵0/國4/未知3 added=3 dup=4 junk=1 unrelated=0 src=batch-caiyilin.txt
+  NEW: 浪漫來襲|蕭亞軒 [mandarin]; 類似愛情|蕭亞軒 [mandarin]; 你看不見的地方|蕭亞軒 [mandarin]
+梁詠琪: raw=17 before 粵58/國5/未知0 added=3 dup=8 junk=6 unrelated=0 src=batch-chenhuixian.txt
+  NEW: 散心|梁詠琪 [cantonese]; 得不到的愛|梁詠琪 [cantonese]; Leo Ku|梁詠琪 [cantonese]
+齊秦: raw=10 before 粵0/國5/未知0 added=3 dup=7 junk=0 unrelated=0 src=batch-denglijun.txt
+  NEW: 大約在冬季|齊秦 [mandarin]; 狼|齊秦 [mandarin]; 往事隨風|齊秦 [mandarin]
+羅大佑: raw=9 before 粵0/國1/未知4 added=3 dup=6 junk=0 unrelated=0 src=batch-denglijun.txt
+  NEW: 光陰的故事|羅大佑 [mandarin]; 未來的主人翁|羅大佑 [mandarin]; 家|羅大佑 [mandarin]
+莫文蔚: raw=34 before 粵3/國13/未知12 added=3 dup=30 junk=1 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 冬至|莫文蔚 [mandarin]; 話題|莫文蔚 [mandarin]; 水色|莫文蔚 [mandarin]
+陳柏宇: raw=81 before 粵77/國0/未知0 added=3 dup=69 junk=9 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 10,000ft|陳柏宇 [cantonese]; Lies Between Us 你瞞我瞞 / THE FIRST TAKE|陳柏宇 [cantonese]; New Framework|陳柏宇 [cantonese]
+陳凱詠: raw=26 before 粵21/國0/未知0 added=3 dup=20 junk=2 unrelated=1 src=batch-fengyunqian.txt
+  NEW: 那黑夜沒很夜|陳凱詠 [cantonese]; 會痊愈的|陳凱詠 [cantonese]; 清白之身|陳凱詠 [cantonese]
+陳蕾: raw=64 before 粵54/國1/未知0 added=3 dup=42 junk=19 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 當我迷失時聽着的歌|陳蕾 [cantonese]; 翻風|陳蕾 [cantonese]; 0.1秒後的世界|陳蕾 [cantonese]
+彭羚: raw=38 before 粵26/國3/未知0 added=3 dup=31 junk=4 unrelated=0 src=batch-linyilian.txt
+  NEW: 給我|彭羚 [cantonese]; 彷如隔世|彭羚 [cantonese]; 嘗味期限|彭羚 [cantonese]
+告五人: raw=5 before 粵1/國13/未知7 added=3 dup=2 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 好不容易|告五人 [mandarin]; 我想要佔據你|告五人 [mandarin]; 帶你飛|告五人 [mandarin]
+魏如萱: raw=13 before 粵2/國4/未知1 added=3 dup=10 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 你啊你啊|魏如萱 [mandarin]; 買你|魏如萱 [mandarin]; 氣溫37度的遐想|蘇慧倫、魏如萱 [mandarin]
+曹格: raw=11 before 粵1/國3/未知0 added=3 dup=8 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 情人節快樂|曹格 [mandarin]; 梁山伯與茱麗葉|卓文萱、曹格 [mandarin]; 左右無緣|曹格 [mandarin]
+王傑: raw=31 before 粵18/國11/未知0 added=3 dup=28 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 英雄淚|王傑 [cantonese]; 還有|林憶蓮、王傑 [cantonese]; 為何分離|王傑 [cantonese]
+汪明荃: raw=12 before 粵10/國0/未知0 added=3 dup=9 junk=0 unrelated=0 src=batch-wangmingquan.txt
+  NEW: 華麗轉身|汪明荃 [cantonese]; 像白雲像清風|汪明荃 [cantonese]; Pink Lady|汪明荃 [cantonese]
+筷子兄弟: raw=4 before 粵0/國1/未知0 added=3 dup=1 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 老男孩|筷子兄弟 [mandarin]; 父親|筷子兄弟 [mandarin]; 小蘋果|筷子兄弟 [mandarin]
+薛之謙: raw=41 before 粵0/國24/未知13 added=3 dup=38 junk=0 unrelated=0 src=batch-xuruyun.txt
+  NEW: 這麼久沒見|薛之謙、周深 [mandarin]; 愛好|薛之謙 [mandarin]; 方的言|薛之謙 [mandarin]
+李榮浩: raw=18 before 粵3/國19/未知9 added=3 dup=15 junk=0 unrelated=0 src=batch-xuruyun.txt
+  NEW: 戒菸|李榮浩 [mandarin]; 耳朵|李榮浩 [mandarin]; 老友記|李榮浩 [mandarin]
+許冠傑: raw=57 before 粵44/國0/未知0 added=3 dup=49 junk=5 unrelated=0 src=batch-zhangguorong.txt
+  NEW: 紙船 1982|許冠傑 [cantonese]; 1978 賣身契|許冠傑 [cantonese]; 知音夢裡尋 1976|許冠傑 [cantonese]
+王心凌: raw=8 before 粵0/國6/未知3 added=2 dup=5 junk=0 unrelated=1 src=batch-caiyilin.txt
+  NEW: 有點兒意思|王心凌、鍾欣潼、蔡卓妍、吳謹言、唐詩逸、張天愛 [mandarin]; You Are The Only One|王心凌 [mandarin]
+容祖兒: raw=70 before 粵102/國7/未知0 added=2 dup=53 junk=15 unrelated=0 src=batch-chenhuixian.txt
+  NEW: 候鳥樹|容祖兒 [cantonese]; 零時零分|容祖兒 容祖兒 [cantonese]
+王力宏: raw=24 before 粵0/國16/未知16 added=2 dup=21 junk=1 unrelated=0 src=batch-daming.txt
+  NEW: Shallow|王力宏 [mandarin]; 漂向北方|王力宏 [mandarin]
+陶喆: raw=33 before 粵0/國11/未知14 added=2 dup=30 junk=1 unrelated=0 src=batch-daming.txt
+  NEW: 再見你好嗎|陶喆 [mandarin]; Moonchild|陶喆 [mandarin]
+華晨宇: raw=12 before 粵0/國8/未知3 added=2 dup=10 junk=0 unrelated=0 src=batch-huachenyu.txt
+  NEW: 不奉陪|華晨宇 [mandarin]; 温暖的房子|華晨宇 [mandarin]
+谷婭溦: raw=7 before 粵3/國1/未知0 added=2 dup=5 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 哭牆|谷婭溦 [cantonese]; 我要和你在一起|谷婭溦 [cantonese]
+張學友: raw=208 before 粵125/國18/未知0 added=2 dup=156 junk=47 unrelated=3 src=batch-linyilian.txt
+  NEW: 天下太平|張學友 [cantonese]; 時間有淚/Tears Of Time|張學友 [cantonese]
+茄子蛋: raw=5 before 粵4/國4/未知7 added=2 dup=3 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 這款自作多情|茄子蛋 [mandarin]; 親愛的無情孫小美|茄子蛋 [mandarin]
+吳業坤: raw=16 before 粵11/國1/未知0 added=2 dup=12 junk=2 unrelated=0 src=batch-lvjuean.txt
+  NEW: 預言家|吳業坤 [cantonese]; 其實她不夠愛我|吳業坤 [cantonese]
+任賢齊: raw=14 before 粵0/國6/未知3 added=2 dup=12 junk=0 unrelated=0 src=batch-mayday.txt
+  NEW: feat 蟲哥 愛江山更愛美人Live|RICHIE JEN 任賢齊 [mandarin]; 水晶|任賢齊 [mandarin]
+品冠: raw=3 before 粵0/國0/未知0 added=2 dup=1 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 門沒鎖|品冠 [mandarin]; 最想念的季節|品冠 [mandarin]
+張宇: raw=10 before 粵0/國15/未知0 added=2 dup=8 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 月亮惹得禍|張宇 [mandarin]; 給你們|張宇 [mandarin]
+童安格: raw=3 before 粵0/國1/未知0 added=2 dup=1 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 讓生命等候|童安格 [mandarin]; 把根留住|童安格 [mandarin]
+戴佩妮: raw=4 before 粵0/國3/未知0 added=2 dup=2 junk=0 unrelated=0 src=batch-pinguan.txt
+  NEW: 愛瘋了|戴佩妮 [mandarin]; 怎樣|戴佩妮 [mandarin]
+胡夏: raw=15 before 粵0/國4/未知8 added=2 dup=13 junk=0 unrelated=0 src=batch-xuliang.txt
+  NEW: 十萬灰塵|胡夏 [mandarin]; 何為永恆|胡夏 [mandarin]
+成龍: raw=9 before 粵2/國5/未知0 added=2 dup=7 junk=0 unrelated=0 src=batch-xuruyun.txt
+  NEW: 男子漢|成龍 [mandarin]; 午夜吻別前|成龍、河合奈保子 [mandarin]
+許巍: raw=6 before 粵0/國6/未知0 added=2 dup=4 junk=0 unrelated=0 src=batch-xuwei.txt
+  NEW: 旅行|許巍 [mandarin]; 難忘的一天|許巍 [mandarin]
+張國榮: raw=135 before 粵85/國6/未知0 added=2 dup=97 junk=35 unrelated=1 src=batch-zhangguorong.txt
+  NEW: 縱橫四海|張國榮 [cantonese]; Silence Is Gold|張國榮 [cantonese]
+林子祥: raw=52 before 粵45/國1/未知0 added=2 dup=42 junk=8 unrelated=0 src=batch-zhangguorong.txt
+  NEW: 分分鐘需要你 1980|林子祥 [cantonese]; 成吉思汗演 粵語 541589|林子祥 [cantonese]
+羅文: raw=27 before 粵17/國0/未知0 added=2 dup=20 junk=5 unrelated=0 src=batch-zhangguorong.txt
+  NEW: 塵緣|羅文 [cantonese]; 邊緣回望|羅文 [cantonese]
+達明一派: raw=11 before 粵5/國0/未知0 added=1 dup=6 junk=4 unrelated=0 src=batch-daming.txt
+  NEW: 石頭記|達明一派 [cantonese]
+羅志祥: raw=12 before 粵0/國9/未知5 added=1 dup=9 junk=2 unrelated=0 src=batch-daming.txt
+  NEW: 小丑魚|〈羅志祥〉 [mandarin]
+刀郎: raw=8 before 粵0/國4/未知0 added=1 dup=5 junk=2 unrelated=0 src=batch-daolang.txt
+  NEW: 草原之夜|刀郎 [mandarin]
+宋冬野: raw=5 before 粵0/國0/未知2 added=1 dup=3 junk=1 unrelated=0 src=batch-daolang.txt
+  NEW: 莉莉安|宋冬野 [mandarin]
+馬頔: raw=2 before 粵0/國0/未知0 added=1 dup=1 junk=0 unrelated=0 src=batch-daolang.txt
+  NEW: 星期三或禮拜三|魏如萱、馬頔 [mandarin]
+陳粒: raw=9 before 粵0/國7/未知0 added=1 dup=7 junk=1 unrelated=0 src=batch-daolang.txt
+  NEW: 09 虛擬|陳粒 [mandarin]
+范瑋琪: raw=7 before 粵0/國6/未知0 added=1 dup=6 junk=0 unrelated=0 src=batch-fanweiqi.txt
+  NEW: 黑白配|范瑋琪 [mandarin]
+張惠妹: raw=45 before 粵2/國32/未知2 added=1 dup=37 junk=7 unrelated=0 src=batch-fanweiqi.txt
+  NEW: Full Name 連名帶姓|aMEI張惠妹_阿密特 [mandarin]
+周柏豪: raw=48 before 粵37/國0/未知0 added=1 dup=43 junk=4 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 無力挽回|周柏豪 [cantonese]
+林奕匡: raw=22 before 粵17/國0/未知0 added=1 dup=20 junk=1 unrelated=0 src=batch-fengyunqian.txt
+  NEW: 特務佔士匡|林奕匡 [cantonese]
+隔壁老樊: raw=6 before 粵0/國5/未知0 added=1 dup=3 junk=2 unrelated=0 src=batch-gebilaofan.txt
+  NEW: 失樂|隔壁老樊 [mandarin]
+蕭敬騰: raw=22 before 粵0/國13/未知2 added=1 dup=18 junk=3 unrelated=0 src=batch-gebilaofan.txt
+  NEW: 流浪狗|蕭敬騰 [mandarin]
+張敬軒: raw=35 before 粵135/國0/未知0 added=1 dup=12 junk=7 unrelated=15 src=batch-gebilaofan.txt
+  NEW: TYSON YOSHI - By My Side (with Hins Cheung)|張敬軒 [cantonese]
+吳若希: raw=18 before 粵15/國0/未知0 added=1 dup=17 junk=0 unrelated=0 src=batch-juzijiao.txt
+  NEW: 知己|許廷鏗、吳若希 [cantonese]
+李克勤: raw=171 before 粵120/國4/未知0 added=1 dup=155 junk=15 unrelated=0 src=batch-linyilian.txt
+  NEW: Hacken Lee|李克勤 [cantonese]
+毛阿敏: raw=2 before 粵0/國0/未知0 added=1 dup=1 junk=0 unrelated=0 src=batch-liuhuan.txt
+  NEW: 相思|毛阿敏 [mandarin]
+韓紅: raw=4 before 粵0/國2/未知0 added=1 dup=3 junk=0 unrelated=0 src=batch-liuhuan.txt
+  NEW: 青藏高原|韓紅 [mandarin]
+那英: raw=16 before 粵1/國8/未知0 added=1 dup=13 junk=2 unrelated=0 src=batch-liuhuan.txt
+  NEW: 回聲|那英 [mandarin]
+盧廣仲: raw=6 before 粵0/國24/未知14 added=1 dup=5 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 英雄|盧廣仲 [mandarin]
+吳青峰: raw=6 before 粵1/國6/未知0 added=1 dup=5 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 太空人|吳青峰 [mandarin]
+艾怡良: raw=3 before 粵0/國1/未知0 added=1 dup=2 junk=0 unrelated=0 src=batch-luguangzhong.txt
+  NEW: 我不知道愛是什麼|艾怡良 [mandarin]
+周國賢: raw=76 before 粵51/國0/未知0 added=1 dup=59 junk=16 unrelated=0 src=batch-luhanting.txt
+  NEW: 浪漫石|周國賢、張惠雅 [cantonese]
+張信哲: raw=18 before 粵4/國10/未知0 added=1 dup=15 junk=2 unrelated=0 src=batch-mayday.txt
+  NEW: ~ 沒有人知的故事（粵）♪♫*• *♪¸•*♪♫•¸.•*|張信哲 [mandarin]
+關菊英: raw=12 before 粵10/國0/未知0 added=1 dup=10 junk=1 unrelated=0 src=batch-wangmingquan.txt
+  NEW: 真實謊言|關菊英 [cantonese]
+陳卓賢: raw=53 before 粵22/國0/未知0 added=1 dup=46 junk=6 unrelated=0 src=batch-xuekaiqi.txt
+  NEW: 夜視鏡|陳卓賢 [cantonese]
+庾澄慶: raw=2 before 粵0/國2/未知1 added=1 dup=1 junk=0 unrelated=0 src=batch-xuruyun.txt
+  NEW: 春泥|庾澄慶 [mandarin]
+毛不易: raw=6 before 粵0/國6/未知4 added=1 dup=5 junk=0 unrelated=0 src=batch-xuruyun.txt
+  NEW: 只在今夜|毛不易 [mandarin]
+梅艷芳: raw=63 before 粵7/國0/未知0 added=1 dup=13 junk=10 unrelated=39 src=batch-zhangguorong.txt
+  NEW: 梅豔芳 ANITA MUI|梅艷芳 [cantonese]
+甄妮: raw=13 before 粵9/國0/未知0 added=1 dup=12 junk=0 unrelated=0 src=batch-zhangguorong.txt
+  NEW: 再度孤獨|甄妮 [cantonese]
+徐小鳳: raw=27 before 粵21/國0/未知0 added=1 dup=25 junk=1 unrelated=0 src=batch-zhangguorong.txt
+  NEW: a5 小夜曲|徐小鳳 [cantonese]
+SHE: raw=53 before 粵8/國16/未知4 added=0 dup=0 junk=53 unrelated=0 src=batch-caiyilin.txt
+陳慧琳: raw=14 before 粵66/國5/未知0 added=0 dup=12 junk=2 unrelated=0 src=batch-chenhuixian.txt
+楊千嬅: raw=5 before 粵66/國3/未知0 added=0 dup=4 junk=1 unrelated=0 src=batch-chenhuixian.txt
+潘瑋柏: raw=5 before 粵0/國2/未知3 added=0 dup=4 junk=1 unrelated=0 src=batch-daming.txt
+楊臣剛: raw=1 before 粵0/國0/未知0 added=0 dup=1 junk=0 unrelated=0 src=batch-daolang.txt
+龐龍: raw=1 before 粵0/國0/未知0 added=0 dup=0 junk=1 unrelated=0 src=batch-daolang.txt
+趙雷: raw=5 before 粵0/國1/未知2 added=0 dup=3 junk=2 unrelated=0 src=batch-daolang.txt
+房東的貓: raw=6 before 粵0/國5/未知1 added=0 dup=5 junk=1 unrelated=0 src=batch-daolang.txt
+蔡琴: raw=12 before 粵0/國10/未知4 added=0 dup=12 junk=0 unrelated=0 src=batch-denglijun.txt
+鳳飛飛: raw=3 before 粵1/國3/未知2 added=0 dup=3 junk=0 unrelated=0 src=batch-denglijun.txt
+費玉清: raw=4 before 粵0/國1/未知2 added=0 dup=4 junk=0 unrelated=0 src=batch-denglijun.txt
+齊豫: raw=1 before 粵0/國0/未知1 added=0 dup=1 junk=0 unrelated=0 src=batch-denglijun.txt
+劉若英: raw=10 before 粵0/國7/未知0 added=0 dup=8 junk=2 unrelated=0 src=batch-fanweiqi.txt
+楊宗緯: raw=11 before 粵0/國6/未知5 added=0 dup=10 junk=1 unrelated=0 src=batch-gebilaofan.txt
+陳奕迅: raw=67 before 粵411/國3/未知0 added=0 dup=64 junk=2 unrelated=1 src=batch-gebilaofan.txt
+李宇春: raw=2 before 粵0/國2/未知0 added=0 dup=2 junk=0 unrelated=0 src=batch-huachenyu.txt
+葉蒨文: raw=26 before 粵23/國1/未知0 added=0 dup=26 junk=0 unrelated=0 src=batch-linyilian.txt
+劉歡: raw=3 before 粵1/國2/未知2 added=0 dup=3 junk=0 unrelated=0 src=batch-liuhuan.txt
+孫楠: raw=3 before 粵0/國2/未知2 added=0 dup=3 junk=0 unrelated=0 src=batch-liuhuan.txt
+崔健: raw=0 before 粵0/國0/未知0 added=0 dup=0 junk=0 unrelated=0 src=batch-liuhuan.txt
+竇唯: raw=0 before 粵0/國0/未知0 added=0 dup=0 junk=0 unrelated=0 src=batch-liuhuan.txt
+黑豹樂隊: raw=2 before 粵0/國1/未知1 added=0 dup=2 junk=0 unrelated=0 src=batch-liuhuan.txt
+徐佳瑩: raw=1 before 粵1/國16/未知5 added=0 dup=1 junk=0 unrelated=0 src=batch-luguangzhong.txt
+楊乃文: raw=7 before 粵0/國8/未知0 added=0 dup=7 junk=0 unrelated=0 src=batch-luguangzhong.txt
+林峯: raw=67 before 粵55/國1/未知0 added=0 dup=54 junk=13 unrelated=0 src=batch-lvjuean.txt
+F4: raw=4 before 粵0/國2/未知0 added=0 dup=3 junk=1 unrelated=0 src=batch-mayday.txt
+周傳雄: raw=5 before 粵0/國3/未知0 added=0 dup=5 junk=0 unrelated=0 src=batch-mayday.txt
+趙傳: raw=5 before 粵0/國5/未知0 added=0 dup=5 junk=0 unrelated=0 src=batch-pinguan.txt
+鄭少秋: raw=20 before 粵27/國0/未知0 added=0 dup=20 junk=0 unrelated=0 src=batch-wangmingquan.txt
+陳百強: raw=28 before 粵44/國0/未知0 added=0 dup=27 junk=1 unrelated=0 src=batch-wangmingquan.txt
+關正傑: raw=17 before 粵16/國0/未知0 added=0 dup=17 junk=0 unrelated=0 src=batch-wangmingquan.txt
+張智霖: raw=22 before 粵15/國0/未知0 added=0 dup=21 junk=1 unrelated=0 src=batch-wangmingquan.txt
+吳國敬: raw=6 before 粵5/國0/未知0 added=0 dup=6 junk=0 unrelated=0 src=batch-wangmingquan.txt
+徐良: raw=3 before 粵0/國2/未知0 added=0 dup=3 junk=0 unrelated=0 src=batch-xuliang.txt
+許茹芸: raw=4 before 粵0/國4/未知0 added=0 dup=4 junk=0 unrelated=0 src=batch-xuruyun.txt
+張洪量: raw=1 before 粵0/國1/未知1 added=0 dup=1 junk=0 unrelated=0 src=batch-xuruyun.txt
+黃品源: raw=3 before 粵0/國3/未知0 added=0 dup=3 junk=0 unrelated=0 src=batch-xuruyun.txt
+唐朝樂隊: raw=0 before 粵0/國0/未知0 added=0 dup=0 junk=0 unrelated=0 src=batch-xuwei.txt
+汪峰: raw=1 before 粵0/國1/未知0 added=0 dup=1 junk=0 unrelated=0 src=batch-xuwei.txt
+鄭鈞: raw=0 before 粵0/國0/未知0 added=0 dup=0 junk=0 unrelated=0 src=batch-xuwei.txt
+朴樹: raw=2 before 粵0/國0/未知0 added=0 dup=2 junk=0 unrelated=0 src=batch-xuwei.txt
+張震嶽: raw=12 before 粵0/國13/未知1 added=0 dup=12 junk=0 unrelated=0 src=batch-xuwei.txt
+陳淑樺: raw=4 before 粵1/國2/未知2 added=0 dup=4 junk=0 unrelated=0 src=batch-xuwei.txt
+蔡健雅: raw=22 before 粵0/國20/未知5 added=0 dup=21 junk=1 unrelated=0 src=batch-xuwei.txt
+伍佰: raw=17 before 粵0/國15/未知1 added=0 dup=17 junk=0 unrelated=0 src=raw-singers/伍佰.txt
+
+Language decisions for new songs:
+  野蠻遊戲|蔡依林 -> mandarin (singer majority 粵0/國20)
+  許願池的希臘少女|蔡依林 -> mandarin (singer majority 粵0/國20)
+  看我72變|蔡依林 -> mandarin (singer majority 粵0/國20)
+  招牌動作|蔡依林 -> mandarin (singer majority 粵0/國20)
+  馬德里不思議|蔡依林 -> mandarin (singer majority 粵0/國20)
+  離人節|蔡依林 -> mandarin (singer majority 粵0/國20)
+  怕什麼|蔡依林 -> mandarin (singer majority 粵0/國20)
+  最終話|蔡依林 -> mandarin (singer majority 粵0/國20)
+  酸甜|蔡依林 -> mandarin (singer majority 粵0/國20)
+  桃花源|蔡依林 -> mandarin (singer majority 粵0/國20)
+  天空|蔡依林 -> mandarin (singer majority 粵0/國20)
+  布拉格廣場|蔡依林 -> mandarin (singer majority 粵0/國20)
+  戀我癖|蔡依林 -> mandarin (singer majority 粵0/國20)
+  我要的選擇|蔡依林 -> mandarin (singer majority 粵0/國20)
+  愛情三十六計|蔡依林 -> mandarin (singer majority 粵0/國20)
+  逆光|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  Back Lighting|孫燕姿 Sun Yanzi -> mandarin (singer majority 粵0/國26)
+  克卜勒|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  神奇|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  愛情證書|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  同類|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  我不愛|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  逃亡|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  天越亮夜越黑|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  當冬夜漸暖|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  半句再見|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  和平|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  直來直往|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  明天的記憶|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  夢不落|孫燕姿 -> mandarin (singer majority 粵0/國26)
+  暖暖 MV(480P)|梁靜茹 -> mandarin (singer majority 粵0/國14)
+  To-Cool-Down|梁靜茹 Fish Leong -> mandarin (singer majority 粵0/國14)
+  接受|梁靜茹 -> mandarin (singer majority 粵0/國14)
+  三吋日光|梁靜茹 -> mandarin (singer majority 粵0/國14)
+  屬於|梁靜茹 -> mandarin (singer majority 粵0/國14)
+  預感|梁靜茹 -> mandarin (singer majority 粵0/國14)
+  浪漫來襲|蕭亞軒 -> mandarin (singer majority 粵0/國4)
+  類似愛情|蕭亞軒 -> mandarin (singer majority 粵0/國4)
+  你看不見的地方|蕭亞軒 -> mandarin (singer majority 粵0/國4)
+  有點兒意思|王心凌、鍾欣潼、蔡卓妍、吳謹言、唐詩逸、張天愛 -> mandarin (singer majority 粵0/國6)
+  You Are The Only One|王心凌 -> mandarin (singer majority 粵0/國6)
+  浮雲|張韶涵 -> mandarin (singer majority 粵0/國19)
+  真的真的很愛你|張韶涵 -> mandarin (singer majority 粵0/國19)
+  頭號甜心|張韶涵 -> mandarin (singer majority 粵0/國19)
+  娃娃|張韶涵 -> mandarin (singer majority 粵0/國19)
+  白白的|張韶涵 -> mandarin (singer majority 粵0/國19)
+  保護色|張韶涵 -> mandarin (singer majority 粵0/國19)
+  幸運之吻|張韶涵 -> mandarin (singer majority 粵0/國19)
+  喜歡你沒道理|張韶涵 -> mandarin (singer majority 粵0/國19)
+  一千零一個願望 1001 Wishes|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  任意門|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  我們都傻了|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  曬焦的一雙耳朵|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  缺氧|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  小茉莉|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  為愛啟程|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  在你懷裡的微笑|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  青春鬥|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  半熟宣言 Half-Ripe Declaration|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  像是一顆星星|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  漂流浴|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  愛，啟程|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  重新認識我 Re-know Me|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  結痂|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  一小節休息|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  Bad Lady|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  天使之翼|楊丞琳 -> mandarin (singer majority 粵0/國30)
+  你身邊永是我|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  幾時再見?!|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  黑夜的豹|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  忘記悲傷|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  地球大追踪|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  凌晨舊戲|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  花店|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  去吧|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  胡思亂想|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  夢|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  變變變|陳慧嫻 -> cantonese (singer majority 粵28/國0)
+  Official|鄭秀文 -> cantonese (singer majority 粵126/國6)
+  愛是… 2.0 Love is… 2.0|鄭秀文 -> cantonese (singer majority 粵126/國6)
+  好好說|鄭秀文 -> cantonese (singer majority 粵126/國6)
+  痴痴為你等|鄭秀文 -> cantonese (singer majority 粵126/國6)
+  候鳥樹|容祖兒 -> cantonese (singer majority 粵102/國7)
+  零時零分|容祖兒 容祖兒 -> cantonese (singer majority 粵102/國7)
+  散心|梁詠琪 -> cantonese (singer majority 粵58/國5)
+  得不到的愛|梁詠琪 -> cantonese (singer majority 粵58/國5)
+  Leo Ku|梁詠琪 -> cantonese (singer majority 粵58/國5)
+  錢錢錢錢|Ku Leo (古巨基) -> cantonese (singer majority 粵61/國6)
+  Money Money & Money|古巨基 -> cantonese (singer majority 粵61/國6)
+  Injury|古巨基 -> cantonese (singer majority 粵61/國6)
+  Floating Classroom|古巨基 -> cantonese (singer majority 粵61/國6)
+  Cupid|古巨基 -> cantonese (singer majority 粵61/國6)
+  每個人的戰爭|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  半天假 卡啦OK版|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  ONGOING|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  Yi Jia Di|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  Xin Xie|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  Ban Tian Jia|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  Yu Hou|Andy Hui 許志安 -> cantonese (singer majority 粵87/國3)
+  石頭記|達明一派 -> cantonese (singer majority 粵5/國0)
+  Kong|側田 -> cantonese (singer majority 粵22/國1)
+  運|側田 -> cantonese (singer majority 粵22/國1)
+  頭條新聞|側田 -> cantonese (singer majority 粵22/國1)
+  走音|側田 -> cantonese (singer majority 粵22/國1)
+  咖啡因萬歲|側田 -> cantonese (singer majority 粵22/國1)
+  很想很想説再見|側田 -> cantonese (singer majority 粵22/國1)
+  信口開河|側田 -> cantonese (singer majority 粵22/國1)
+  半杯入魂|側田 -> cantonese (singer majority 粵22/國1)
+  無言無語|側田 -> cantonese (singer majority 粵22/國1)
+  Volar|側田 -> cantonese (singer majority 粵22/國1)
+  山歌|側田 -> cantonese (singer majority 粵22/國1)
+  雲|側田 -> cantonese (singer majority 粵22/國1)
+  您好|側田 -> cantonese (singer majority 粵22/國1)
+  無限大|側田 -> cantonese (singer majority 粵22/國1)
+  UPSIDEDOWN|側田 -> cantonese (singer majority 粵22/國1)
+  門徒|側田 -> cantonese (singer majority 粵22/國1)
+  命書|側田 -> cantonese (singer majority 粵22/國1)
+  Thirty Days|側田 -> cantonese (singer majority 粵22/國1)
+  不能說的祕密|周杰倫 -> mandarin (singer majority 粵1/國123)
+  霍元甲|周杰倫 -> mandarin (singer majority 粵1/國123)
+  四面楚歌|周杰倫 -> mandarin (singer majority 粵1/國123)
+  Mojito|周杰倫 -> mandarin (singer majority 粵1/國123)
+  不愛我就拉倒|周杰倫 -> mandarin (singer majority 粵1/國123)
+  Aurora in July 七月的極光|周杰倫 -> mandarin (singer majority 粵1/國123)
+  學不會 Never Learn (官方完整|林俊傑 -> mandarin (singer majority 粵2/國71)
+  交換餘生|林俊傑 -> mandarin (singer majority 粵2/國71)
+  孤獨娛樂|林俊傑 -> mandarin (singer majority 粵2/國71)
+  無拘|林俊傑 -> mandarin (singer majority 粵2/國71)
+  彈唱 A Song for You Till the End of Time (360|林俊傑 -> mandarin (singer majority 粵2/國71)
+  Rise Without A Sound|林俊傑 -> mandarin (singer majority 粵2/國71)
+  Shallow|王力宏 -> mandarin (singer majority 粵0/國16)
+  漂向北方|王力宏 -> mandarin (singer majority 粵0/國16)
+  再見你好嗎|陶喆 -> mandarin (singer majority 粵0/國11)
+  Moonchild|陶喆 -> mandarin (singer majority 粵0/國11)
+  小丑魚|〈羅志祥〉 -> mandarin (singer majority 粵0/國9)
+  草原之夜|刀郎 -> mandarin (singer majority 粵0/國4)
+  莉莉安|宋冬野 -> mandarin (default mandarin)
+  星期三或禮拜三|魏如萱、馬頔 -> mandarin (default mandarin)
+  09 虛擬|陳粒 -> mandarin (singer majority 粵0/國7)
+  再見我的愛人|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  別離的預感|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  情人的關懷|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  海韻|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  星|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  愛的使者|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  島國之情歌第一集|鄧麗君 -> mandarin (singer majority 粵2/國11)
+  未曾後悔|Beyond -> cantonese (singer majority 粵24/國0)
+  遙望|Beyond -> cantonese (singer majority 粵24/國0)
+  霧|Beyond -> cantonese (singer majority 粵24/國0)
+  嘆息|Beyond -> cantonese (singer majority 粵24/國0)
+  農民|Beyond -> cantonese (singer majority 粵24/國0)
+  活著便精彩|Beyond -> cantonese (singer majority 粵24/國0)
+  再見理想|Beyond -> cantonese (singer majority 粵24/國0)
+  抗戰二十年|Beyond -> cantonese (singer majority 粵24/國0)
+  歲月無聲|Beyond -> cantonese (singer majority 粵24/國0)
+  罪|Beyond -> cantonese (singer majority 粵24/國0)
+  昔日舞曲|Beyond -> cantonese (singer majority 粵24/國0)
+  俾面派對|Beyond -> cantonese (singer majority 粵24/國0)
+  時日無多|Beyond -> cantonese (singer majority 粵24/國0)
+  文武英傑宣言|Beyond -> cantonese (singer majority 粵24/國0)
+  金屬狂人|Beyond -> cantonese (singer majority 粵24/國0)
+  大約在冬季|齊秦 -> mandarin (singer majority 粵0/國5)
+  狼|齊秦 -> mandarin (singer majority 粵0/國5)
+  往事隨風|齊秦 -> mandarin (singer majority 粵0/國5)
+  光陰的故事|羅大佑 -> mandarin (singer majority 粵0/國1)
+  未來的主人翁|羅大佑 -> mandarin (singer majority 粵0/國1)
+  家|羅大佑 -> mandarin (singer majority 粵0/國1)
+  黑白配|范瑋琪 -> mandarin (singer majority 粵0/國6)
+  冬至|莫文蔚 -> mandarin (singer majority 粵3/國13)
+  話題|莫文蔚 -> mandarin (singer majority 粵3/國13)
+  水色|莫文蔚 -> mandarin (singer majority 粵3/國13)
+  Full Name 連名帶姓|aMEI張惠妹_阿密特 -> mandarin (singer majority 粵2/國32)
+  相約1998|王菲、那英 -> cantonese (singer majority 粵49/國34)
+  清風徐來|王菲 -> cantonese (singer majority 粵49/國34)
+  悶|王菲 -> cantonese (singer majority 粵49/國34)
+  彼岸花|王菲 -> cantonese (singer majority 粵49/國34)
+  浮躁|王菲 -> cantonese (singer majority 粵49/國34)
+  掙脫|王菲 -> cantonese (singer majority 粵49/國34)
+  再見螢火蟲|王菲 -> cantonese (singer majority 粵49/國34)
+  你快樂(所以我快樂) You’re Happy (So I’m Happy)|王菲 -> cantonese (singer majority 粵49/國34)
+  影子|王菲 -> cantonese (singer majority 粵49/國34)
+  臉|王菲 -> cantonese (singer majority 粵49/國34)
+  半途而廢|王菲 -> cantonese (singer majority 粵49/國34)
+  守望麥田|王菲 -> cantonese (singer majority 粵49/國34)
+  童|王菲 -> cantonese (singer majority 粵49/國34)
+  掃興|王菲 -> cantonese (singer majority 粵49/國34)
+  當時的月亮|王菲 -> cantonese (singer majority 粵49/國34)
+  只願為你守著約|王菲 -> cantonese (singer majority 粵49/國34)
+  新房客|王菲 -> cantonese (singer majority 粵49/國34)
+  阿修羅|王菲 -> cantonese (singer majority 粵49/國34)
+  寒武紀|王菲 -> cantonese (singer majority 粵49/國34)
+  流浪的紅舞鞋|王菲 -> cantonese (singer majority 粵49/國34)
+  白癡|王菲 -> cantonese (singer majority 粵49/國34)
+  小聰明|王菲 -> cantonese (singer majority 粵49/國34)
+  懷念|王菲 -> cantonese (singer majority 粵49/國34)
+  如果你是假的|王菲 -> cantonese (singer majority 粵49/國34)
+  陽寶|王菲 -> cantonese (singer majority 粵49/國34)
+  夜會|王菲 -> cantonese (singer majority 粵49/國34)
+  推翻|王菲 -> cantonese (singer majority 粵49/國34)
+  美錯|王菲 -> cantonese (singer majority 粵49/國34)
+  你也不用送花|王菲 -> cantonese (singer majority 粵49/國34)
+  光之翼|王菲 -> cantonese (singer majority 粵49/國34)
+  夜妝|王菲 -> cantonese (singer majority 粵49/國34)
+  過眼雲煙|王菲 -> cantonese (singer majority 粵49/國34)
+  以前，以後|A-Lin -> mandarin (singer majority 粵6/國23)
+  大大的擁抱|A-Lin -> mandarin (singer majority 粵6/國23)
+  幸福了 然後呢|A-Lin -> mandarin (singer majority 粵6/國23)
+  我們會更好的|A-Lin -> mandarin (singer majority 粵6/國23)
+  現在我很幸福|A-Lin -> mandarin (singer majority 粵6/國23)
+  我能體諒|A-Lin -> mandarin (singer majority 粵6/國23)
+  分手需要練習的|A-Lin -> mandarin (singer majority 粵6/國23)
+  荒唐|A-Lin -> mandarin (singer majority 粵6/國23)
+  聊聊天|A-Lin -> mandarin (singer majority 粵6/國23)
+  未單身|A-Lin -> mandarin (singer majority 粵6/國23)
+  我心已打烊|A-Lin -> mandarin (singer majority 粵6/國23)
+  我笑到哭了|A-Lin -> mandarin (singer majority 粵6/國23)
+  我值得|A-Lin -> mandarin (singer majority 粵6/國23)
+  難過還是要在一起|A-Lin -> mandarin (singer majority 粵6/國23)
+  不是不滿足|A-Lin -> mandarin (singer majority 粵6/國23)
+  圍城|A-Lin -> mandarin (singer majority 粵6/國23)
+  愛的蹦蹦|A-Lin -> mandarin (singer majority 粵6/國23)
+  我還是會|A-Lin -> mandarin (singer majority 粵6/國23)
+  我明白|A-Lin -> mandarin (singer majority 粵6/國23)
+  不是每段愛情都有美好回憶|A-Lin -> mandarin (singer majority 粵6/國23)
+  好，誰都別說|A-Lin -> mandarin (singer majority 粵6/國23)
+  不是所有人都是你的真愛|A-Lin -> mandarin (singer majority 粵6/國23)
+  不要不要的|A-Lin -> mandarin (singer majority 粵6/國23)
+  離開的時候|A-Lin -> mandarin (singer majority 粵6/國23)
+  不要浪費|A-Lin -> mandarin (singer majority 粵6/國23)
+  忘不了你|A-Lin -> mandarin (singer majority 粵6/國23)
+  最後的晚餐|A-Lin -> mandarin (singer majority 粵6/國23)
+  不要裝熟|A-Lin -> mandarin (singer majority 粵6/國23)
+  逃避沒有不好|A-Lin -> mandarin (singer majority 粵6/國23)
+  愛的歌|A-Lin -> mandarin (singer majority 粵6/國23)
+  你點的歌救了我|A-Lin -> mandarin (singer majority 粵6/國23)
+  我不想念|A-Lin -> mandarin (singer majority 粵6/國23)
+  藍色天空|A-Lin -> mandarin (singer majority 粵6/國23)
+  我會啦|A-Lin -> mandarin (singer majority 粵6/國23)
+  難得孤寂|A-Lin -> mandarin (singer majority 粵6/國23)
+  先知|田馥甄 -> mandarin (singer majority 粵1/國13)
+  一一|田馥甄 -> mandarin (singer majority 粵1/國13)
+  靈魂伴侶|田馥甄 -> mandarin (singer majority 粵1/國13)
+  愛了很久的朋友|田馥甄 -> mandarin (singer majority 粵1/國13)
+  日常|田馥甄 -> mandarin (singer majority 粵1/國13)
+  獨善其身|田馥甄 -> mandarin (singer majority 粵1/國13)
+  全世界誰傾聽你|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  伯樂|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  如同悲傷被下載了兩次|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  感同身受|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  飛|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  勿忘你|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  再別康橋|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  看見什麼吃什麼|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  脆弱一分鐘|林宥嘉 -> mandarin (singer majority 粵2/國32)
+  遠在眼前|馮允謙 -> cantonese (singer majority 粵37/國0)
+  地球來的人|馮允謙 -> cantonese (singer majority 粵37/國0)
+  思念即地獄|馮允謙 -> cantonese (singer majority 粵37/國0)
+  蘇富比|馮允謙 -> cantonese (singer majority 粵37/國0)
+  JAY FUNG儀態訓練學院|馮允謙 -> cantonese (singer majority 粵37/國0)
+  吉卜力|馮允謙 -> cantonese (singer majority 粵37/國0)
+  然之後|馮允謙 -> cantonese (singer majority 粵37/國0)
+  山旮旯|馮允謙 -> cantonese (singer majority 粵37/國0)
+  尋找白金漢之You're My Buckingham|馮允謙 -> cantonese (singer majority 粵37/國0)
+  後知後覺|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Break Your Heart|馮允謙 -> cantonese (singer majority 粵37/國0)
+  愛斯基摩人之吻|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Me and the Moon (Live) | Album Launch Party|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Turn Out the Light|馮允謙 -> cantonese (singer majority 粵37/國0)
+  膽量鍛鍊之旅|馮允謙 -> cantonese (singer majority 粵37/國0)
+  收到收到|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Easy as 1, 2, 3|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Full Moon Party|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Close to the Edge|馮允謙 -> cantonese (singer majority 粵37/國0)
+  See Through Ya|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Can’t Stop Myself Tonight|馮允謙 -> cantonese (singer majority 粵37/國0)
+  想想想|馮允謙 -> cantonese (singer majority 粵37/國0)
+  I'll Make It Home Before Christmas Day|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Days, They've Gone Too Soon|馮允謙 -> cantonese (singer majority 粵37/國0)
+  年月匆匆|馮允謙 -> cantonese (singer majority 粵37/國0)
+  All That I Want|馮允謙、Marf 邱彥筒 -> cantonese (singer majority 粵37/國0)
+  How Many Times|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Up and Down|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Not Too Far Away|馮允謙 -> cantonese (singer majority 粵37/國0)
+  Ghibli|馮允謙 -> cantonese (singer majority 粵37/國0)
+  10,000ft|陳柏宇 -> cantonese (singer majority 粵77/國0)
+  Lies Between Us 你瞞我瞞 / THE FIRST TAKE|陳柏宇 -> cantonese (singer majority 粵77/國0)
+  New Framework|陳柏宇 -> cantonese (singer majority 粵77/國0)
+  無力挽回|周柏豪 -> cantonese (singer majority 粵37/國0)
+  特務佔士匡|林奕匡 -> cantonese (singer majority 粵17/國0)
+  那黑夜沒很夜|陳凱詠 -> cantonese (singer majority 粵21/國0)
+  會痊愈的|陳凱詠 -> cantonese (singer majority 粵21/國0)
+  清白之身|陳凱詠 -> cantonese (singer majority 粵21/國0)
+  黑玻璃|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  及時行樂|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  戒糖失敗|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  逆時車站|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  主角光環|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  窮小子|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  污糟兒|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  拜託|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  下世愛你|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  自問自答|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  一筆滿意|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  十號儲物櫃|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  洗面|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  救|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  別放手|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  衰仔樂園|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  閃光|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  防火門|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  二損一|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  Time Travel x The Last Mad Surge of Youth|洪嘉豪 -> cantonese (singer majority 粵28/國1)
+  當我迷失時聽着的歌|陳蕾 -> cantonese (singer majority 粵54/國1)
+  翻風|陳蕾 -> cantonese (singer majority 粵54/國1)
+  0.1秒後的世界|陳蕾 -> cantonese (singer majority 粵54/國1)
+  悲傷的後勁|陳健安 -> cantonese (singer majority 粵58/國0)
+  沒有時間|陳健安 -> cantonese (singer majority 粵58/國0)
+  惡夢經|陳健安 -> cantonese (singer majority 粵58/國0)
+  伊甸有歌|陳健安 -> cantonese (singer majority 粵58/國0)
+  In the Wake of Sorrow|陳健安 -> cantonese (singer majority 粵58/國0)
+  Forehead Inscription|陳健安 -> cantonese (singer majority 粵58/國0)
+  失樂|隔壁老樊 -> mandarin (singer majority 粵0/國5)
+  愛過你有多久就有多痛|周興哲 -> mandarin (singer majority 粵0/國26)
+  I See You Everywhere|周興哲 -> mandarin (singer majority 粵0/國26)
+  終於了解自由|周興哲 -> mandarin (singer majority 粵0/國26)
+  愛我的時候|周興哲 -> mandarin (singer majority 粵0/國26)
+  幾乎是愛情|周興哲 -> mandarin (singer majority 粵0/國26)
+  最後一堂課|周興哲 -> mandarin (singer majority 粵0/國26)
+  我們沒開始|周興哲 -> mandarin (singer majority 粵0/國26)
+  流浪狗|蕭敬騰 -> mandarin (singer majority 粵0/國13)
+  Rosy|方大同 -> mandarin (singer majority 粵1/國19)
+  黑洞裏|方大同 -> mandarin (singer majority 粵1/國19)
+  Wonderful Tonight|方大同 -> mandarin (singer majority 粵1/國19)
+  小小蟲|方大同 -> mandarin (singer majority 粵1/國19)
+  Singalongsong|方大同 -> mandarin (singer majority 粵1/國19)
+  Sorry|方大同 -> mandarin (singer majority 粵1/國19)
+  Nothing's Gonna Change My Love For You|方大同 -> mandarin (singer majority 粵1/國19)
+  BB88|方大同 -> mandarin (singer majority 粵1/國19)
+  黑白|方大同 -> mandarin (singer majority 粵1/國19)
+  狂潮|方大同 -> mandarin (singer majority 粵1/國19)
+  回留|方大同 -> mandarin (singer majority 粵1/國19)
+  因為你|方大同 -> mandarin (singer majority 粵1/國19)
+  偷笑|方大同 -> mandarin (singer majority 粵1/國19)
+  Gotta Make A Change|方大同 -> mandarin (singer majority 粵1/國19)
+  Billie jean|方大同 -> mandarin (singer majority 粵1/國19)
+  Definition of Love (關於愛的定義)|方大同 -> mandarin (singer majority 粵1/國19)
+  Close To You (千紙鶴)|方大同 -> mandarin (singer majority 粵1/國19)
+  Unforgivable (放不過自己)|方大同 -> mandarin (singer majority 粵1/國19)
+  Orange Moon|方大同 -> mandarin (singer majority 粵1/國19)
+  TYSON YOSHI - By My Side (with Hins Cheung)|張敬軒 -> cantonese (singer majority 粵135/國0)
+  50/50|謝安琪 謝安琪 -> cantonese (singer majority 粵50/國0)
+  講不出的原因|謝安琪 謝安琪 -> cantonese (singer majority 粵50/國0)
+  離不開|謝安琪 謝安琪 -> cantonese (singer majority 粵50/國0)
+  成婚破浪|謝安琪 謝安琪 -> cantonese (singer majority 粵50/國0)
+  不奉陪|華晨宇 -> mandarin (singer majority 粵0/國8)
+  温暖的房子|華晨宇 -> mandarin (singer majority 粵0/國8)
+  煙燻妝|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  回憶的沙漏|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  平行世界|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  平凡天使|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  岩石裡的花|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  All About U|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  孤獨|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  18|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  Someday I'll Fly|鄧紫棋 -> mandarin (singer majority 粵14/國62)
+  明知故問|薛之謙、張靚穎、周深、單依純 -> mandarin (singer majority 粵0/國17)
+  無言花|張靚穎、徐子未 -> mandarin (singer majority 粵0/國17)
+  不怕不怕|張靚穎 -> mandarin (singer majority 粵0/國17)
+  大膽|張靚穎 -> mandarin (singer majority 粵0/國17)
+  想你，零點零一分|張靚穎 -> mandarin (singer majority 粵0/國17)
+  我用所有報答愛|張靚穎 -> mandarin (singer majority 粵0/國17)
+  我的夢|張靚穎 -> mandarin (singer majority 粵0/國17)
+  燕歸巢|許嵩、張靚穎 -> mandarin (singer majority 粵0/國17)
+  想你的365天|張靚穎 -> mandarin (singer majority 粵0/國17)
+  孤獨的鯨|袁婭維、周筆暢 -> mandarin (singer majority 粵0/國3)
+  誰動了我的琴弦|周筆暢 -> mandarin (singer majority 粵0/國3)
+  去流浪|周筆暢 -> mandarin (singer majority 粵0/國3)
+  愚公移山|周筆暢 -> mandarin (singer majority 粵0/國3)
+  用盡我的一切奔向你|周筆暢 -> mandarin (singer majority 粵0/國3)
+  這，就是愛|張杰 -> mandarin (singer majority 粵1/國7)
+  最美的太陽|張杰 -> mandarin (singer majority 粵1/國7)
+  逆戰|張杰 -> mandarin (singer majority 粵1/國7)
+  勿忘心安|張杰 -> mandarin (singer majority 粵1/國7)
+  看月亮爬上來|張杰 -> mandarin (singer majority 粵1/國7)
+  何必在一起|張杰 -> mandarin (singer majority 粵1/國7)
+  多餘的解釋|許嵩 -> mandarin (singer majority 粵0/國10)
+  廬州月|許嵩 -> mandarin (singer majority 粵0/國10)
+  如果當時|許嵩 -> mandarin (singer majority 粵0/國10)
+  半城煙沙|許嵩 -> mandarin (singer majority 粵0/國10)
+  斷橋殘雪|許嵩 -> mandarin (singer majority 粵0/國10)
+  銀河|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  苦笑|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  不服|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  全城熱戀|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  地動山搖|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  眼淚落下之前|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  霧都孤兒|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  千古|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  專屬味道|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  隨便|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  他的愛|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  巴赫舊約|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  晴|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  三國殺|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  放不下|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  吵架歌|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  唯你懂我心|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  埋葬冬天|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  愛讓我勇敢|汪蘇瀧 -> mandarin (singer majority 粵1/國26)
+  飛蛾撲火|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  回到以前|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  別再怕|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  手中沙|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  秘密花園|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  鋼鐵有淚|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  逆光飛翔|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  説過放下|菊梓喬 -> cantonese (singer majority 粵7/國0)
+  哭牆|谷婭溦 -> cantonese (singer majority 粵3/國1)
+  我要和你在一起|谷婭溦 -> cantonese (singer majority 粵3/國1)
+  Can You Hear|譚嘉儀 -> cantonese (singer majority 粵5/國0)
+  扯線木偶|譚嘉儀 -> cantonese (singer majority 粵5/國0)
+  印記|譚嘉儀 -> cantonese (singer majority 粵5/國0)
+  雪山飛狐|呂方、譚嘉儀 -> cantonese (singer majority 粵5/國0)
+  知己|許廷鏗、吳若希 -> cantonese (singer majority 粵15/國0)
+  你要幸福的|連詩雅 -> cantonese (singer majority 粵19/國0)
+  幸福太短|連詩雅 -> cantonese (singer majority 粵19/國0)
+  那些我愛過的人|連詩雅 -> cantonese (singer majority 粵19/國0)
+  爭分奪秒|連詩雅 -> cantonese (singer majority 粵19/國0)
+  因為是她|連詩雅 -> cantonese (singer majority 粵19/國0)
+  你睡醒了嗎|連詩雅 -> cantonese (singer majority 粵19/國0)
+  讓我分一分鐘愛你|連詩雅 -> cantonese (singer majority 粵19/國0)
+  不散|連詩雅 -> cantonese (singer majority 粵19/國0)
+  愛太遠|連詩雅 -> cantonese (singer majority 粵19/國0)
+  仍能情深嗎|連詩雅 -> cantonese (singer majority 粵19/國0)
+  誰想跟你做朋友|連詩雅 -> cantonese (singer majority 粵19/國0)
+  飛魚|連詩雅 -> cantonese (singer majority 粵19/國0)
+  小紅帽|連詩雅 -> cantonese (singer majority 粵19/國0)
+  浪漫世紀|連詩雅 -> cantonese (singer majority 粵19/國0)
+  呼吸之間|衛蘭 -> cantonese (singer majority 粵51/國1)
+  穿花蝴蝶|衛蘭 -> cantonese (singer majority 粵51/國1)
+  就算世界無童話|衛蘭 -> cantonese (singer majority 粵51/國1)
+  風靡|衛蘭 -> cantonese (singer majority 粵51/國1)
+  如水|衛蘭 -> cantonese (singer majority 粵51/國1)
+  寒命|衛蘭 -> cantonese (singer majority 粵51/國1)
+  殘酷遊戲|衛蘭 -> cantonese (singer majority 粵51/國1)
+  低科技之吻|衛蘭 -> cantonese (singer majority 粵51/國1)
+  男人是甘蔗|衛蘭 -> cantonese (singer majority 粵51/國1)
+  雷電|王菀之 -> cantonese (singer majority 粵28/國0)
+  小團圓|王菀之 -> cantonese (singer majority 粵28/國0)
+  詩情|王菀之 -> cantonese (singer majority 粵28/國0)
+  天堂有路|王菀之 -> cantonese (singer majority 粵28/國0)
+  安妮·法蘭克|王菀之 -> cantonese (singer majority 粵28/國0)
+  碧玉|王菀之 -> cantonese (singer majority 粵28/國0)
+  把戲|王菀之 -> cantonese (singer majority 粵28/國0)
+  如一|王菀之 -> cantonese (singer majority 粵28/國0)
+  忘記有時|王菀之 -> cantonese (singer majority 粵28/國0)
+  我無畏|王菀之 -> cantonese (singer majority 粵28/國0)
+  離遊記|王菀之 -> cantonese (singer majority 粵28/國0)
+  波點女皇|王菀之 -> cantonese (singer majority 粵28/國0)
+  小俠|王菀之 -> cantonese (singer majority 粵28/國0)
+  小日子|王菀之 -> cantonese (singer majority 粵28/國0)
+  葉落冰川|泳兒 -> cantonese (singer majority 粵13/國1)
+  我好得閒|泳兒 -> cantonese (singer majority 粵13/國1)
+  荊棘海|泳兒 -> cantonese (singer majority 粵13/國1)
+  溝渠暢泳|泳兒 -> cantonese (singer majority 粵13/國1)
+  感應|泳兒 -> cantonese (singer majority 粵13/國1)
+  黛玉笑了|泳兒 -> cantonese (singer majority 粵13/國1)
+  花小姐|泳兒 -> cantonese (singer majority 粵13/國1)
+  破毒強人|泳兒 -> cantonese (singer majority 粵13/國1)
+  重新感應|泳兒 -> cantonese (singer majority 粵13/國1)
+  原來他不夠愛我|泳兒 -> cantonese (singer majority 粵13/國1)
+  心中有數|泳兒 -> cantonese (singer majority 粵13/國1)
+  我我我|泳兒 -> cantonese (singer majority 粵13/國1)
+  Music Video|林憶蓮 -> cantonese (singer majority 粵60/國7)
+  海闊天空 with Subtitle|林憶蓮 -> cantonese (singer majority 粵60/國7)
+  Seasons of love|林憶蓮 -> cantonese (singer majority 粵60/國7)
+  灰色 1987|林憶蓮 -> cantonese (singer majority 粵60/國7)
+  There Are Still Some Left|林憶蓮 -> cantonese (singer majority 粵60/國7)
+  實屬巧合|關淑怡 -> cantonese (singer majority 粵21/國0)
+  夢劇場|關淑怡 -> cantonese (singer majority 粵21/國0)
+  當世界無玫瑰|關淑怡 -> cantonese (singer majority 粵21/國0)
+  拒絕再玩|關淑怡 -> cantonese (singer majority 粵21/國0)
+  給我|彭羚 -> cantonese (singer majority 粵26/國3)
+  彷如隔世|彭羚 -> cantonese (singer majority 粵26/國3)
+  嘗味期限|彭羚 -> cantonese (singer majority 粵26/國3)
+  天下太平|張學友 -> cantonese (singer majority 粵125/國18)
+  時間有淚/Tears Of Time|張學友 -> cantonese (singer majority 粵125/國18)
+  暗裏着迷 粵語|劉德華 -> cantonese (title marker 粵語)
+  歌詞板/Lyric|劉德華 -> cantonese (singer majority 粵90/國3)
+  袁鳳瑛_A Moment of Romance_ 追夢人|劉德華 -> cantonese (singer majority 粵90/國3)
+  永遠寂寞|劉德華 -> cantonese (singer majority 粵90/國3)
+  歌詞MV|郭富城 -> cantonese (singer majority 粵33/國6)
+  同賀130週年|郭富城 -> cantonese (singer majority 粵33/國6)
+  掌紋|郭富城 -> cantonese (singer majority 粵33/國6)
+  火熱動感|許志安, 梁漢文, 鄭秀文, 郭富城 -> cantonese (singer majority 粵33/國6)
+  狂野督蕃茄|郭富城 -> cantonese (singer majority 粵33/國6)
+  Hacken Lee|李克勤 -> cantonese (singer majority 粵120/國4)
+  相思|毛阿敏 -> mandarin (default mandarin)
+  青藏高原|韓紅 -> mandarin (singer majority 粵0/國2)
+  回聲|那英 -> mandarin (singer majority 粵1/國8)
+  英雄|盧廣仲 -> mandarin (singer majority 粵0/國24)
+  好不容易|告五人 -> mandarin (singer majority 粵1/國13)
+  我想要佔據你|告五人 -> mandarin (singer majority 粵1/國13)
+  帶你飛|告五人 -> mandarin (singer majority 粵1/國13)
+  這款自作多情|茄子蛋 -> mandarin (default mandarin)
+  親愛的無情孫小美|茄子蛋 -> mandarin (default mandarin)
+  太空人|吳青峰 -> mandarin (singer majority 粵1/國6)
+  我不知道愛是什麼|艾怡良 -> mandarin (singer majority 粵0/國1)
+  你啊你啊|魏如萱 -> mandarin (singer majority 粵2/國4)
+  買你|魏如萱 -> mandarin (singer majority 粵2/國4)
+  氣溫37度的遐想|蘇慧倫、魏如萱 -> mandarin (singer majority 粵2/國4)
+  午夜告別練習|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  本命|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  goofy|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  浪漫殺死巨蟹座|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  深閨|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  角落生物|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  Mr. Stranger|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  MONEY|盧瀚霆 -> cantonese (singer majority 粵10/國0)
+  浮床|Dear Jane -> cantonese (singer majority 粵58/國0)
+  不愛也無憾|Dear Jane -> cantonese (singer majority 粵58/國0)
+  聖馬力諾之心|Dear Jane -> cantonese (singer majority 粵58/國0)
+  地球空心論|Dear Jane -> cantonese (singer majority 粵58/國0)
+  脫離同溫層|Dear Jane -> cantonese (singer majority 粵58/國0)
+  遠征|Dear Jane -> cantonese (singer majority 粵58/國0)
+  男兒打倒了|Dear Jane -> cantonese (singer majority 粵58/國0)
+  最後一間唱片鋪|Dear Jane -> cantonese (singer majority 粵58/國0)
+  懷舊金曲之夜|Dear Jane -> cantonese (singer majority 粵58/國0)
+  身體語言|Dear Jane -> cantonese (singer majority 粵58/國0)
+  NHỮNG NGƯỜI ĐÃ ĐI QUA LỠ BƯỚC MỘT ĐỜI - DEAR JANE|Dear Jane -> cantonese (singer majority 粵58/國0)
+  帶你去旅行|Dear Jane -> cantonese (singer majority 粵58/國0)
+  多謝你自己 - VŨ. x DEAR JANE|Vũ.、Dear Jane -> cantonese (singer majority 粵58/國0)
+  你呢|RubberBand -> cantonese (singer majority 粵28/國1)
+  晚了|RubberBand -> cantonese (singer majority 粵28/國1)
+  那天我們一起走過|RubberBand -> cantonese (singer majority 粵28/國1)
+  逆流之歌|RubberBand -> cantonese (singer majority 粵28/國1)
+  每道微小|RubberBand -> cantonese (singer majority 粵28/國1)
+  你會有一天學會面對|RubberBand -> cantonese (singer majority 粵28/國1)
+  海地|RubberBand -> cantonese (singer majority 粵28/國1)
+  漫長|RubberBand -> cantonese (singer majority 粵28/國1)
+  誠實地愛你|許志安、RubberBand -> cantonese (singer majority 粵28/國1)
+  飛天|RubberBand、曹格 -> cantonese (singer majority 粵28/國1)
+  只能共患難|RubberBand、吳嘉禧 -> cantonese (singer majority 粵28/國1)
+  健兒|RubberBand -> cantonese (singer majority 粵28/國1)
+  神戲|Supper Moment -> cantonese (singer majority 粵14/國3)
+  沙燕之歌|Supper Moment -> cantonese (singer majority 粵14/國3)
+  橙海|Supper Moment、Gordon Flanders -> cantonese (singer majority 粵14/國3)
+  小伙子|Supper Moment -> cantonese (singer majority 粵14/國3)
+  大丈夫|Supper Moment -> cantonese (singer majority 粵14/國3)
+  說再見了吧|Supper Moment -> cantonese (singer majority 粵14/國3)
+  點滴|Supper Moment -> cantonese (singer majority 粵14/國3)
+  世界變了樣|Supper Moment -> cantonese (singer majority 粵14/國3)
+  浪人|Supper Moment -> cantonese (singer majority 粵14/國3)
+  靈光|Supper Moment -> cantonese (singer majority 粵14/國3)
+  Yes I Do|Supper Moment -> cantonese (singer majority 粵14/國3)
+  尋回一碗湯|Supper Moment -> cantonese (singer majority 粵14/國3)
+  一樣的天空|Supper Moment -> cantonese (singer majority 粵14/國3)
+  To Whom|Supper Moment -> cantonese (singer majority 粵14/國3)
+  浪漫石|周國賢、張惠雅 -> cantonese (singer majority 粵51/國0)
+  半糖去冰|呂爵安 -> cantonese (singer majority 粵17/國3)
+  萬幸|呂爵安 -> cantonese (singer majority 粵17/國3)
+  I SWIM|呂爵安 -> cantonese (singer majority 粵17/國3)
+  八秒定律|呂爵安 -> cantonese (singer majority 粵17/國3)
+  最幸運的人|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  目擊者|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  我不好說|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  年輕有為|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  女孩子不該讓男孩子流淚|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  This is MC|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  只想你記得|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  報復式浪漫|MC張天賦 -> cantonese (singer majority 粵80/國7)
+  預言家|吳業坤 -> cantonese (singer majority 粵11/國1)
+  其實她不夠愛我|吳業坤 -> cantonese (singer majority 粵11/國1)
+  彌敦道|洪卓立 -> cantonese (singer majority 粵6/國0)
+  獻醜|洪卓立 -> cantonese (singer majority 粵6/國0)
+  獨活|洪卓立 -> cantonese (singer majority 粵6/國0)
+  一次友情的意外|洪卓立 -> cantonese (singer majority 粵6/國0)
+  憑甚麼|洪卓立 -> cantonese (singer majority 粵6/國0)
+  少年遊記|洪卓立 -> cantonese (singer majority 粵6/國0)
+  對焦|洪卓立 -> cantonese (singer majority 粵6/國0)
+  帶著骨灰去旅行|洪卓立 -> cantonese (singer majority 粵6/國0)
+  難以取替|洪卓立 -> cantonese (singer majority 粵6/國0)
+  勿忘草|洪卓立 -> cantonese (singer majority 粵6/國0)
+  情歌的情歌|關智斌 -> cantonese (singer majority 粵6/國0)
+  大喊包|關智斌 -> cantonese (singer majority 粵6/國0)
+  乾爹|關智斌 -> cantonese (singer majority 粵6/國0)
+  暫定|關智斌 -> cantonese (singer majority 粵6/國0)
+  我全死守|關智斌 -> cantonese (singer majority 粵6/國0)
+  想喊不要喊|關智斌 -> cantonese (singer majority 粵6/國0)
+  明日恩典|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  我不快樂|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  傷城記|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  鋼琴哭|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  火柴|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  發誓|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  其實我不快樂|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  別怪她|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  小故事|鍾嘉欣 -> cantonese (singer majority 粵11/國0)
+  十字路口|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  太想討好|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  感謝你的應援|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  心跳移植|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  愛是帶種缺陷的美|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  我不想別離|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  雙飛|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  情人自擾|胡鴻鈞 -> cantonese (singer majority 粵7/國0)
+  戀愛ING Love-ing|五月天 -> mandarin (singer majority 粵4/國47)
+  溫柔|五月天 -> mandarin (singer majority 粵4/國47)
+  志明與春嬌 Peter&Mary|五月天 -> mandarin (singer majority 粵4/國47)
+  OK啦|五月天 -> mandarin (singer majority 粵4/國47)
+  純真|五月天 -> mandarin (singer majority 粵4/國47)
+  當每顆星星 Every Star|五月天 -> mandarin (singer majority 粵4/國47)
+  頑固Tough|五月天 -> mandarin (singer majority 粵4/國47)
+  S.H.E|五月天 -> mandarin (singer majority 粵4/國47)
+  純真 INNOCENCE #MaydayBlue20th|五月天 -> mandarin (singer majority 粵4/國47)
+  像晴天像雨天任性 Like Sunday, Like Rain / Willful|五月天 -> mandarin (singer majority 粵4/國47)
+  知足 - 諾亞方舟 10週年進化|五月天 (Mayday) -> mandarin (singer majority 粵4/國47)
+  無眠|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  拾穗|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  這天|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  小宇宙|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  交響夢|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  早點回家|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  説了再見以後|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  黎明前最暗時候|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  他舉起右手點名|蘇打綠 sodagreen -> mandarin (singer majority 粵0/國16)
+  近未來|蘇打綠 -> mandarin (singer majority 粵0/國16)
+  Frequency|蘇打綠 - Sodagreen -> mandarin (singer majority 粵0/國16)
+  The Only Thing I Care About Is You|蘇打綠 - Sodagreen -> mandarin (singer majority 粵0/國16)
+  Chase, Chase, Chase|蘇打綠 - Sodagreen -> mandarin (singer majority 粵0/國16)
+  Childhood|蘇打綠 - Sodagreen -> mandarin (singer majority 粵0/國16)
+  寂寞暴走|飛輪海 -> mandarin (singer majority 粵0/國4)
+  誤會|飛輪海 -> mandarin (singer majority 粵0/國4)
+  動脈|飛輪海 -> mandarin (singer majority 粵0/國4)
+  超喜歡你|飛輪海 -> mandarin (singer majority 粵0/國4)
+  守護星|飛輪海 -> mandarin (singer majority 粵0/國4)
+  謝謝你的溫柔|飛輪海 -> mandarin (singer majority 粵0/國4)
+  ~ 沒有人知的故事（粵）♪♫*• *♪¸•*♪♫•¸.•*|張信哲 -> mandarin (singer majority 粵4/國10)
+  feat 蟲哥 愛江山更愛美人Live|RICHIE JEN 任賢齊 -> mandarin (singer majority 粵0/國6)
+  水晶|任賢齊 -> mandarin (singer majority 粵0/國6)
+  童話|光良 -> mandarin (singer majority 粵0/國5)
+  童夢|光良、衛蘭 -> mandarin (singer majority 粵0/國5)
+  天堂|光良 -> mandarin (singer majority 粵0/國5)
+  少年|光良 -> mandarin (singer majority 粵0/國5)
+  Fairy Tale 童話|光良 -> mandarin (singer majority 粵0/國5)
+  Tung Mung - Tong Meng 童夢|光良 -> mandarin (singer majority 粵0/國5)
+  門沒鎖|品冠 -> mandarin (default mandarin)
+  最想念的季節|品冠 -> mandarin (default mandarin)
+  情人節快樂|曹格 -> mandarin (singer majority 粵1/國3)
+  梁山伯與茱麗葉|卓文萱、曹格 -> mandarin (singer majority 粵1/國3)
+  左右無緣|曹格 -> mandarin (singer majority 粵1/國3)
+  月亮惹得禍|張宇 -> mandarin (singer majority 粵0/國15)
+  給你們|張宇 -> mandarin (singer majority 粵0/國15)
+  英雄淚|王傑 -> cantonese (singer majority 粵18/國11)
+  還有|林憶蓮、王傑 -> cantonese (singer majority 粵18/國11)
+  為何分離|王傑 -> cantonese (singer majority 粵18/國11)
+  讓生命等候|童安格 -> mandarin (singer majority 粵0/國1)
+  把根留住|童安格 -> mandarin (singer majority 粵0/國1)
+  吉他手|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  我喜歡上你時的內心活動|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  雨水一盒|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  送你|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  夏天蒙太奇|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  跳舞的星星|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  沙發海|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  微涼的你|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  小塵埃|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  和平之月|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  時間的歌|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  失敗者的飛翔|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  殘缺的彩虹|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  流浪者之歌|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  Self|陳綺貞 -> mandarin (singer majority 粵0/國20)
+  愛瘋了|戴佩妮 -> mandarin (singer majority 粵0/國3)
+  怎樣|戴佩妮 -> mandarin (singer majority 粵0/國3)
+  我傷心|蘇永康 -> cantonese (singer majority 粵19/國5)
+  有過你|蘇永康 -> cantonese (singer majority 粵19/國5)
+  誰明白我|蘇永康 -> cantonese (singer majority 粵19/國5)
+  我愛你太深|蘇永康 -> cantonese (singer majority 粵19/國5)
+  我最愛的歌|蘇永康 -> cantonese (singer majority 粵19/國5)
+  不一樣的夏|蘇永康 -> cantonese (singer majority 粵19/國5)
+  愛似狂潮|蘇永康 -> cantonese (singer majority 粵19/國5)
+  不要離開我|蘇永康 -> cantonese (singer majority 粵19/國5)
+  不想你認錯|蘇永康 -> cantonese (singer majority 粵19/國5)
+  她愛了我好久|蘇永康 -> cantonese (singer majority 粵19/國5)
+  下一個永遠|蘇永康 -> cantonese (singer majority 粵19/國5)
+  戀愛後的人|蘇永康 -> cantonese (singer majority 粵19/國5)
+  只想聽你的聲音|蘇永康 -> cantonese (singer majority 粵19/國5)
+  其實我很擔心|蘇永康 -> cantonese (singer majority 粵19/國5)
+  悲傷止步|蘇永康 -> cantonese (singer majority 粵19/國5)
+  我為我生存|蘇永康 -> cantonese (singer majority 粵19/國5)
+  親愛的您|蘇永康 -> cantonese (singer majority 粵19/國5)
+  中華英雄|古天樂、鄭伊健、謝霆鋒、梁漢文 -> cantonese (singer majority 粵22/國0)
+  還我一吻|梁漢文 -> cantonese (singer majority 粵22/國0)
+  斷了|梁漢文 -> cantonese (singer majority 粵22/國0)
+  找我|梁漢文 -> cantonese (singer majority 粵22/國0)
+  滾|梁漢文 -> cantonese (singer majority 粵22/國0)
+  半邊生命|梁漢文 -> cantonese (singer majority 粵22/國0)
+  想著你等著你|梁漢文 -> cantonese (singer majority 粵22/國0)
+  太太太太太太太太太太太想你|梁漢文 -> cantonese (singer majority 粵22/國0)
+  大男人情歌|梁漢文 -> cantonese (singer majority 粵22/國0)
+  宿醉|鄭中基 -> cantonese (singer majority 粵50/國6)
+  八百里長途|鄭中基 -> cantonese (singer majority 粵50/國6)
+  情深|鄭中基 -> cantonese (singer majority 粵50/國6)
+  玩咗先至瞓|鄭中基 -> cantonese (singer majority 粵50/國6)
+  相對論|鄭中基 -> cantonese (singer majority 粵50/國6)
+  給朋友|鄭中基 -> cantonese (singer majority 粵50/國6)
+  半個我|鄭中基 -> cantonese (singer majority 粵50/國6)
+  情愛兩難|鄭中基 -> cantonese (singer majority 粵50/國6)
+  真朋友|鄭中基 -> cantonese (singer majority 粵50/國6)
+  只要你愛我|鄭中基 -> cantonese (singer majority 粵50/國6)
+  愛不怕|鄭中基 -> cantonese (singer majority 粵50/國6)
+  看穿|鄭中基 -> cantonese (singer majority 粵50/國6)
+  看穿我的心|鄭中基 -> cantonese (singer majority 粵50/國6)
+  時間人物地點|鄭中基 -> cantonese (singer majority 粵50/國6)
+  離別的意義|鄭中基 -> cantonese (singer majority 粵50/國6)
+  我真的可以|鄭中基 -> cantonese (singer majority 粵50/國6)
+  一千種不放心|鄭中基 -> cantonese (singer majority 粵50/國6)
+  如果沒有你在身邊的時候|鄭中基 -> cantonese (singer majority 粵50/國6)
+  別愛我|鄭中基 -> cantonese (singer majority 粵50/國6)
+  別哭|鄭中基 -> cantonese (singer majority 粵50/國6)
+  想念你的愛|鄭中基 -> cantonese (singer majority 粵50/國6)
+  我真的願意|鄭中基 -> cantonese (singer majority 粵50/國6)
+  曝光|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  苦海孤雛|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  今生共相伴|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  你不會了解|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  勇者之歌|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  我沒有|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  不枉|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  無形傷痕|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  讓我們走下去|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  塑造|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  如果沒有妳|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  我就是我|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  愛你的宿命|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  不做他|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  我們這裡還有魚|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  只要你幸福|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  不留痕跡|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  你微笑時好美|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  這是我的路|謝霆鋒 -> cantonese (singer majority 粵37/國4)
+  大件事|陳小春 -> cantonese (singer majority 粵22/國3)
+  一定要幸福|陳小春 -> cantonese (singer majority 粵22/國3)
+  她在睡前哭泣|陳小春 -> cantonese (singer majority 粵22/國3)
+  無所謂|陳小春 -> cantonese (singer majority 粵22/國3)
+  小春的故事|陳小春 -> cantonese (singer majority 粵22/國3)
+  情瘤感菌|陳小春 -> cantonese (singer majority 粵22/國3)
+  我不是一個好人|陳小春 -> cantonese (singer majority 粵22/國3)
+  我夠了|陳小春 -> cantonese (singer majority 粵22/國3)
+  離不開你|陳小春 -> cantonese (singer majority 粵22/國3)
+  下半生|陳小春 -> cantonese (singer majority 粵22/國3)
+  沒人愛我|陳小春 -> cantonese (singer majority 粵22/國3)
+  我不是我自己|陳小春 -> cantonese (singer majority 粵22/國3)
+  多謝老天爺|陳小春 -> cantonese (singer majority 粵22/國3)
+  小春|陳小春 -> cantonese (singer majority 粵22/國3)
+  愛我的人|陳小春 -> cantonese (singer majority 粵22/國3)
+  長髮|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  打開你未來|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  強人|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  從來我最愛|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  全城效應|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  一對對|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  情與義|鄭伊健 -> cantonese (singer majority 粵36/國0)
+  眼紅紅|Twins -> cantonese (singer majority 粵50/國3)
+  星星月亮太陽|Twins -> cantonese (singer majority 粵50/國3)
+  瓶中沙|Twins -> cantonese (singer majority 粵50/國3)
+  幼稚園|Twins -> cantonese (singer majority 粵50/國3)
+  莫斯科沒有眼淚|Twins -> cantonese (singer majority 粵50/國3)
+  夢想黃金屋|Twins -> cantonese (singer majority 粵50/國3)
+  熱浪假期|Twins -> cantonese (singer majority 粵50/國3)
+  士多啤梨蘋果橙|Twins -> cantonese (singer majority 粵50/國3)
+  朋友仔|Twins -> cantonese (singer majority 粵50/國3)
+  Lies|Twins -> cantonese (singer majority 粵50/國3)
+  寶貝對不起|草蜢 -> cantonese (singer majority 粵30/國0)
+  ABC|草蜢 -> cantonese (singer majority 粵30/國0)
+  永遠愛著你|草蜢 -> cantonese (singer majority 粵30/國0)
+  好戲在後頭|草蜢 -> cantonese (singer majority 粵30/國0)
+  三分鐘放縱|草蜢 -> cantonese (singer majority 粵30/國0)
+  華麗轉身|汪明荃 -> cantonese (singer majority 粵10/國0)
+  像白雲像清風|汪明荃 -> cantonese (singer majority 粵10/國0)
+  Pink Lady|汪明荃 -> cantonese (singer majority 粵10/國0)
+  真實謊言|關菊英 -> cantonese (singer majority 粵10/國0)
+  朋友別哭|呂方 -> cantonese (singer majority 粵7/國1)
+  流浪花|呂方 -> cantonese (singer majority 粵7/國1)
+  每段路|呂方 -> cantonese (singer majority 粵7/國1)
+  皇帝女唔憂嫁|呂方 -> cantonese (singer majority 粵7/國1)
+  甜蜜十六歲|呂方 -> cantonese (singer majority 粵7/國1)
+  我不是丘比特|周國賢、薛凱琪 -> cantonese (singer majority 粵22/國8)
+  Qian Cai|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  Yi Ge Ren Yi Zhi Deng|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  Wo Xiang Liu Di|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  不要怕|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  小黑與我|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  一人晚餐 二人世界|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  小峽谷之1234|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  慕容雪|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  小童軍|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  迷路的詩|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  我不需要Tiffany|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  愛過|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  886|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  冷笑話|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  黑咖啡|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  我總是這樣長大|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  一二三四|薛凱琪 -> cantonese (singer majority 粵22/國8)
+  神的禮物|何韻詩 -> cantonese (singer majority 粵36/國4)
+  勁愛你|何韻詩 -> cantonese (singer majority 粵36/國4)
+  青山黛瑪|何韻詩 -> cantonese (singer majority 粵36/國4)
+  幽默感|何韻詩 -> cantonese (singer majority 粵36/國4)
+  無家|何韻詩 -> cantonese (singer majority 粵36/國4)
+  沙|何韻詩 -> cantonese (singer majority 粵36/國4)
+  滿地可|何韻詩 -> cantonese (singer majority 粵36/國4)
+  愛情花園|何韻詩 -> cantonese (singer majority 粵36/國4)
+  艷光四射|何韻詩 -> cantonese (singer majority 粵36/國4)
+  愛麗絲夢遊仙境|何韻詩 -> cantonese (singer majority 粵36/國4)
+  無期|何韻詩 -> cantonese (singer majority 粵36/國4)
+  我可以被這個世界淘汰，但不可以被世界擊敗|何韻詩 -> cantonese (singer majority 粵36/國4)
+  至關重要事情|何韻詩 -> cantonese (singer majority 粵36/國4)
+  瑕疵|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  金剛圈|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  雌雄同體|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  困獸 28|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  劊子手最後一夜|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  初開|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  寂寞就如|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  成魔之路|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  你前來 我過去|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  無窮|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  我們的電車上|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  暴烈·34|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  結|麥浚龍 -> cantonese (singer majority 粵29/國0)
+  暴烈．34|Juno 麥浚龍 -> cantonese (singer majority 粵29/國0)
+  困獸．28|Juno 麥浚龍 -> cantonese (singer majority 粵29/國0)
+  迴光|林家謙 -> cantonese (singer majority 粵55/國5)
+  白雲|林家謙 -> cantonese (singer majority 粵55/國5)
+  親愛的演奏家|林家謙 -> cantonese (singer majority 粵55/國5)
+  自由飛翔|林家謙 -> cantonese (singer majority 粵55/國5)
+  春之祭|林家謙 -> cantonese (singer majority 粵55/國5)
+  LAVA|姜濤 -> cantonese (singer majority 粵11/國1)
+  寂寞圓舞|姜濤 -> cantonese (singer majority 粵11/國1)
+  白果|姜濤 -> cantonese (singer majority 粵11/國1)
+  On A SunnyDay|姜濤 -> cantonese (singer majority 粵11/國1)
+  好得太過份|姜濤 -> cantonese (singer majority 粵11/國1)
+  黑月|姜濤 -> cantonese (singer majority 粵11/國1)
+  岩巉|姜濤 -> cantonese (singer majority 粵11/國1)
+  鏡中鏡|姜濤 -> cantonese (singer majority 粵11/國1)
+  愛情簽證申請|姜濤 -> cantonese (singer majority 粵11/國1)
+  亞特蘭提斯|姜濤 -> cantonese (singer majority 粵11/國1)
+  DNA Is U|MIRROR -> cantonese (singer majority 粵71/國1)
+  手印|MIRROR -> cantonese (singer majority 粵71/國1)
+  WARRIOR|MIRROR -> cantonese (singer majority 粵71/國1)
+  RUMOURS|MIRROR -> cantonese (singer majority 粵71/國1)
+  Hunt You Down|MIRROR -> cantonese (singer majority 粵71/國1)
+  ON|MIRROR -> cantonese (singer majority 粵71/國1)
+  BOSS|MIRROR -> cantonese (singer majority 粵71/國1)
+  ASAP|MIRROR -> cantonese (singer majority 粵71/國1)
+  Reflection|MIRROR -> cantonese (singer majority 粵71/國1)
+  破鏡|MIRROR -> cantonese (singer majority 粵71/國1)
+  All In One|MIRROR -> cantonese (singer majority 粵71/國1)
+  Day 0|MIRROR -> cantonese (singer majority 粵71/國1)
+  Back in the Game|MIRROR -> cantonese (singer majority 粵71/國1)
+  Fever|MIRROR -> cantonese (singer majority 粵71/國1)
+  Stellar Moments of Humankind|MIRROR -> cantonese (singer majority 粵71/國1)
+  夜視鏡|陳卓賢 -> cantonese (singer majority 粵22/國0)
+  神奇之路|柳應廷 -> cantonese (singer majority 粵9/國0)
+  水刑物語|柳應廷 -> cantonese (singer majority 粵9/國0)
+  魔笛|柳應廷 -> cantonese (singer majority 粵9/國0)
+  迴光物語|柳應廷 -> cantonese (singer majority 粵9/國0)
+  JM單身9|柳應廷 -> cantonese (singer majority 粵9/國0)
+  風靈物語|柳應廷 -> cantonese (singer majority 粵9/國0)
+  十萬灰塵|胡夏 -> mandarin (singer majority 粵0/國4)
+  何為永恆|胡夏 -> mandarin (singer majority 粵0/國4)
+  指望|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  暖心|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  聽你說|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  好朋友只是朋友|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  失戀事小|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  傷不起|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  微加幸福|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  Dear Life|鬱可唯 -> mandarin (singer majority 粵1/國4)
+  只要平凡|張杰、張碧晨 -> mandarin (singer majority 粵0/國12)
+  光的方向|張碧晨 -> mandarin (singer majority 粵0/國12)
+  夢幻誅仙|張碧晨 -> mandarin (singer majority 粵0/國12)
+  浮圖|張碧晨 -> mandarin (singer majority 粵0/國12)
+  曾經守候|張碧晨 -> mandarin (singer majority 粵0/國12)
+  迷途|張碧晨 -> mandarin (singer majority 粵0/國12)
+  浮生|張碧晨 -> mandarin (singer majority 粵0/國12)
+  偏偏|張碧晨 -> mandarin (singer majority 粵0/國12)
+  一吻之間|張碧晨 -> mandarin (singer majority 粵0/國12)
+  開往早晨的午夜|張碧晨 -> mandarin (singer majority 粵0/國12)
+  隱隱作秀|張碧晨 -> mandarin (singer majority 粵0/國12)
+  胡桃夾子|張碧晨 -> mandarin (singer majority 粵0/國12)
+  望|張碧晨 -> mandarin (singer majority 粵0/國12)
+  無所求必滿載而歸|張碧晨 -> mandarin (singer majority 粵0/國12)
+  浮光|周深 -> mandarin (singer majority 粵0/國34)
+  等著我|周深 -> mandarin (singer majority 粵0/國34)
+  不群|周深 -> mandarin (singer majority 粵0/國34)
+  來啊|周深 -> mandarin (singer majority 粵0/國34)
+  深深的|周深 -> mandarin (singer majority 粵0/國34)
+  浮游|周深 -> mandarin (singer majority 粵0/國34)
+  借夢|周深 -> mandarin (singer majority 粵0/國34)
+  聽我說|周深 -> mandarin (singer majority 粵0/國34)
+  我以渺小愛你|周深 -> mandarin (singer majority 粵0/國34)
+  雲端|周深 -> mandarin (singer majority 粵0/國34)
+  Rubia|周深 -> mandarin (singer majority 粵0/國34)
+  親愛的旅人啊|周深 -> mandarin (singer majority 粵0/國34)
+  請我不改|周深 -> mandarin (singer majority 粵0/國34)
+  願得一心人|周深 -> mandarin (singer majority 粵0/國34)
+  反深代詞|周深 -> mandarin (singer majority 粵0/國34)
+  一縷執念|周深 -> mandarin (singer majority 粵0/國34)
+  舞娘|單依純 -> mandarin (singer majority 粵0/國9)
+  雨季中|單依純 -> mandarin (singer majority 粵0/國9)
+  尋一個你|單依純 -> mandarin (singer majority 粵0/國9)
+  星落凝成糖|單依純 -> mandarin (singer majority 粵0/國9)
+  像你那樣愛我|單依純 -> mandarin (singer majority 粵0/國9)
+  愛在|單依純 -> mandarin (singer majority 粵0/國9)
+  永遠的快樂|單依純 -> mandarin (singer majority 粵0/國9)
+  愛在你身邊|單依純 -> mandarin (singer majority 粵0/國9)
+  愛在路上|單依純 -> mandarin (singer majority 粵0/國9)
+  月亮之上|鳳凰傳奇 -> mandarin (singer majority 粵0/國1)
+  最炫民族風|鳳凰傳奇 -> mandarin (singer majority 粵0/國1)
+  荷塘月色|鳳凰傳奇 -> mandarin (singer majority 粵0/國1)
+  奢香夫人|鳳凰傳奇 -> mandarin (singer majority 粵0/國1)
+  老男孩|筷子兄弟 -> mandarin (singer majority 粵0/國1)
+  父親|筷子兄弟 -> mandarin (singer majority 粵0/國1)
+  小蘋果|筷子兄弟 -> mandarin (singer majority 粵0/國1)
+  男子漢|成龍 -> mandarin (singer majority 粵2/國5)
+  午夜吻別前|成龍、河合奈保子 -> mandarin (singer majority 粵2/國5)
+  春泥|庾澄慶 -> mandarin (singer majority 粵0/國2)
+  這麼久沒見|薛之謙、周深 -> mandarin (singer majority 粵0/國24)
+  愛好|薛之謙 -> mandarin (singer majority 粵0/國24)
+  方的言|薛之謙 -> mandarin (singer majority 粵0/國24)
+  戒菸|李榮浩 -> mandarin (singer majority 粵3/國19)
+  耳朵|李榮浩 -> mandarin (singer majority 粵3/國19)
+  老友記|李榮浩 -> mandarin (singer majority 粵3/國19)
+  只在今夜|毛不易 -> mandarin (singer majority 粵0/國6)
+  旅行|許巍 -> mandarin (singer majority 粵0/國6)
+  難忘的一天|許巍 -> mandarin (singer majority 粵0/國6)
+  縱橫四海|張國榮 -> cantonese (singer majority 粵85/國6)
+  Silence Is Gold|張國榮 -> cantonese (singer majority 粵85/國6)
+  梅豔芳 ANITA MUI|梅艷芳 -> cantonese (singer majority 粵7/國0)
+  無言感激|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  也曾相識|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  相識非偶然|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  世界停頓|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  變奏|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  飛馬|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  卡拉永遠OK (Future Underworld Mix)|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  傲骨|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  朋友 (朋友)|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  小生怕怕|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  小珊瑚|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  仍在夢裏|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  計時炸彈|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  半夢半醒之間|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  黑色快車|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  怎可忘記|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  在乎|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  曾經|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  友誼永在|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  暴風女神|譚詠麟 -> cantonese (title marker 粵語)
+  你個野壞左呀|譚詠麟 -> cantonese (singer majority 粵84/國0)
+  魔鬼之女|譚詠麟(深度音像店) -> cantonese (singer majority 粵84/國0)
+  紙船 1982|許冠傑 -> cantonese (singer majority 粵44/國0)
+  1978 賣身契|許冠傑 -> cantonese (singer majority 粵44/國0)
+  知音夢裡尋 1976|許冠傑 -> cantonese (singer majority 粵44/國0)
+  分分鐘需要你 1980|林子祥 -> cantonese (singer majority 粵45/國1)
+  成吉思汗演 粵語 541589|林子祥 -> cantonese (title marker 粵語)
+  塵緣|羅文 -> cantonese (title marker 粵語)
+  邊緣回望|羅文 -> cantonese (singer majority 粵17/國0)
+  再度孤獨|甄妮 -> cantonese (singer majority 粵9/國0)
+  a5 小夜曲|徐小鳳 -> cantonese (singer majority 粵21/國0)
+
+Suspicious lows / partial (batch notes, not fixed by merge):
+  徐佳瑩: batch-luguangzhong only 1 entry via singer tag - likely incomplete, re-extract recommended.
+  楊千嬅: batch-chenhuixian tag method ~5 entries - likely incomplete.
+  陳慧琳: batch-chenhuixian tag method small (~7) - likely incomplete.
+  李宇春: batch-huachenyu 2 entries - likely incomplete.
+  陳奕迅: main search 498 / tag 979 NOT fully transcribed - partial.
+  張敬軒: main search 193 NOT fully transcribed - partial.
+  謝安琪: main search 67, tag transcription partial.
+  龐龍: only 1 unrelated-looking entry - no songs recovered.
+  崔健/竇唯/鄭鈞/唐朝樂隊: 0 entries in batches.
+  Some batches are cleaned subsets / singer-field-only / singer-tag lists; channel-title songs there may still be missing.

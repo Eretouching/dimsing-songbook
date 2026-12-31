@@ -1,0 +1,130 @@
+# 英文歌 English Hits & Classics（共120首）
+# ●22 无点98
+# 第一节 近年播放量榜50: 近似排名,非官方榜单。2026-12-31复核: Spotify Wrapped 2025全球Top10(Die/Birds/APT/Ordinary/DtMF/back to friends/Golden/luther/That's So True/Wildflower)为前10; Spotify历来播放量(newsroom.spotify.com Blinding Lights/Shape of You/Sweater Weather/Starboy/As It Was/Someone You Loved/Sunflower/One Dance/Perfect/STAY/Believer); YouTube历来音乐视频(Despacito/See You Again/Shape of You,已在经典章); TikTok 2025全球Top(Pretty Little Baby/Hold My Hand/Rock That Body/Anxiety/Messy/Golden/Soda Pop)。新增DtMF/luther/Anxiety/Messy/Soda Pop,移出Manchild/End of Beginning/One of the Girls/All Too Well/The Fate of Ophelia。
+# 第二节 经典名曲A-Z: hatnhaunghe.com best karaoke all time, findkaraoke.net classic karaoke, theoldschoolyard.com most popular karaoke等合并。
+# 标记: ● = DimSing上有: clean曲库同名核实, 或DimSing英語+經典標籤(english-classic-tag.txt,132首)同名核實(含APT./Die with a Smile); 無點 = 以上均未找到同名, 暫按暫無列, 可貼YouTube連結添加。
+# 排序: 第一节按播放量近似名次1-50, 第二节歌名A-Z。
+
+## 近年播放量榜（近似排名）
+●1. Die with a Smile|Lady Gaga & Bruno Mars
+2. Birds of a Feather|Billie Eilish
+●3. APT.|ROSÉ & Bruno Mars
+4. Ordinary|Alex Warren
+5. DtMF|Bad Bunny
+6. Back to Friends|sombr
+7. Golden|HUNTR/X
+8. Luther|Kendrick Lamar & SZA
+9. That's So True|Gracie Abrams
+10. Wildflower|Billie Eilish
+11. Espresso|Sabrina Carpenter
+12. Flowers|Miley Cyrus
+13. Beautiful Things|Benson Boone
+14. Blinding Lights|The Weeknd
+15. Shape of You|Ed Sheeran
+16. Sweater Weather|The Neighbourhood
+17. Starboy|The Weeknd
+18. As It Was|Harry Styles
+19. Someone You Loved|Lewis Capaldi
+20. Sunflower|Post Malone
+21. One Dance|Drake
+22. Perfect|Ed Sheeran
+23. Stay|The Kid LAROI & Justin Bieber
+24. Believer|Imagine Dragons
+25. Heat Waves|Glass Animals
+26. Lose Control|Teddy Swims
+27. Too Sweet|Hozier
+28. Cruel Summer|Taylor Swift
+29. Anti-Hero|Taylor Swift
+30. Good Luck, Babe!|Chappell Roan
+31. Pretty Little Baby|Connie Francis
+32. Hold My Hand|Jess Glynne
+33. Rock That Body|Black Eyed Peas
+34. Anxiety|Doechii
+35. Messy|Lola Young
+●36. Cupid|FIFTY FIFTY
+37. Paint the Town Red|Doja Cat
+●38. Seven|Jung Kook
+39. Dance Monkey|Tones and I
+40. Bad Guy|Billie Eilish
+41. Old Town Road|Lil Nas X
+42. Stay with Me|Sam Smith
+43. All of Me|John Legend
+44. Photograph|Ed Sheeran
+45. Thinking Out Loud|Ed Sheeran
+46. Love Yourself|Justin Bieber
+47. Memories|Maroon 5
+48. Counting Stars|OneRepublic
+49. Let Down|Radiohead
+50. Soda Pop|Saja Boys
+
+## 经典名曲 A-Z
+A Thousand Years|Christina Perri
+Africa|Toto
+All Star|Smash Mouth
+●Billie Jean|Michael Jackson
+●Bohemian Rhapsody|Queen
+Can't Help Falling in Love|Elvis Presley
+Can't Stop the Feeling!|Justin Timberlake
+●Careless Whisper|George Michael
+Closer|The Chainsmokers
+Creep|Radiohead
+●Dancing Queen|ABBA
+Despacito|Luis Fonsi
+Don't Stop Believin'|Journey
+Faded|Alan Walker
+Girls Like You|Maroon 5
+Grenade|Bruno Mars
+Hallelujah|Leonard Cohen
+Halo|Beyoncé
+Happy|Pharrell Williams
+Havana|Camila Cabello
+●Hello|Adele
+●Hey Jude|The Beatles
+Hotel California|Eagles
+I Don't Care|Ed Sheeran
+I Will Always Love You|Whitney Houston
+I Will Survive|Gloria Gaynor
+Imagine|John Lennon
+In the End|Linkin Park
+Just the Way You Are|Bruno Mars
+●Let It Be|The Beatles
+Let It Go|Idina Menzel
+Levitating|Dua Lipa
+Livin' on a Prayer|Bon Jovi
+Love Me Like You Do|Ellie Goulding
+●Love Story|Taylor Swift
+Mr. Brightside|The Killers
+●My Heart Will Go On|Celine Dion
+●My Way|Frank Sinatra
+●Never Gonna Give You Up|Rick Astley
+●Nothing's Gonna Change My Love for You|George Benson
+One Kiss|Calvin Harris
+Piano Man|Billy Joel
+Price Tag|Jessie J
+Radioactive|Imagine Dragons
+Riptide|Vance Joy
+Roar|Katy Perry
+Rolling in the Deep|Adele
+Rude|Magic!
+See You Again|Wiz Khalifa
+Senorita|Shawn Mendes
+●Shallow|Lady Gaga
+●Someone Like You|Adele
+Sugar|Maroon 5
+Superstar|Carpenters
+Sweet Caroline|Neil Diamond
+Take Me Home, Country Roads|John Denver
+Titanium|David Guetta
+Unstoppable|Sia
+Uptown Funk|Mark Ronson
+Viva la Vida|Coldplay
+Wake Me Up|Avicii
+We Don't Talk Anymore|Charlie Puth
+●We Will Rock You|Queen
+What Makes You Beautiful|One Direction
+●Wonderwall|Oasis
+Yellow|Coldplay
+●Yesterday|The Beatles
+Yesterday Once More|Carpenters
+●You Raise Me Up|Josh Groban
+Zombie|The Cranberries

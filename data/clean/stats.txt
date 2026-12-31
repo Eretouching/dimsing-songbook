@@ -1,0 +1,10 @@
+raw_files=82
+singer_files=167
+kept_before_dedupe=28724
+excluded=3935
+clean_unique=11385
+cantonese_incl_both=7116
+mandarin_incl_both=4085
+both_lang=184
+unknown_lang=368
+distinct_singers=3948
