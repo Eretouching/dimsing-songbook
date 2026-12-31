@@ -10,6 +10,8 @@
 
 版式（Meng 逐项确认，不要改）：A5 148×210mm，黑白，单面打印，左装订边 16mm、右边 8mm；页眉章节/字母范围+页码一律在右上角，无深色横条；三列排版，字号歌名 7.8pt/歌手 6.2pt；歌名前小黑点 ● = DimSing 上有这首歌，无点 = 暂无（可贴 YouTube 链接添加）；中文榜单 ● 的排前面、无点的在后，各自按歌名拼音排；歌手章按歌手拼音首字母连续排（换字母不换页，页眉显示字母范围如 L–M），歌手名下按歌名拼音排；同一首歌只列一次，不同版本不重复列；长歌名保持原名换行，绝不缩短；粤语歌标（粵），国语/未知不标；无编号（英文榜单有 1-50 名次）；英文歌放最后；空白补充页只留 2 页。
 
+A4 版：`output/dimsing-full-songbook-a4.pdf` 57 页（四列、字号放大 1.18 倍，其余版式相同），用 `SONGBOOK_SIZE=A4 .venv/bin/python build_songbook.py` 生成；不设环境变量默认 A5 94 页。
+
 ## 数据 (data/)
 - `data/clean/` — 清洗后曲库（核心数据库）：`cantonese.txt` 7,703 行、`mandarin.txt` 约 4,346 行、`unknown-lang.txt` 371 行，格式 `歌名|歌手`，繁体；另有 `excluded.txt`（排除项 3,935）、`all-clean.csv`、`stats.txt`、`singer-screened-for-review.md`（193 位歌手名单）、`clean.py`（清洗脚本）。
 - `data/*-merged.txt` — 前置榜单合并结果（热歌/经典/80后/90后/英文），行首 ● = 已核实 DimSing 有，行首空格 = 无点；文件头有来源说明。

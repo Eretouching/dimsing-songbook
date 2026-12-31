@@ -3,22 +3,25 @@
 import csv, json, os, re, unicodedata
 from collections import defaultdict
 from pypinyin import lazy_pinyin
-from reportlab.lib.pagesizes import A5
+from reportlab.lib.pagesizes import A5, A4
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
 BASE = os.path.expanduser('~/workspace/dimsing-full-songbook')
-OUT = os.path.expanduser('~/workspace/your_files/dimsing-full-songbook/dimsing-full-songbook.pdf')
+SIZE = os.environ.get('SONGBOOK_SIZE','A5').upper()
+OUT = os.path.expanduser('~/workspace/your_files/dimsing-full-songbook/dimsing-full-songbook-a4.pdf' if SIZE=='A4' else '~/workspace/your_files/dimsing-full-songbook/dimsing-full-songbook.pdf')
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 pdfmetrics.registerFont(TTFont('TC', f'{BASE}/fonts/NotoSansTC-Regular.ttf'))
 pdfmetrics.registerFont(TTFont('TCB', f'{BASE}/fonts/NotoSansTC-Bold.ttf'))
 
-W, H = A5  # 148x210mm
-LEFT, RIGHT, TOP, BOTTOM = 16*mm, 8*mm, 16*mm, 10*mm
-COLW = (W - LEFT - RIGHT - 8*mm) / 3
+W, H = A4 if SIZE=='A4' else A5
+LEFT, RIGHT, TOP, BOTTOM = (16*mm, 10*mm, 18*mm, 12*mm) if SIZE=='A4' else (16*mm, 8*mm, 16*mm, 10*mm)
+COLS = 4 if SIZE=='A4' else 3
+FS = 1.18 if SIZE=='A4' else 1.0  # font scale
 GUT = 4*mm
+COLW = (W - LEFT - RIGHT - (COLS-1)*GUT) / COLS
 CONTENT_H = H - TOP - BOTTOM
 
 # chars missing from NotoSansTC (simplified/Japanese variants) -> traditional equivalent,
@@ -175,7 +178,7 @@ def wrap(text, font, size, width):
 
 class Book:
     def __init__(self, toc=None, singer_letters=None):
-        self.c = canvas.Canvas(OUT, pagesize=A5)
+        self.c = canvas.Canvas(OUT, pagesize=(W,H))
         self.c.setTitle('DimSing 全歌本')
         self.page = 0
         self.toc = toc or {}
@@ -197,15 +200,15 @@ class Book:
         c.line(LEFT, H-13.5*mm, W-RIGHT, H-13.5*mm)
     def ensure(self, height, section, marker):
         if self.y - height < BOTTOM:
-            if self.col < 2:
+            if self.col < COLS-1:
                 self.col += 1; self.y = H - TOP
             else:
                 self.new_page(section, marker)
     def entry(self, song, section, marker, show_singer=True):
         title = song['title'] + ('（粵）' if song['lang']=='粵' else '')
-        tlines = wrap(title, 'TC', 7.8, COLW-11)
-        slines = wrap(song['singer'], 'TC', 6.2, COLW-11) if show_singer else []
-        h = len(tlines)*9.6 + len(slines)*7.8 + 3.5
+        tlines = wrap(title, 'TC', 7.8*FS, COLW-11)
+        slines = wrap(song['singer'], 'TC', 6.2*FS, COLW-11) if show_singer else []
+        h = len(tlines)*9.6*FS + len(slines)*7.8*FS + 3.5
         self.ensure(h, section, marker)
         x = LEFT + self.col*(COLW+GUT); top = self.y
         if self.shade:
@@ -214,32 +217,32 @@ class Book:
         self.shade = not self.shade
         if song.get('dot'):
             self.c.setFillColorRGB(0,0,0)
-            self.c.circle(x+2.2, top-5.2, 1.7, stroke=0, fill=1)
-        y = top - 7.8
-        self.c.setFillColorRGB(0,0,0); self.c.setFont('TC', 7.8)
+            self.c.circle(x+2.2, top-5.2*FS, 1.7*FS, stroke=0, fill=1)
+        y = top - 7.8*FS
+        self.c.setFillColorRGB(0,0,0); self.c.setFont('TC', 7.8*FS)
         for ln in tlines:
-            self.c.drawString(x+7, y, ln); y -= 9.6
+            self.c.drawString(x+7, y, ln); y -= 9.6*FS
         if slines:
-            self.c.setFillColorRGB(0.42,0.42,0.42); self.c.setFont('TC', 6.2)
+            self.c.setFillColorRGB(0.42,0.42,0.42); self.c.setFont('TC', 6.2*FS)
             y += 2
             for ln in slines:
-                self.c.drawString(x+7, y, ln); y -= 7.8
+                self.c.drawString(x+7, y, ln); y -= 7.8*FS
         self.y = top - h
     def heading(self, text, section, marker, next_h=24):
-        h = 17
+        h = 17*FS
         # keep heading with at least one entry
         if self.y - (h+next_h) < BOTTOM:
-            if self.col < 2: self.col += 1; self.y = H-TOP
+            if self.col < COLS-1: self.col += 1; self.y = H-TOP
             else: self.new_page(section, marker)
         x = LEFT + self.col*(COLW+GUT); top = self.y
         self.c.setFillColorRGB(0.88,0.88,0.88)
         self.c.rect(x-2, top-h+3, COLW+4, h, stroke=0, fill=1)
-        self.c.setFillColorRGB(0,0,0); self.c.setFont('TCB', 8.8)
+        self.c.setFillColorRGB(0,0,0); self.c.setFont('TCB', 8.8*FS)
         # shrink if long
-        size = 8.8
+        size = 8.8*FS
         while pdfmetrics.stringWidth(text,'TCB',size) > COLW and size > 6.5: size -= 0.5
         self.c.setFont('TCB', size)
-        self.c.drawString(x, top-11, text)
+        self.c.drawString(x, top-11*FS, text)
         self.y = top - h - 2
         self.shade = False
     def chapter(self, key, section, marker, items):
